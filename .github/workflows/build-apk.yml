@@ -39,7 +39,7 @@ jobs:
       - name: Create release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: apk-v6.7
+          tag_name: apk-v6.8
           files: KarachiPulse-v6.8-debug.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
