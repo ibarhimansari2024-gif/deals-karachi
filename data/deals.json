@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-11-29T14:23:54+05:00",
+ "updated": "2026-11-29T23:04:54+05:00",
  "version": 3,
  "deals": [
   {
@@ -295,7 +295,7 @@
    },
    "source": "https://salecrab.com/limelight-anniversary-sale/",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT20601-FRE-034-CompactWallet_6.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/products/572_9791_60d30302-1ce1-462c-b7bf-d5f112c6b750.jpg"
   },
   {
    "id": 119,
@@ -322,7 +322,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1680206705-0.jpg"
   },
   {
    "id": 120,
@@ -349,7 +349,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp"
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1716-1_1_6d0a32e1-509a-423c-a6d5-6759ea8c9d6a.webp"
   },
   {
    "id": 121,
@@ -1195,7 +1195,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1716-1_1_6d0a32e1-509a-423c-a6d5-6759ea8c9d6a.webp",
    "auto": true
   },
   {
@@ -1587,7 +1587,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/products/572_9791_60d30302-1ce1-462c-b7bf-d5f112c6b750.jpg",
    "auto": true
   },
   {
@@ -1727,7 +1727,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1680206705-0.jpg",
    "auto": true
   },
   {
@@ -1839,7 +1839,7 @@
     "cr": "https://www.brandtijara.com/brands/engine"
    },
    "source": "https://www.brandtijara.com/brands/engine",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/9_fff9c6ef-5a8a-419c-ada0-9959cab31f12.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0018_b0e5cd48-808c-4691-993f-32cc8119092b.jpg",
    "auto": true
   },
   {
@@ -1871,6 +1871,35 @@
    "auto": true
   },
   {
+   "id": 65863,
+   "t": "Bata — Bata Comfit - Women (was 4499 → 2249)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2249,
+   "was": 4499,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (4499 → 2249).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/671-1716",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/671-1716",
+   "published": "2026-11-29",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1716-1_1_6d0a32e1-509a-423c-a6d5-6759ea8c9d6a.webp",
+   "auto": true
+  },
+  {
    "id": 67089,
    "t": "Bata — Mocassino - Men (was 7499 → 3749)",
    "emoji": "👟",
@@ -1896,7 +1925,7 @@
    },
    "source": "https://www.bata.com.pk/products/883-6121",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1716-1_1_6d0a32e1-509a-423c-a6d5-6759ea8c9d6a.webp",
    "auto": true
   },
   {
@@ -1925,36 +1954,7 @@
    },
    "source": "https://www.bata.com.pk/products/561-4222",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp",
-   "auto": true
-  },
-  {
-   "id": 64666,
-   "t": "Bata — Bata - Women (was 2799 → 1399)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1399,
-   "was": 2799,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (2799 → 1399).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/571-6236",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/571-6236",
-   "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1716-1_1_6d0a32e1-509a-423c-a6d5-6759ea8c9d6a.webp",
    "auto": true
   },
   {
@@ -2161,14 +2161,14 @@
    "auto": true
   },
   {
-   "id": 84400,
-   "t": "Limelight — Chic Sunglasses (was 1199 → 360)",
+   "id": 75921,
+   "t": "Limelight — Curved Earrings (was 1299 → 399)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 360,
-   "was": 1199,
+   "price": 399,
+   "was": 1299,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2179,25 +2179,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 70% off (1199 → 360).",
+   "note": "Limelight ki official site pe live sale: 69% off (1299 → 399).",
    "links": {
-    "web": "https://www.limelight.pk/products/i2371sg-fre-brn",
+    "web": "https://www.limelight.pk/products/j3457er-fre-gdn",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/i2371sg-fre-brn",
+   "source": "https://www.limelight.pk/products/j3457er-fre-gdn",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/products/572_9791_60d30302-1ce1-462c-b7bf-d5f112c6b750.jpg",
    "auto": true
   },
   {
-   "id": 78336,
-   "t": "Limelight — Cambric Co-ord Set (was 5999 → 1799)",
+   "id": 81091,
+   "t": "Limelight — Acrylic Makeup Pouch (was 2399 → 999)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1799,
-   "was": 5999,
+   "price": 999,
+   "was": 2399,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2208,25 +2208,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 70% off (5999 → 1799).",
+   "note": "Limelight ki official site pe live sale: 58% off (2399 → 999).",
    "links": {
-    "web": "https://www.limelight.pk/products/a1649st-xsl-199",
+    "web": "https://www.limelight.pk/products/lb84801-fre-034",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a1649st-xsl-199",
+   "source": "https://www.limelight.pk/products/lb84801-fre-034",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/products/572_9791_60d30302-1ce1-462c-b7bf-d5f112c6b750.jpg",
    "auto": true
   },
   {
-   "id": 83295,
-   "t": "Limelight — Antique Gold Earings (was 1199 → 360)",
+   "id": 69191,
+   "t": "Limelight — Printed Grip Crop Top (was 2299 → 999)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 360,
-   "was": 1199,
+   "price": 999,
+   "was": 2299,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2237,25 +2237,83 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 70% off (1199 → 360).",
+   "note": "Limelight ki official site pe live sale: 57% off (2299 → 999).",
    "links": {
-    "web": "https://www.limelight.pk/products/i6374er-fre-gdn",
+    "web": "https://www.limelight.pk/products/w1764tp-xsl-168",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/i6374er-fre-gdn",
+   "source": "https://www.limelight.pk/products/w1764tp-xsl-168",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/products/572_9791_60d30302-1ce1-462c-b7bf-d5f112c6b750.jpg",
    "auto": true
   },
   {
-   "id": 76901,
-   "t": "Outfitters — Resort Collar Printed Shirt (was 2490 → 690)",
+   "id": 85501,
+   "t": "Outfitters — Pleated Straight Fit Chinos (was 5990 → 2090)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2090,
+   "was": 5990,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 65% off (5990 → 2090).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0538-108-b",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0538-108-b",
+   "published": "2026-11-29",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1680206705-0.jpg",
+   "auto": true
+  },
+  {
+   "id": 85337,
+   "t": "Outfitters — Irregular Geometric Stud Earrings (was 1290 → 590)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 590,
+   "was": 1290,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 54% off (1290 → 590).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0536-217",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0536-217",
+   "published": "2026-11-29",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1680206705-0.jpg",
+   "auto": true
+  },
+  {
+   "id": 74753,
+   "t": "Outfitters — Wrapped Stud Earrings (was 1490 → 690)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
    "price": 690,
-   "was": 2490,
+   "was": 1490,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2266,72 +2324,14 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 72% off (2490 → 690).",
+   "note": "Outfitters ki official site pe live sale: 54% off (1490 → 690).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0364-303",
+    "web": "https://www.outfitters.com.pk/products/f0518-217",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0364-303",
+   "source": "https://www.outfitters.com.pk/products/f0518-217",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
-   "auto": true
-  },
-  {
-   "id": 74255,
-   "t": "Outfitters — Varsity Graphic T-Shirt (was 1890 → 890)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 890,
-   "was": 1890,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0960-306",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0960-306",
-   "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
-   "auto": true
-  },
-  {
-   "id": 60269,
-   "t": "Outfitters — Cropped Embroidered T-Shirt (was 1690 → 790)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 790,
-   "was": 1690,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 53% off (1690 → 790).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0590-406",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0590-406",
-   "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1680206705-0.jpg",
    "auto": true
   },
   {
@@ -2538,35 +2538,6 @@
    "auto": true
   },
   {
-   "id": 61605,
-   "t": "Alkaram Studio — RTW | CAP (was 1310 → 655)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 655,
-   "was": 1310,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 50% off (1310 → 655).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/plain-woolen-cap-59878",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/plain-woolen-cap-59878",
-   "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BE03-1-26_1_b530e917-575d-4a54-ad7d-c19cb5081c1b.jpg",
-   "auto": true
-  },
-  {
    "id": 84606,
    "t": "Alkaram Studio — RTW | SHIRT (was 1990 → 1194)",
    "emoji": "👗",
@@ -2596,14 +2567,14 @@
    "auto": true
   },
   {
-   "id": 65988,
-   "t": "Alkaram Studio — RTW | SHIRT & SHALWAR (was 5990 → 3594)",
+   "id": 88330,
+   "t": "Alkaram Studio — RTW | KURTA (was 3190 → 1914)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3594,
-   "was": 5990,
+   "price": 1914,
+   "was": 3190,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2614,12 +2585,41 @@
    "addr": "Alkaram Studio — official site, delivery across Karachi",
    "phone": "923122552726",
    "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 40% off (5990 → 3594).",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (3190 → 1914).",
    "links": {
-    "web": "https://www.alkaramstudio.com/products/stitched-2-pc-embroidered-irish-outfit-gfsu5881-pink",
+    "web": "https://www.alkaramstudio.com/products/rtw-kurta-mk-sty26-006-sphagnum",
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
-   "source": "https://www.alkaramstudio.com/products/stitched-2-pc-embroidered-irish-outfit-gfsu5881-pink",
+   "source": "https://www.alkaramstudio.com/products/rtw-kurta-mk-sty26-006-sphagnum",
+   "published": "2026-11-29",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BE03-1-26_1_b530e917-575d-4a54-ad7d-c19cb5081c1b.jpg",
+   "auto": true
+  },
+  {
+   "id": 81518,
+   "t": "Alkaram Studio — RTS | SHIRT, TROUSER & DUPATTA (was 9990 → 5994)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 5994,
+   "was": 9990,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (9990 → 5994).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/rts-shirt-trouser-dupatta-wcs-03-25-coral",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/rts-shirt-trouser-dupatta-wcs-03-25-coral",
    "published": "2026-11-29",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BE03-1-26_1_b530e917-575d-4a54-ad7d-c19cb5081c1b.jpg",
    "auto": true
@@ -2886,6 +2886,35 @@
    "auto": true
   },
   {
+   "id": 84509,
+   "t": "Engine — Men Loose Fit Trouser (was 5499 → 2750)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2750,
+   "was": 5499,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Engine — official site, delivery across Karachi",
+   "phone": "042111364463",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Engine ki official site pe live sale: 50% off (5499 → 2750).",
+   "links": {
+    "web": "https://www.engine.com.pk/products/fu6059-dov",
+    "gg": "https://www.google.com/maps/search/Engine+Karachi"
+   },
+   "source": "https://www.engine.com.pk/products/fu6059-dov",
+   "published": "2026-11-29",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0018_b0e5cd48-808c-4691-993f-32cc8119092b.jpg",
+   "auto": true
+  },
+  {
    "id": 65410,
    "t": "Engine — Boys Varsity Jacket (was 9999 → 5000)",
    "emoji": "👕",
@@ -2911,7 +2940,7 @@
    },
    "source": "https://www.engine.com.pk/products/vtj013-dgy",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/9_fff9c6ef-5a8a-419c-ada0-9959cab31f12.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0018_b0e5cd48-808c-4691-993f-32cc8119092b.jpg",
    "auto": true
   },
   {
@@ -2940,36 +2969,7 @@
    },
    "source": "https://www.engine.com.pk/products/vte185-pnk",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/9_fff9c6ef-5a8a-419c-ada0-9959cab31f12.jpg",
-   "auto": true
-  },
-  {
-   "id": 81859,
-   "t": "Engine — Boys Sweatshirt (was 3499 → 1750)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1750,
-   "was": 3499,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Engine — official site, delivery across Karachi",
-   "phone": "042111364463",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Engine ki official site pe live sale: 50% off (3499 → 1750).",
-   "links": {
-    "web": "https://www.engine.com.pk/products/vkt544-grn",
-    "gg": "https://www.google.com/maps/search/Engine+Karachi"
-   },
-   "source": "https://www.engine.com.pk/products/vkt544-grn",
-   "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/9_fff9c6ef-5a8a-419c-ada0-9959cab31f12.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0018_b0e5cd48-808c-4691-993f-32cc8119092b.jpg",
    "auto": true
   },
   {
