@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-11-29T01:33:44+05:00",
+ "updated": "2026-11-29T06:36:46+05:00",
  "version": 3,
  "deals": [
   {
@@ -322,7 +322,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0464408117_2.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg"
   },
   {
    "id": 120,
@@ -1564,14 +1564,14 @@
   },
   {
    "id": 50014,
-   "t": "Limelight — Sale up to 39%",
+   "t": "Limelight — Sale up to 44%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 39,
+   "off": 44,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1581,7 +1581,7 @@
    "addr": "Limelight outlets across Karachi — nearest branch map/link se",
    "phone": "021-111-300-800",
    "time": "Live today",
-   "note": "Up to 39% off — brandtijara ne aaj check kiya (Limelight outlets Karachi mein).",
+   "note": "Up to 44% off — brandtijara ne aaj check kiya (Limelight outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Limelight+Karachi",
     "cr": "https://www.brandtijara.com/brands/limelight"
@@ -1620,14 +1620,14 @@
   },
   {
    "id": 50016,
-   "t": "Lakhany — Sale up to 50%",
+   "t": "Lakhany — Sale up to 52%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 52,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1637,7 +1637,7 @@
    "addr": "Lakhany outlets across Karachi — nearest branch map/link se",
    "phone": "+923185254269",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Lakhany outlets Karachi mein).",
+   "note": "Up to 52% off — brandtijara ne aaj check kiya (Lakhany outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Lakhany+Karachi",
     "cr": "https://www.brandtijara.com/brands/lakhany"
@@ -1648,14 +1648,14 @@
   },
   {
    "id": 50017,
-   "t": "Shahzeb Saeed — Sale up to 44%",
+   "t": "Shahzeb Saeed — Sale up to 43%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 44,
+   "off": 43,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1665,7 +1665,7 @@
    "addr": "Shahzeb Saeed outlets across Karachi — nearest branch map/link se",
    "phone": "—",
    "time": "Live today",
-   "note": "Up to 44% off — brandtijara ne aaj check kiya (Shahzeb Saeed outlets Karachi mein).",
+   "note": "Up to 43% off — brandtijara ne aaj check kiya (Shahzeb Saeed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Shahzeb Saeed+Karachi",
     "cr": "https://www.brandtijara.com/brands/shahzeb-saeed"
@@ -1727,7 +1727,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0464408117_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
    "auto": true
   },
   {
@@ -2273,7 +2273,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0364-303",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0464408117_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
    "auto": true
   },
   {
@@ -2302,7 +2302,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0960-306",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0464408117_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
    "auto": true
   },
   {
@@ -2331,7 +2331,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0590-406",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0464408117_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0167412528_5.jpg",
    "auto": true
   },
   {
