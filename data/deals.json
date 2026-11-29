@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-11-29T06:36:46+05:00",
+ "updated": "2026-11-29T14:23:54+05:00",
  "version": 3,
  "deals": [
   {
@@ -295,7 +295,7 @@
    },
    "source": "https://salecrab.com/limelight-anniversary-sale/",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/L1364TP-XSL-489-SlubKhaddarKurti-Embroidered_Pret_1.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT20601-FRE-034-CompactWallet_6.jpg"
   },
   {
    "id": 119,
@@ -1587,7 +1587,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/L1364TP-XSL-489-SlubKhaddarKurti-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
    "auto": true
   },
   {
@@ -2161,14 +2161,14 @@
    "auto": true
   },
   {
-   "id": 81984,
-   "t": "Limelight — Grip Shirt-Embellished (Pret) (was 4699 → 2299)",
+   "id": 84400,
+   "t": "Limelight — Chic Sunglasses (was 1199 → 360)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2299,
-   "was": 4699,
+   "price": 360,
+   "was": 1199,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2179,25 +2179,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (4699 → 2299).",
+   "note": "Limelight ki official site pe live sale: 70% off (1199 → 360).",
    "links": {
-    "web": "https://www.limelight.pk/products/p9897sh-sml-360",
+    "web": "https://www.limelight.pk/products/i2371sg-fre-brn",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/p9897sh-sml-360",
+   "source": "https://www.limelight.pk/products/i2371sg-fre-brn",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/L1364TP-XSL-489-SlubKhaddarKurti-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
    "auto": true
   },
   {
-   "id": 79133,
-   "t": "Limelight — Embroidered Satin Co-Ord Set (was 5899 → 2950)",
+   "id": 78336,
+   "t": "Limelight — Cambric Co-ord Set (was 5999 → 1799)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2950,
-   "was": 5899,
+   "price": 1799,
+   "was": 5999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2208,25 +2208,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (5899 → 2950).",
+   "note": "Limelight ki official site pe live sale: 70% off (5999 → 1799).",
    "links": {
-    "web": "https://www.limelight.pk/products/g0021st-sml-374",
+    "web": "https://www.limelight.pk/products/a1649st-xsl-199",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/g0021st-sml-374",
+   "source": "https://www.limelight.pk/products/a1649st-xsl-199",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/L1364TP-XSL-489-SlubKhaddarKurti-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
    "auto": true
   },
   {
-   "id": 78159,
-   "t": "Limelight — Shimmer Striped Tights (was 1299 → 701)",
+   "id": 83295,
+   "t": "Limelight — Antique Gold Earings (was 1199 → 360)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 701,
-   "was": 1299,
+   "price": 360,
+   "was": 1199,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2237,14 +2237,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 46% off (1299 → 701).",
+   "note": "Limelight ki official site pe live sale: 70% off (1199 → 360).",
    "links": {
-    "web": "https://www.limelight.pk/products/i0754tg-fre-blu",
+    "web": "https://www.limelight.pk/products/i6374er-fre-gdn",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/i0754tg-fre-blu",
+   "source": "https://www.limelight.pk/products/i6374er-fre-gdn",
    "published": "2026-11-29",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/L1364TP-XSL-489-SlubKhaddarKurti-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R5078PM-038-034-CinderellaPumps_1.jpg",
    "auto": true
   },
   {
