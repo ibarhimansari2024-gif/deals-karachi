@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-05T03:46:39+05:00",
+ "updated": "2026-12-05T08:53:15+05:00",
  "version": 3,
  "deals": [
   {
@@ -188,7 +188,7 @@
    },
    "source": "https://salecrab.com/limelight-anniversary-sale/",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50018-SML-034-SilkKurti-Embroidered_1.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1910ST-SML-610_1_-2PieceCambricSuit-Embroidered_Pret.jpg"
   },
   {
    "id": 119,
@@ -215,7 +215,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0089225909_2.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0191119999_4.jpg"
   },
   {
    "id": 120,
@@ -1093,14 +1093,14 @@
   },
   {
    "id": 50001,
-   "t": "Diners — Sale up to 45%",
+   "t": "Diners — Sale up to 47%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 45,
+   "off": 47,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1110,7 +1110,7 @@
    "addr": "Diners outlets across Karachi — nearest branch map/link se",
    "phone": "03311346377",
    "time": "Live today",
-   "note": "Up to 45% off — brandtijara ne aaj check kiya (Diners outlets Karachi mein).",
+   "note": "Up to 47% off — brandtijara ne aaj check kiya (Diners outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Diners+Karachi",
     "cr": "https://www.brandtijara.com/brands/diners"
@@ -1373,14 +1373,14 @@
   },
   {
    "id": 50011,
-   "t": "Saeed Ghani — Sale up to 27%",
+   "t": "Saeed Ghani — Sale up to 24%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 27,
+   "off": 24,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1390,7 +1390,7 @@
    "addr": "Saeed Ghani outlets across Karachi — nearest branch map/link se",
    "phone": "—",
    "time": "Live today",
-   "note": "Up to 27% off — brandtijara ne aaj check kiya (Saeed Ghani outlets Karachi mein).",
+   "note": "Up to 24% off — brandtijara ne aaj check kiya (Saeed Ghani outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Saeed Ghani+Karachi",
     "cr": "https://www.brandtijara.com/brands/saeed-ghani"
@@ -1452,7 +1452,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50018-SML-034-SilkKurti-Embroidered_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1910ST-SML-610_1_-2PieceCambricSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
@@ -1513,14 +1513,14 @@
   },
   {
    "id": 50016,
-   "t": "Shahzeb Saeed — Sale up to 43%",
+   "t": "Shahzeb Saeed — Sale up to 42%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 43,
+   "off": 42,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1530,7 +1530,7 @@
    "addr": "Shahzeb Saeed outlets across Karachi — nearest branch map/link se",
    "phone": "—",
    "time": "Live today",
-   "note": "Up to 43% off — brandtijara ne aaj check kiya (Shahzeb Saeed outlets Karachi mein).",
+   "note": "Up to 42% off — brandtijara ne aaj check kiya (Shahzeb Saeed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Shahzeb Saeed+Karachi",
     "cr": "https://www.brandtijara.com/brands/shahzeb-saeed"
@@ -1592,7 +1592,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0089225909_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0191119999_4.jpg",
    "auto": true
   },
   {
@@ -2050,7 +2050,7 @@
    },
    "source": "https://www.limelight.pk/products/a2304sh-xsl-168",
    "published": "2026-12-05",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50018-SML-034-SilkKurti-Embroidered_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1910ST-SML-610_1_-2PieceCambricSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
@@ -2079,18 +2079,18 @@
    },
    "source": "https://www.limelight.pk/products/a1763tp-xsl-143",
    "published": "2026-12-05",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50018-SML-034-SilkKurti-Embroidered_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1910ST-SML-610_1_-2PieceCambricSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
-   "id": 68461,
-   "t": "Limelight — Silk Kurti- Embroidered (was 2099 → 1050)",
+   "id": 78494,
+   "t": "Limelight — Studded Cardigan (was 4999 → 2500)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1050,
-   "was": 2099,
+   "price": 2500,
+   "was": 4999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2101,14 +2101,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (2099 → 1050).",
+   "note": "Limelight ki official site pe live sale: 50% off (4999 → 2500).",
    "links": {
-    "web": "https://www.limelight.pk/products/ar50018-xsl-034",
+    "web": "https://www.limelight.pk/products/r5016cr-fre-374",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/ar50018-xsl-034",
+   "source": "https://www.limelight.pk/products/r5016cr-fre-374",
    "published": "2026-12-05",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50018-SML-034-SilkKurti-Embroidered_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1910ST-SML-610_1_-2PieceCambricSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
@@ -2137,7 +2137,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0089-225",
    "published": "2026-12-05",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0089225909_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0191119999_4.jpg",
    "auto": true
   },
   {
@@ -2166,7 +2166,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0653-406",
    "published": "2026-12-05",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0089225909_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0191119999_4.jpg",
    "auto": true
   },
   {
@@ -2195,7 +2195,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f1275-506",
    "published": "2026-12-05",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0089225909_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0191119999_4.jpg",
    "auto": true
   },
   {
