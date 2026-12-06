@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-06T07:17:13+05:00",
+ "updated": "2026-12-06T15:30:39+05:00",
  "version": 3,
  "deals": [
   {
@@ -55,7 +55,7 @@
    },
    "source": "https://salecrab.com/limelight-anniversary-sale/",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6659SU-SML-489-3PieceSlubKhaddarSuit-Embroidered_Pret_4.jpg"
   },
   {
    "id": 119,
@@ -109,7 +109,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp"
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6272_1.jpg"
   },
   {
    "id": 121,
@@ -955,7 +955,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6272_1.jpg",
    "auto": true
   },
   {
@@ -1319,7 +1319,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6659SU-SML-489-3PieceSlubKhaddarSuit-Embroidered_Pret_4.jpg",
    "auto": true
   },
   {
@@ -1656,7 +1656,7 @@
    },
    "source": "https://www.bata.com.pk/products/351-6513",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6272_1.jpg",
    "auto": true
   },
   {
@@ -1685,7 +1685,7 @@
    },
    "source": "https://www.bata.com.pk/products/561-5089",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6272_1.jpg",
    "auto": true
   },
   {
@@ -1714,7 +1714,7 @@
    },
    "source": "https://www.bata.com.pk/products/940-6061",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6272_1.jpg",
    "auto": true
   },
   {
@@ -1892,35 +1892,6 @@
    "auto": true
   },
   {
-   "id": 88541,
-   "t": "Limelight — Chambray Top (was 3299 → 999)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 999,
-   "was": 3299,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 70% off (3299 → 999).",
-   "links": {
-    "web": "https://www.limelight.pk/products/a1839tp-xsl-212",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/a1839tp-xsl-212",
-   "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
-   "auto": true
-  },
-  {
    "id": 69251,
    "t": "Limelight — Curved Earrings (was 1299 → 399)",
    "emoji": "👗",
@@ -1946,18 +1917,18 @@
    },
    "source": "https://www.limelight.pk/products/j3457er-fre-168",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6659SU-SML-489-3PieceSlubKhaddarSuit-Embroidered_Pret_4.jpg",
    "auto": true
   },
   {
-   "id": 66729,
-   "t": "Limelight — Dyed Chiffon Top (Pret) (was 2799 → 899)",
+   "id": 81369,
+   "t": "Limelight — Dobby Top (was 2399 → 1008)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 899,
-   "was": 2799,
+   "price": 1008,
+   "was": 2399,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1968,14 +1939,43 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 68% off (2799 → 899).",
+   "note": "Limelight ki official site pe live sale: 58% off (2399 → 1008).",
    "links": {
-    "web": "https://www.limelight.pk/products/a1521tp-xsl-014",
+    "web": "https://www.limelight.pk/products/g0299tp-med-002",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a1521tp-xsl-014",
+   "source": "https://www.limelight.pk/products/g0299tp-med-002",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6659SU-SML-489-3PieceSlubKhaddarSuit-Embroidered_Pret_4.jpg",
+   "auto": true
+  },
+  {
+   "id": 69191,
+   "t": "Limelight — Printed Grip Crop Top (was 2299 → 999)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 999,
+   "was": 2299,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 57% off (2299 → 999).",
+   "links": {
+    "web": "https://www.limelight.pk/products/w1764tp-xsl-168",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/w1764tp-xsl-168",
+   "published": "2026-12-06",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6659SU-SML-489-3PieceSlubKhaddarSuit-Embroidered_Pret_4.jpg",
    "auto": true
   },
   {
