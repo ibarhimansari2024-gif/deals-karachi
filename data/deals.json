@@ -1,114 +1,8 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-06T02:04:54+05:00",
+ "updated": "2026-12-06T07:17:13+05:00",
  "version": 3,
  "deals": [
-  {
-   "id": 103,
-   "t": "Kababjees Express — Family Mix BBQ Platter",
-   "emoji": "🍢",
-   "area": "North Nazimabad",
-   "lat": 24.942,
-   "lng": 67.04,
-   "price": 2750,
-   "was": 0,
-   "cuisine": "BBQ",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Kababjees Express, North Nazimabad Block L",
-   "phone": "—",
-   "time": "11 AM – 2 AM",
-   "note": "Reshmi/Seekh/Hunzai kabab + Kastoori/Tandoor/Chicken boti + 4 parathas. Live Foodpanda menu.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Kababjees+Express+North+Nazimabad"
-   },
-   "source": "https://www.foodpanda.pk/restaurant/aayi/kababjees-express-north-nazimabad-block-l",
-   "published": "2026-11-06",
-   "cat": "Food",
-   "thumb": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg"
-  },
-  {
-   "id": 104,
-   "t": "Kababjees Express — 4 Chicken Chatni Roll Deal",
-   "emoji": "🌯",
-   "area": "North Nazimabad",
-   "lat": 24.942,
-   "lng": 67.04,
-   "price": 1099,
-   "was": 0,
-   "cuisine": "Fast Food",
-   "src": [
-    "gg"
-   ],
-   "hrs": 168,
-   "addr": "Kababjees Express, North Nazimabad Block L",
-   "phone": "—",
-   "time": "Weekdays",
-   "note": "Weekday deal — 4 chicken chatni rolls Rs 1099. Live Foodpanda menu.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Kababjees+Express+North+Nazimabad"
-   },
-   "source": "https://www.foodpanda.pk/restaurant/aayi/kababjees-express-north-nazimabad-block-l",
-   "published": "2026-11-06",
-   "cat": "Food",
-   "thumb": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg"
-  },
-  {
-   "id": 105,
-   "t": "BTB & More — BTB Platter (was 2150 → 1720)",
-   "emoji": "🍗",
-   "area": "Gulshan",
-   "lat": 24.92,
-   "lng": 67.097,
-   "price": 1720,
-   "was": 2150,
-   "cuisine": "Fast Food",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "BTB & More, Karachi",
-   "phone": "—",
-   "time": "All day",
-   "note": "4 wings + 4 strips + 4 mozzarella bites + 4 onion rings. Live Foodpanda discount.",
-   "links": {
-    "gg": "https://maps.google.com/?q=BTB+and+More+Karachi"
-   },
-   "source": "https://www.foodpanda.pk/restaurant/s9ok/btb-and-more",
-   "published": "2026-11-06",
-   "cat": "Food",
-   "thumb": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg"
-  },
-  {
-   "id": 106,
-   "t": "BTB & More — Burger + Fries + Drink Combo",
-   "emoji": "🍔",
-   "area": "Gulshan",
-   "lat": 24.92,
-   "lng": 67.097,
-   "price": 1450,
-   "was": 0,
-   "cuisine": "Fast Food",
-   "src": [
-    "gg"
-   ],
-   "hrs": 168,
-   "addr": "BTB & More, Karachi",
-   "phone": "—",
-   "time": "All day",
-   "note": "BTB Deal 1 — any 1 burger, 1 fries, 1 drink. Live Foodpanda menu.",
-   "links": {
-    "gg": "https://maps.google.com/?q=BTB+and+More+Karachi"
-   },
-   "source": "https://www.foodpanda.pk/restaurant/s9ok/btb-and-more",
-   "published": "2026-11-06",
-   "cat": "Food",
-   "thumb": "https://www.themealdb.com/images/media/meals/lgmnff1763789847.jpg"
-  },
   {
    "id": 116,
    "t": "Khaadi — Online Sale up to 70% Off",
@@ -137,33 +31,6 @@
    "thumb": "https://icon.horse/icon/khaadi.com"
   },
   {
-   "id": 117,
-   "t": "Gul Ahmed Ideas — 11.11 Sale flat 40-50%",
-   "emoji": "🧵",
-   "area": "Tariq Road",
-   "lat": 24.867,
-   "lng": 67.048,
-   "price": 0,
-   "was": 0,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg"
-   ],
-   "hrs": 168,
-   "addr": "GulAhmed by Ideas, Tariq Road PECHS + 17 Karachi outlets",
-   "phone": "923212444091",
-   "time": "6–15 Nov 2026",
-   "note": "11.11 sale LIVE — unstitched, pret, men's winter, shoes, bags flat 40/50%. Free shipping PKR 2000+.",
-   "links": {
-    "gg": "https://www.google.com/maps/search/Gul+Ahmed+Ideas+Tariq+Road+Karachi",
-    "web": "https://www.gulahmedshop.com"
-   },
-   "source": "https://www.gulahmedshop.com/blogs/news/11-11-sale",
-   "published": "2026-11-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/3PCViscoseRawSilkEmbroideredSuitIPSTD-78152_Front.jpg"
-  },
-  {
    "id": 118,
    "t": "Limelight — Khaddar Winter 3-Piece 3289 (was 4699)",
    "emoji": "🧥",
@@ -188,7 +55,7 @@
    },
    "source": "https://salecrab.com/limelight-anniversary-sale/",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A2602ST-XSL-014-2PieceKhaddarSuit-Embroidered_Pret_1.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg"
   },
   {
    "id": 119,
@@ -215,7 +82,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0058611115_2.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0271617999_2_copy.jpg"
   },
   {
    "id": 120,
@@ -242,7 +109,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/918-0284.webp"
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp"
   },
   {
    "id": 121,
@@ -1088,19 +955,19 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/918-0284.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
    "auto": true
   },
   {
    "id": 50001,
-   "t": "Diners — Sale up to 47%",
+   "t": "Diners — Sale up to 42%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 47,
+   "off": 42,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1110,7 +977,7 @@
    "addr": "Diners outlets across Karachi — nearest branch map/link se",
    "phone": "03311346377",
    "time": "Live today",
-   "note": "Up to 47% off — brandtijara ne aaj check kiya (Diners outlets Karachi mein).",
+   "note": "Up to 42% off — brandtijara ne aaj check kiya (Diners outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Diners+Karachi",
     "cr": "https://www.brandtijara.com/brands/diners"
@@ -1452,7 +1319,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A2602ST-XSL-014-2PieceKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
    "auto": true
   },
   {
@@ -1592,7 +1459,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0058611115_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0271617999_2_copy.jpg",
    "auto": true
   },
   {
@@ -1789,7 +1656,7 @@
    },
    "source": "https://www.bata.com.pk/products/351-6513",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/918-0284.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
    "auto": true
   },
   {
@@ -1818,7 +1685,7 @@
    },
    "source": "https://www.bata.com.pk/products/561-5089",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/918-0284.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
    "auto": true
   },
   {
@@ -1847,7 +1714,7 @@
    },
    "source": "https://www.bata.com.pk/products/940-6061",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/918-0284.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5551-_1.webp",
    "auto": true
   },
   {
@@ -2050,7 +1917,7 @@
    },
    "source": "https://www.limelight.pk/products/a1839tp-xsl-212",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A2602ST-XSL-014-2PieceKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
    "auto": true
   },
   {
@@ -2079,7 +1946,7 @@
    },
    "source": "https://www.limelight.pk/products/j3457er-fre-168",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A2602ST-XSL-014-2PieceKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
    "auto": true
   },
   {
@@ -2108,7 +1975,36 @@
    },
    "source": "https://www.limelight.pk/products/a1521tp-xsl-014",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A2602ST-XSL-014-2PieceKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A6846ST-SML-597-GripCo-ordSet_2.jpg",
+   "auto": true
+  },
+  {
+   "id": 84393,
+   "t": "Outfitters — Pack Of Hair Pins (was 1490 → 390)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 390,
+   "was": 1490,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 74% off (1490 → 390).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0271-617",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0271-617",
+   "published": "2026-12-06",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0271617999_2_copy.jpg",
    "auto": true
   },
   {
@@ -2137,18 +2033,18 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0653-406",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0058611115_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0271617999_2_copy.jpg",
    "auto": true
   },
   {
-   "id": 73747,
-   "t": "Outfitters — Textured T-Shirt (was 3290 → 1590)",
+   "id": 62388,
+   "t": "Outfitters — Graphic T-Shirt (was 2890 → 1390)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1590,
-   "was": 3290,
+   "price": 1390,
+   "was": 2890,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2159,43 +2055,14 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 52% off (3290 → 1590).",
+   "note": "Outfitters ki official site pe live sale: 52% off (2890 → 1390).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f1896-106",
+    "web": "https://www.outfitters.com.pk/products/f2073-106",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f1896-106",
+   "source": "https://www.outfitters.com.pk/products/f2073-106",
    "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0058611115_2.jpg",
-   "auto": true
-  },
-  {
-   "id": 84481,
-   "t": "Outfitters — Digital Watch With Silicon Straps (was 2290 → 1090)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1090,
-   "was": 2290,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 52% off (2290 → 1090).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0134-623",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0134-623",
-   "published": "2026-12-06",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0058611115_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0271617999_2_copy.jpg",
    "auto": true
   },
   {
