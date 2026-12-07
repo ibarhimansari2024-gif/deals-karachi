@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-07T05:47:27+05:00",
+ "updated": "2026-12-07T14:01:20+05:00",
  "version": 3,
  "deals": [
   {
@@ -55,7 +55,7 @@
    },
    "source": "https://salecrab.com/limelight-anniversary-sale/",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3758ST-SML-034-2PieceSlubKhaddarSuit-Embroidered_Pret_1.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1654CR-FRE-489-FloralKnitCardigan_4.jpg"
   },
   {
    "id": 119,
@@ -82,7 +82,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0088124998_5.jpg"
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1982106110.jpg"
   },
   {
    "id": 120,
@@ -109,7 +109,7 @@
    },
    "source": "https://www.brandtijara.com/in-store/karachi",
    "published": "2026-11-08",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6567_1_1.webp"
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5909_1_1.webp"
   },
   {
    "id": 121,
@@ -955,7 +955,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6567_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5909_1_1.webp",
    "auto": true
   },
   {
@@ -1067,7 +1067,7 @@
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
    },
    "source": "https://www.brandtijara.com/brands/gul-ahmed",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/3PCViscoseRawSilkEmbroideredSuitIPSTD-78152_Front.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/MorningBloomDuvet001.jpg",
    "auto": true
   },
   {
@@ -1095,7 +1095,7 @@
     "cr": "https://www.brandtijara.com/brands/1st-step"
    },
    "source": "https://www.brandtijara.com/brands/1st-step",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/9_ac8c8265-ba5e-40f6-a6dc-eec4923ca828.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/BoyJoggerShoesBlack0650827.webp",
    "auto": true
   },
   {
@@ -1151,7 +1151,7 @@
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
    },
    "source": "https://www.brandtijara.com/brands/alkaram-studio",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MKS-BAS26-007_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-ASCS26-009.jpg",
    "auto": true
   },
   {
@@ -1179,7 +1179,7 @@
     "cr": "https://www.brandtijara.com/brands/generation"
    },
    "source": "https://www.brandtijara.com/brands/generation",
-   "thumb": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26T2132_Teal_Cover.png",
+   "thumb": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26F2692_Fuchsia_Pink_Cover1.png",
    "auto": true
   },
   {
@@ -1235,7 +1235,7 @@
     "cr": "https://www.brandtijara.com/brands/borjan"
    },
    "source": "https://www.brandtijara.com/brands/borjan",
-   "thumb": "https://cdn.shopify.com/s/files/1/0083/8405/3305/files/1_66782ba8-aef7-4bb6-a173-4072ab6021dd.png",
+   "thumb": "https://cdn.shopify.com/s/files/1/0083/8405/3305/files/1_8793ca92-72c4-46cf-8433-10fdca16dc91.png",
    "auto": true
   },
   {
@@ -1291,7 +1291,7 @@
     "cr": "https://www.brandtijara.com/brands/cross-stitch"
    },
    "source": "https://www.brandtijara.com/brands/cross-stitch",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0000_AKS06189copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered-Recovered_0002_1copy.jpg",
    "auto": true
   },
   {
@@ -1319,7 +1319,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3758ST-SML-034-2PieceSlubKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1654CR-FRE-489-FloralKnitCardigan_4.jpg",
    "auto": true
   },
   {
@@ -1459,7 +1459,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0088124998_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1982106110.jpg",
    "auto": true
   },
   {
@@ -1571,7 +1571,7 @@
     "cr": "https://www.brandtijara.com/brands/engine"
    },
    "source": "https://www.brandtijara.com/brands/engine",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/009_48f392d1-6be8-48aa-8752-433369df04ab.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_d6ae88d0-3fbf-4611-8107-d54b738c9aa8.jpg",
    "auto": true
   },
   {
@@ -1656,7 +1656,7 @@
    },
    "source": "https://www.bata.com.pk/products/367-0207",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6567_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5909_1_1.webp",
    "auto": true
   },
   {
@@ -1685,7 +1685,7 @@
    },
    "source": "https://www.bata.com.pk/products/351-6513",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6567_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5909_1_1.webp",
    "auto": true
   },
   {
@@ -1714,7 +1714,7 @@
    },
    "source": "https://www.bata.com.pk/products/561-5089",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6567_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5909_1_1.webp",
    "auto": true
   },
   {
@@ -1892,14 +1892,14 @@
    "auto": true
   },
   {
-   "id": 81369,
-   "t": "Limelight — Dobby Top (was 2399 → 1008)",
+   "id": 75921,
+   "t": "Limelight — Curved Earrings (was 1299 → 399)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1008,
-   "was": 2399,
+   "price": 399,
+   "was": 1299,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1910,25 +1910,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 58% off (2399 → 1008).",
+   "note": "Limelight ki official site pe live sale: 69% off (1299 → 399).",
    "links": {
-    "web": "https://www.limelight.pk/products/g0299tp-med-002",
+    "web": "https://www.limelight.pk/products/j3457er-fre-gdn",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/g0299tp-med-002",
+   "source": "https://www.limelight.pk/products/j3457er-fre-gdn",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3758ST-SML-034-2PieceSlubKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1654CR-FRE-489-FloralKnitCardigan_4.jpg",
    "auto": true
   },
   {
-   "id": 69191,
-   "t": "Limelight — Printed Grip Crop Top (was 2299 → 999)",
+   "id": 89704,
+   "t": "Limelight — Dangle Earrings (was 1099 → 499)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 999,
-   "was": 2299,
+   "price": 499,
+   "was": 1099,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1939,25 +1939,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 57% off (2299 → 999).",
+   "note": "Limelight ki official site pe live sale: 55% off (1099 → 499).",
    "links": {
-    "web": "https://www.limelight.pk/products/w1764tp-xsl-168",
+    "web": "https://www.limelight.pk/products/j3514er-fre-svr",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/w1764tp-xsl-168",
+   "source": "https://www.limelight.pk/products/j3514er-fre-svr",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3758ST-SML-034-2PieceSlubKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1654CR-FRE-489-FloralKnitCardigan_4.jpg",
    "auto": true
   },
   {
-   "id": 63412,
-   "t": "Limelight — 2 Piece Net Suit-Embroidered (Pret) (was 9499 → 4699)",
+   "id": 62825,
+   "t": "Limelight — 2 Piece Grip Suit (Pret) (was 4499 → 2199)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 4699,
-   "was": 9499,
+   "price": 2199,
+   "was": 4499,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1968,14 +1968,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (9499 → 4699).",
+   "note": "Limelight ki official site pe live sale: 51% off (4499 → 2199).",
    "links": {
-    "web": "https://www.limelight.pk/products/p8976st-sml-489",
+    "web": "https://www.limelight.pk/products/a3229st-xsl-034",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/p8976st-sml-489",
+   "source": "https://www.limelight.pk/products/a3229st-xsl-034",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3758ST-SML-034-2PieceSlubKhaddarSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1654CR-FRE-489-FloralKnitCardigan_4.jpg",
    "auto": true
   },
   {
@@ -2004,7 +2004,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0271-617",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0088124998_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1982106110.jpg",
    "auto": true
   },
   {
@@ -2033,7 +2033,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0423-408",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0088124998_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1982106110.jpg",
    "auto": true
   },
   {
@@ -2062,18 +2062,18 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0653-406",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0088124998_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1982106110.jpg",
    "auto": true
   },
   {
-   "id": 84075,
-   "t": "Gul Ahmed — Luxury Pret Rawsilk Trouser (was 3150 → 890)",
+   "id": 61427,
+   "t": "Gul Ahmed — Spring Slumber T-150 Euro Sham Cushion Cover (was 1283 → 385)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 890,
-   "was": 3150,
+   "price": 385,
+   "was": 1283,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2084,25 +2084,25 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 72% off (3150 → 890).",
+   "note": "Gul Ahmed ki official site pe live sale: 70% off (1283 → 385).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/luxury-pret-rawsilk-trouser-ilp-tr-22-14-1-piece",
+    "web": "https://www.gulahmedshop.com/products/spring-slumber-t-150-euro-sham-cushion-cover",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/luxury-pret-rawsilk-trouser-ilp-tr-22-14-1-piece",
+   "source": "https://www.gulahmedshop.com/products/spring-slumber-t-150-euro-sham-cushion-cover",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/3PCViscoseRawSilkEmbroideredSuitIPSTD-78152_Front.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/MorningBloomDuvet001.jpg",
    "auto": true
   },
   {
-   "id": 60125,
-   "t": "Gul Ahmed — Toddler Girls Denim Jackets (was 4990 → 1497)",
+   "id": 66522,
+   "t": "Gul Ahmed — SS22 Goldfinch Block Printed Place Mat (was 1770 → 531)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1497,
-   "was": 4990,
+   "price": 531,
+   "was": 1770,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2113,25 +2113,25 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 70% off (4990 → 1497).",
+   "note": "Gul Ahmed ki official site pe live sale: 70% off (1770 → 531).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/toddler-girls-denim-jackets-tg-jkt-ws24-013",
+    "web": "https://www.gulahmedshop.com/products/ss22-goldfinch-block-printed-place-mat",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/toddler-girls-denim-jackets-tg-jkt-ws24-013",
+   "source": "https://www.gulahmedshop.com/products/ss22-goldfinch-block-printed-place-mat",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/3PCViscoseRawSilkEmbroideredSuitIPSTD-78152_Front.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/MorningBloomDuvet001.jpg",
    "auto": true
   },
   {
-   "id": 85891,
-   "t": "Gul Ahmed — Trouser (was 2190 → 657)",
+   "id": 85760,
+   "t": "Gul Ahmed — Cassia Flora T-300 Euro Sham Cushion Cover (was 1898 → 570)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 657,
-   "was": 2190,
+   "price": 570,
+   "was": 1898,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -2142,14 +2142,14 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 70% off (2190 → 657).",
+   "note": "Gul Ahmed ki official site pe live sale: 70% off (1898 → 570).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/trouser-kg-trkn-ws24-005-tg",
+    "web": "https://www.gulahmedshop.com/products/cassia-flora-t-300-euro-sham-cushion-cover",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/trouser-kg-trkn-ws24-005-tg",
+   "source": "https://www.gulahmedshop.com/products/cassia-flora-t-300-euro-sham-cushion-cover",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/3PCViscoseRawSilkEmbroideredSuitIPSTD-78152_Front.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/MorningBloomDuvet001.jpg",
    "auto": true
   },
   {
@@ -2327,6 +2327,35 @@
    "auto": true
   },
   {
+   "id": 72764,
+   "t": "Alkaram Studio — HOME | BEDSHEET SET (was 4470 → 1291)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1291,
+   "was": 4470,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 71% off (4470 → 1291).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/printed-bedsheet-bs-8-t-200-multi",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/printed-bedsheet-bs-8-t-200-multi",
+   "published": "2026-12-07",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-ASCS26-009.jpg",
+   "auto": true
+  },
+  {
    "id": 84365,
    "t": "Alkaram Studio — UNSTITCHED (was 7480 → 3740)",
    "emoji": "👗",
@@ -2352,7 +2381,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/printed-chamois-silk-saari-sk-27-23-2-rust",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MKS-BAS26-007_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-ASCS26-009.jpg",
    "auto": true
   },
   {
@@ -2381,36 +2410,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/printed-chamois-silk-saari-sk-26-23-2-burgundy",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MKS-BAS26-007_3.jpg",
-   "auto": true
-  },
-  {
-   "id": 71819,
-   "t": "Alkaram Studio — UNSTITCHED (was 4150 → 2075)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2075,
-   "was": 4150,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 50% off (4150 → 2075).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/2-pc-printed-lawn-suit-with-lawn-dupatta-ss-57-1-23-turquoise",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/2-pc-printed-lawn-suit-with-lawn-dupatta-ss-57-1-23-turquoise",
-   "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MKS-BAS26-007_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-ASCS26-009.jpg",
    "auto": true
   },
   {
@@ -2501,14 +2501,14 @@
    "auto": true
   },
   {
-   "id": 77895,
-   "t": "1st Step — Shoulder bag Fawn 0331844 (was 7000 → 3500)",
+   "id": 74553,
+   "t": "1st Step — Light Gold Clutch 0315999 (was 6400 → 3200)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3500,
-   "was": 7000,
+   "price": 3200,
+   "was": 6400,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -2519,25 +2519,25 @@
    "addr": "1st Step — official site, delivery across Karachi",
    "phone": "03111178101",
    "time": "Online sale — jab tak stock hai",
-   "note": "1st Step ki official site pe live sale: 50% off (7000 → 3500).",
+   "note": "1st Step ki official site pe live sale: 50% off (6400 → 3200).",
    "links": {
-    "web": "https://www.1ststep.pk/products/shoulder-bag-fawn-0331844",
+    "web": "https://www.1ststep.pk/products/light-gold-clutch-0315999",
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
-   "source": "https://www.1ststep.pk/products/shoulder-bag-fawn-0331844",
+   "source": "https://www.1ststep.pk/products/light-gold-clutch-0315999",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/9_ac8c8265-ba5e-40f6-a6dc-eec4923ca828.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/BoyJoggerShoesBlack0650827.webp",
    "auto": true
   },
   {
-   "id": 80111,
-   "t": "1st Step — Shoulder bag Green 0331844 (was 7000 → 3500)",
+   "id": 73818,
+   "t": "1st Step — Sneaker Shoes Brown 0120536 (was 11000 → 5500)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3500,
-   "was": 7000,
+   "price": 5500,
+   "was": 11000,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -2548,25 +2548,25 @@
    "addr": "1st Step — official site, delivery across Karachi",
    "phone": "03111178101",
    "time": "Online sale — jab tak stock hai",
-   "note": "1st Step ki official site pe live sale: 50% off (7000 → 3500).",
+   "note": "1st Step ki official site pe live sale: 50% off (11000 → 5500).",
    "links": {
-    "web": "https://www.1ststep.pk/products/shoulder-bag-green-0331844",
+    "web": "https://www.1ststep.pk/products/sneaker-shoes-brown-0120536",
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
-   "source": "https://www.1ststep.pk/products/shoulder-bag-green-0331844",
+   "source": "https://www.1ststep.pk/products/sneaker-shoes-brown-0120536",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/9_ac8c8265-ba5e-40f6-a6dc-eec4923ca828.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/BoyJoggerShoesBlack0650827.webp",
    "auto": true
   },
   {
-   "id": 74048,
-   "t": "1st Step — Shoulder bag Gray 0331844 (was 7000 → 3500)",
+   "id": 82833,
+   "t": "1st Step — Khaki Roman Sandals For Men 0141190 (was 10000 → 5000)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3500,
-   "was": 7000,
+   "price": 5000,
+   "was": 10000,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -2577,14 +2577,14 @@
    "addr": "1st Step — official site, delivery across Karachi",
    "phone": "03111178101",
    "time": "Online sale — jab tak stock hai",
-   "note": "1st Step ki official site pe live sale: 50% off (7000 → 3500).",
+   "note": "1st Step ki official site pe live sale: 50% off (10000 → 5000).",
    "links": {
-    "web": "https://www.1ststep.pk/products/shoulder-bag-gray-0331844",
+    "web": "https://www.1ststep.pk/products/khaki-roman-sandals-for-men-0141190",
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
-   "source": "https://www.1ststep.pk/products/shoulder-bag-gray-0331844",
+   "source": "https://www.1ststep.pk/products/khaki-roman-sandals-for-men-0141190",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/9_ac8c8265-ba5e-40f6-a6dc-eec4923ca828.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/BoyJoggerShoesBlack0650827.webp",
    "auto": true
   },
   {
@@ -2646,35 +2646,6 @@
    "auto": true
   },
   {
-   "id": 70575,
-   "t": "Khas Stores — 3PC Embroidered Khaddar Suit | KKHE-4277 (was 7499 → 5624)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 5624,
-   "was": 7499,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Khas Stores — official site, delivery across Karachi",
-   "phone": "923228660104",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Khas Stores ki official site pe live sale: 25% off (7499 → 5624).",
-   "links": {
-    "web": "https://www.khasstores.com/products/3pc-embroidered-khaddar-suit-kkhe-4277",
-    "gg": "https://www.google.com/maps/search/Khas+Stores+Karachi"
-   },
-   "source": "https://www.khasstores.com/products/3pc-embroidered-khaddar-suit-kkhe-4277",
-   "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/Artboard1copy12-80_b7950642-5e23-4e75-9aa3-0da6694d319b.jpg",
-   "auto": true
-  },
-  {
    "id": 63145,
    "t": "Engine — Men Relaxed Fit Casual Shirt (was 4999 → 1500)",
    "emoji": "👕",
@@ -2700,7 +2671,7 @@
    },
    "source": "https://www.engine.com.pk/products/mc6056-wht",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/009_48f392d1-6be8-48aa-8752-433369df04ab.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_d6ae88d0-3fbf-4611-8107-d54b738c9aa8.jpg",
    "auto": true
   },
   {
@@ -2729,7 +2700,7 @@
    },
    "source": "https://www.engine.com.pk/products/vic044-dny",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/009_48f392d1-6be8-48aa-8752-433369df04ab.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_d6ae88d0-3fbf-4611-8107-d54b738c9aa8.jpg",
    "auto": true
   },
   {
@@ -2758,7 +2729,7 @@
    },
    "source": "https://www.engine.com.pk/products/vic043-lbl",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/009_48f392d1-6be8-48aa-8752-433369df04ab.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_d6ae88d0-3fbf-4611-8107-d54b738c9aa8.jpg",
    "auto": true
   },
   {
@@ -2961,7 +2932,7 @@
    },
    "source": "https://www.crossstitch.pk/products/blanc-bloom",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0000_AKS06189copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered-Recovered_0002_1copy.jpg",
    "auto": true
   },
   {
@@ -2990,7 +2961,7 @@
    },
    "source": "https://www.crossstitch.pk/products/frost-petal",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0000_AKS06189copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered-Recovered_0002_1copy.jpg",
    "auto": true
   },
   {
@@ -3019,7 +2990,7 @@
    },
    "source": "https://www.crossstitch.pk/products/dup-obsidian-bloom",
    "published": "2026-12-07",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0000_AKS06189copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered-Recovered_0002_1copy.jpg",
    "auto": true
   },
   {
