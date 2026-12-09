@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-09T00:58:17+05:00",
+ "updated": "2026-12-09T09:33:44+05:00",
  "version": 3,
  "deals": [
   {
@@ -931,19 +931,19 @@
     "cr": "https://www.brandtijara.com/brands/edenrobe"
    },
    "source": "https://www.brandtijara.com/brands/edenrobe",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/ECMTPCS6-025-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A4622EMTSB6-250.jpg",
    "auto": true
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 50%",
+   "t": "Gul Ahmed — Sale up to 70%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 70,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -953,7 +953,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 70% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -1020,14 +1020,14 @@
   },
   {
    "id": 50007,
-   "t": "Alkaram Studio — Sale up to 45%",
+   "t": "Alkaram Studio — Sale up to 40%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 45,
+   "off": 40,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -1037,7 +1037,7 @@
    "addr": "Alkaram Studio outlets across Karachi — nearest branch map/link se",
    "phone": "923122552726",
    "time": "Live today",
-   "note": "Up to 45% off — brandtijara ne aaj check kiya (Alkaram Studio outlets Karachi mein).",
+   "note": "Up to 40% off — brandtijara ne aaj check kiya (Alkaram Studio outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Alkaram Studio+Karachi",
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
@@ -1211,7 +1211,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1715ST-SML-489-LawnSlubCo-ordSet-Embroidered_4.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4049SU-3PC-597-3PieceKhaddarSuit-Embroidered_Unstitched_3_cf1d9c38-ba68-4b35-8361-c73e2c9dcad6.jpg",
    "auto": true
   },
   {
@@ -1351,7 +1351,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0288609622_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
    "auto": true
   },
   {
@@ -1463,7 +1463,7 @@
     "cr": "https://www.brandtijara.com/brands/engine"
    },
    "source": "https://www.brandtijara.com/brands/engine",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/mj6029-brn_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_jpg_f82a8dc8-9782-4e84-97ff-6415eda845a2.jpg",
    "auto": true
   },
   {
@@ -1491,7 +1491,7 @@
     "cr": "https://www.brandtijara.com/brands/khas-stores"
    },
    "source": "https://www.brandtijara.com/brands/khas-stores",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/Artboard1copy12-80_b7950642-5e23-4e75-9aa3-0da6694d319b.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-embroidered-khaddar-suit-kkhe-4461-printed-khas-stores-453965.jpg",
    "auto": true
   },
   {
@@ -1520,35 +1520,6 @@
    },
    "source": "https://www.brandtijara.com/brands/saya",
    "thumb": "https://saya.pk/cdn/shop/files/SAYA-LOGO-SHOPIFY-STORE-BLACK.png?v=1721719055",
-   "auto": true
-  },
-  {
-   "id": 76659,
-   "t": "Bata — Power - Women (was 7999 → 2399)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2399,
-   "was": 7999,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 70% off (7999 → 2399).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/528-9857",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/528-9857",
-   "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp",
    "auto": true
   },
   {
@@ -1605,6 +1576,35 @@
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
    "source": "https://www.bata.com.pk/products/561-5089",
+   "published": "2026-12-09",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp",
+   "auto": true
+  },
+  {
+   "id": 67089,
+   "t": "Bata — Mocassino - Men (was 7499 → 3749)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 3749,
+   "was": 7499,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (7499 → 3749).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/883-6121",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/883-6121",
    "published": "2026-12-09",
    "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/883-6121-_1.webp",
    "auto": true
@@ -1784,14 +1784,14 @@
    "auto": true
   },
   {
-   "id": 76449,
-   "t": "Limelight — Woolen Blend Sweater (was 5499 → 2750)",
+   "id": 81353,
+   "t": "Limelight — 3 Piece Khaddar Suit- Embroidered (Unstitched) (was 9499 → 4750)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2750,
-   "was": 5499,
+   "price": 4750,
+   "was": 9499,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1802,43 +1802,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (5499 → 2750).",
+   "note": "Limelight ki official site pe live sale: 50% off (9499 → 4750).",
    "links": {
-    "web": "https://www.limelight.pk/products/i9903st-fre-374",
+    "web": "https://www.limelight.pk/products/u4049su-3pc-597",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/i9903st-fre-374",
+   "source": "https://www.limelight.pk/products/u4049su-3pc-597",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1715ST-SML-489-LawnSlubCo-ordSet-Embroidered_4.jpg",
-   "auto": true
-  },
-  {
-   "id": 80494,
-   "t": "Limelight — Woolen Fur Cape (was 5499 → 2750)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2750,
-   "was": 5499,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (5499 → 2750).",
-   "links": {
-    "web": "https://www.limelight.pk/products/i9888cp-fre-034",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/i9888cp-fre-034",
-   "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1715ST-SML-489-LawnSlubCo-ordSet-Embroidered_4.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4049SU-3PC-597-3PieceKhaddarSuit-Embroidered_Unstitched_3_cf1d9c38-ba68-4b35-8361-c73e2c9dcad6.jpg",
    "auto": true
   },
   {
@@ -1867,7 +1838,36 @@
    },
    "source": "https://www.limelight.pk/products/i9902cp-fre-014",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1715ST-SML-489-LawnSlubCo-ordSet-Embroidered_4.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4049SU-3PC-597-3PieceKhaddarSuit-Embroidered_Unstitched_3_cf1d9c38-ba68-4b35-8361-c73e2c9dcad6.jpg",
+   "auto": true
+  },
+  {
+   "id": 63169,
+   "t": "Limelight — Sheen Cardigan (was 6999 → 3500)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 3500,
+   "was": 6999,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 50% off (6999 → 3500).",
+   "links": {
+    "web": "https://www.limelight.pk/products/i9909cr-fre-199",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/i9909cr-fre-199",
+   "published": "2026-12-09",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4049SU-3PC-597-3PieceKhaddarSuit-Embroidered_Unstitched_3_cf1d9c38-ba68-4b35-8361-c73e2c9dcad6.jpg",
    "auto": true
   },
   {
@@ -1896,7 +1896,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0251-617",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0288609622_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
    "auto": true
   },
   {
@@ -1925,7 +1925,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0250-617",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0288609622_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
    "auto": true
   },
   {
@@ -1954,7 +1954,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0246-617",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0288609622_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
    "auto": true
   },
   {
@@ -2157,7 +2157,7 @@
    },
    "source": "https://www.edenrobe.com/products/embroidered-lawn-shirt-ewu5v1-31082as",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/ECMTPCS6-025-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A4622EMTSB6-250.jpg",
    "auto": true
   },
   {
@@ -2186,7 +2186,7 @@
    },
    "source": "https://www.edenrobe.com/products/printed-lawn-shirt-trouser-ewu6m6-017st",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/ECMTPCS6-025-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A4622EMTSB6-250.jpg",
    "auto": true
   },
   {
@@ -2215,7 +2215,7 @@
    },
    "source": "https://www.edenrobe.com/products/printed-lawn-shirt-trouser-ewu6m6-034st",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/ECMTPCS6-025-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A4622EMTSB6-250.jpg",
    "auto": true
   },
   {
@@ -2505,7 +2505,7 @@
    },
    "source": "https://www.khasstores.com/products/3pc-embroidered-unstitched-khaddar-suit-kkhe-3601",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/Artboard1copy12-80_b7950642-5e23-4e75-9aa3-0da6694d319b.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-embroidered-khaddar-suit-kkhe-4461-printed-khas-stores-453965.jpg",
    "auto": true
   },
   {
@@ -2534,7 +2534,7 @@
    },
    "source": "https://www.khasstores.com/products/3pc-embroidered-lawn-suit-kc-4148",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/Artboard1copy12-80_b7950642-5e23-4e75-9aa3-0da6694d319b.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-embroidered-khaddar-suit-kkhe-4461-printed-khas-stores-453965.jpg",
    "auto": true
   },
   {
@@ -2563,7 +2563,7 @@
    },
    "source": "https://www.engine.com.pk/products/fr6027-red",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/mj6029-brn_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_jpg_f82a8dc8-9782-4e84-97ff-6415eda845a2.jpg",
    "auto": true
   },
   {
@@ -2592,7 +2592,7 @@
    },
    "source": "https://www.engine.com.pk/products/fr6024-olv",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/mj6029-brn_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_jpg_f82a8dc8-9782-4e84-97ff-6415eda845a2.jpg",
    "auto": true
   },
   {
@@ -2621,7 +2621,7 @@
    },
    "source": "https://www.engine.com.pk/products/flr062-bge",
    "published": "2026-12-09",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/mj6029-brn_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/0014_jpg_f82a8dc8-9782-4e84-97ff-6415eda845a2.jpg",
    "auto": true
   },
   {
