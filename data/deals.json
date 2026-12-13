@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-13T04:49:10+05:00",
+ "updated": "2026-12-13T15:21:15+05:00",
  "version": 3,
  "deals": [
   {
@@ -388,7 +388,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/571-5414_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/877-6213_1_1.webp",
    "auto": true
   },
   {
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4462SU-3PC-168_8.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1872SW-FRE-091-WoolenBlendShawl_5.jpg",
    "auto": true
   },
   {
@@ -1064,64 +1064,6 @@
    "auto": true
   },
   {
-   "id": 76659,
-   "t": "Bata — Power - Women (was 7999 → 2399)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2399,
-   "was": 7999,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 70% off (7999 → 2399).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/528-9857",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/528-9857",
-   "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/571-5414_1.webp",
-   "auto": true
-  },
-  {
-   "id": 82460,
-   "t": "Bata — Island - Men (was 2499 → 749)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 749,
-   "was": 2499,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 70% off (2499 → 749).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/841-9413",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/841-9413",
-   "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/571-5414_1.webp",
-   "auto": true
-  },
-  {
    "id": 76628,
    "t": "Bata — Mocassino - Men (was 4499 → 2249)",
    "emoji": "👟",
@@ -1147,7 +1089,65 @@
    },
    "source": "https://www.bata.com.pk/products/851-4093",
    "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/571-5414_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/877-6213_1_1.webp",
+   "auto": true
+  },
+  {
+   "id": 84227,
+   "t": "Bata — Power - Junior (10 Years - 14 Years) (was 5499 → 2749)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2749,
+   "was": 5499,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (5499 → 2749).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/451-6210",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/451-6210",
+   "published": "2026-12-13",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/877-6213_1_1.webp",
+   "auto": true
+  },
+  {
+   "id": 85676,
+   "t": "Bata — Power - Junior (10 Years - 14 Years) (was 4999 → 2499)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2499,
+   "was": 4999,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (4999 → 2499).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/451-2211",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/451-2211",
+   "published": "2026-12-13",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/877-6213_1_1.webp",
    "auto": true
   },
   {
@@ -1412,7 +1412,36 @@
    "auto": true
   },
   {
-   "id": 69251,
+   "id": 65713,
+   "t": "Limelight — Embroidered Khaddar Cardigan(Pret) (was 7199 → 1999)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1999,
+   "was": 7199,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 72% off (7199 → 1999).",
+   "links": {
+    "web": "https://www.limelight.pk/products/p5750jk-sml-brd",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/p5750jk-sml-brd",
+   "published": "2026-12-13",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1872SW-FRE-091-WoolenBlendShawl_5.jpg",
+   "auto": true
+  },
+  {
+   "id": 75921,
    "t": "Limelight — Curved Earrings (was 1299 → 399)",
    "emoji": "👗",
    "area": "Karachi (online)",
@@ -1432,12 +1461,12 @@
    "time": "Online sale — jab tak stock hai",
    "note": "Limelight ki official site pe live sale: 69% off (1299 → 399).",
    "links": {
-    "web": "https://www.limelight.pk/products/j3457er-fre-168",
+    "web": "https://www.limelight.pk/products/j3457er-fre-gdn",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/j3457er-fre-168",
+   "source": "https://www.limelight.pk/products/j3457er-fre-gdn",
    "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4462SU-3PC-168_8.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3379ST-SML-034-2PieceKhaddarSuit-Printed_Pret_2.jpg",
    "auto": true
   },
   {
@@ -1466,65 +1495,7 @@
    },
    "source": "https://www.limelight.pk/products/a4018st-xsl-374",
    "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4462SU-3PC-168_8.jpg",
-   "auto": true
-  },
-  {
-   "id": 60414,
-   "t": "Limelight — Lawn Kurti-Embroidered (Pret) (was 4499 → 2199)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2199,
-   "was": 4499,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (4499 → 2199).",
-   "links": {
-    "web": "https://www.limelight.pk/products/a1763tp-xsl-143",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/a1763tp-xsl-143",
-   "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4462SU-3PC-168_8.jpg",
-   "auto": true
-  },
-  {
-   "id": 72917,
-   "t": "Outfitters — Its Summer Graphic T-Shirt (was 1490 → 190)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 190,
-   "was": 1490,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 87% off (1490 → 190).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0375-306",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0375-306",
-   "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0802208801LOWER5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3379ST-SML-034-2PieceKhaddarSuit-Printed_Pret_2.jpg",
    "auto": true
   },
   {
@@ -1586,14 +1557,14 @@
    "auto": true
   },
   {
-   "id": 71383,
-   "t": "Gul Ahmed — Junior Girls Denim Jeans (was 3990 → 1197)",
-   "emoji": "🧵",
+   "id": 77867,
+   "t": "Outfitters — Striped Shorts (was 3090 → 890)",
+   "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1197,
-   "was": 3990,
+   "price": 890,
+   "was": 3090,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1601,17 +1572,17 @@
     "cr"
    ],
    "hrs": 168,
-   "addr": "Gul Ahmed — official site, delivery across Karachi",
-   "phone": "923212444091",
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 70% off (3990 → 1197).",
+   "note": "Outfitters ki official site pe live sale: 71% off (3090 → 890).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/junior-girls-denim-jeans-jg-jns-ss25-003",
-    "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
+    "web": "https://www.outfitters.com.pk/products/f0286-510",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/junior-girls-denim-jeans-jg-jns-ss25-003",
+   "source": "https://www.outfitters.com.pk/products/f0286-510",
    "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Tissue-Silk-Dupatta-Printed-Charmeuse-Silk-Shirt-Printed-Charmeuse-Silk-Trouser-Gulahmed-S-62041-Front.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0802208801LOWER5.jpg",
    "auto": true
   },
   {
@@ -1668,6 +1639,35 @@
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
    "source": "https://www.gulahmedshop.com/products/yarn-dyed-dupatta-ipd-44608",
+   "published": "2026-12-13",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Tissue-Silk-Dupatta-Printed-Charmeuse-Silk-Shirt-Printed-Charmeuse-Silk-Trouser-Gulahmed-S-62041-Front.jpg",
+   "auto": true
+  },
+  {
+   "id": 76335,
+   "t": "Gul Ahmed — yarn-dyed Dupatta (was 2590 → 1295)",
+   "emoji": "🧵",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1295,
+   "was": 2590,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Gul Ahmed — official site, delivery across Karachi",
+   "phone": "923212444091",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Gul Ahmed ki official site pe live sale: 50% off (2590 → 1295).",
+   "links": {
+    "web": "https://www.gulahmedshop.com/products/yarn-dyed-dupatta-ipd-44606",
+    "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
+   },
+   "source": "https://www.gulahmedshop.com/products/yarn-dyed-dupatta-ipd-44606",
    "published": "2026-12-13",
    "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Tissue-Silk-Dupatta-Printed-Charmeuse-Silk-Shirt-Printed-Charmeuse-Silk-Trouser-Gulahmed-S-62041-Front.jpg",
    "auto": true
@@ -1847,35 +1847,6 @@
    "auto": true
   },
   {
-   "id": 70324,
-   "t": "Alkaram Studio — HOME | BEDSHEET SET (was 9640 → 3291)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 3291,
-   "was": 9640,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 66% off (9640 → 3291).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/dyed-satin-bedsheet-bs-29-t-300-light-brown",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/dyed-satin-bedsheet-bs-29-t-300-light-brown",
-   "published": "2026-12-13",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BDS-193_1_6bf385ae-5a32-4a44-9b1f-d03dd981ed76.jpg",
-   "auto": true
-  },
-  {
    "id": 81626,
    "t": "Alkaram Studio — HOME | BEDSHEET SET (was 9640 → 3291)",
    "emoji": "👗",
@@ -1929,6 +1900,35 @@
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
    "source": "https://www.alkaramstudio.com/products/printed-bedsheet-bs-14-t-150",
+   "published": "2026-12-13",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BDS-193_1_6bf385ae-5a32-4a44-9b1f-d03dd981ed76.jpg",
+   "auto": true
+  },
+  {
+   "id": 70468,
+   "t": "Alkaram Studio — HOME | BEDSHEET SET (was 4890 → 2490)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2490,
+   "was": 4890,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 49% off (4890 → 2490).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-193-multi",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-193-multi",
    "published": "2026-12-13",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BDS-193_1_6bf385ae-5a32-4a44-9b1f-d03dd981ed76.jpg",
    "auto": true
