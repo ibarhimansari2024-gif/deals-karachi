@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-18T01:51:03+05:00",
+ "updated": "2026-12-18T04:58:33+05:00",
  "version": 3,
  "deals": [
   {
@@ -449,14 +449,14 @@
   },
   {
    "id": 50003,
-   "t": "Edenrobe — Sale up to 61%",
+   "t": "Edenrobe — Sale up to 60%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 61,
+   "off": 60,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -466,7 +466,7 @@
    "addr": "Edenrobe outlets across Karachi — nearest branch map/link se",
    "phone": "923233841787",
    "time": "Live today",
-   "note": "Up to 61% off — brandtijara ne aaj check kiya (Edenrobe outlets Karachi mein).",
+   "note": "Up to 60% off — brandtijara ne aaj check kiya (Edenrobe outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Edenrobe+Karachi",
     "cr": "https://www.brandtijara.com/brands/edenrobe"
@@ -477,14 +477,14 @@
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 50%",
+   "t": "Gul Ahmed — Sale up to 70%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 70,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -494,7 +494,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 70% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A0392SU-SML-227_5_-3PieceSatinSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
@@ -897,14 +897,14 @@
   },
   {
    "id": 50019,
-   "t": "Servis — Sale up to 25%",
+   "t": "Servis — Sale up to 30%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 25,
+   "off": 30,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -914,7 +914,7 @@
    "addr": "Servis outlets across Karachi — nearest branch map/link se",
    "phone": "03001234567",
    "time": "Live today",
-   "note": "Up to 25% off — brandtijara ne aaj check kiya (Servis outlets Karachi mein).",
+   "note": "Up to 30% off — brandtijara ne aaj check kiya (Servis outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Servis+Karachi",
     "cr": "https://www.brandtijara.com/brands/servis"
@@ -1354,35 +1354,6 @@
    "auto": true
   },
   {
-   "id": 65713,
-   "t": "Limelight — Embroidered Khaddar Cardigan(Pret) (was 7199 → 1999)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1999,
-   "was": 7199,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 72% off (7199 → 1999).",
-   "links": {
-    "web": "https://www.limelight.pk/products/p5750jk-sml-brd",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/p5750jk-sml-brd",
-   "published": "2026-12-18",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
-   "auto": true
-  },
-  {
    "id": 77338,
    "t": "Limelight — Jacquard Shirt-Embellished (Pret) (was 7499 → 3599)",
    "emoji": "👗",
@@ -1408,7 +1379,7 @@
    },
    "source": "https://www.limelight.pk/products/p8786sh-xsl-610",
    "published": "2026-12-18",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A0392SU-SML-227_5_-3PieceSatinSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
@@ -1437,18 +1408,18 @@
    },
    "source": "https://www.limelight.pk/products/a2405st-xsl-034",
    "published": "2026-12-18",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A0392SU-SML-227_5_-3PieceSatinSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
-   "id": 82839,
-   "t": "Outfitters — Resort Collar Shirt (was 3990 → 1190)",
-   "emoji": "👕",
+   "id": 77845,
+   "t": "Limelight — Silk Co-ord Set (was 5499 → 2699)",
+   "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1190,
-   "was": 3990,
+   "price": 2699,
+   "was": 5499,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1456,46 +1427,17 @@
     "cr"
    ],
    "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 70% off (3990 → 1190).",
+   "note": "Limelight ki official site pe live sale: 51% off (5499 → 2699).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0782-103",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+    "web": "https://www.limelight.pk/products/a4041st-xsl-168",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0782-103",
+   "source": "https://www.limelight.pk/products/a4041st-xsl-168",
    "published": "2026-12-18",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
-   "auto": true
-  },
-  {
-   "id": 63770,
-   "t": "Outfitters — Rope Stud Earrings (was 1290 → 590)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 590,
-   "was": 1290,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 54% off (1290 → 590).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0513-217",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0513-217",
-   "published": "2026-12-18",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A0392SU-SML-227_5_-3PieceSatinSuit-Embroidered_Pret.jpg",
    "auto": true
   },
   {
@@ -1523,6 +1465,64 @@
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
    "source": "https://www.outfitters.com.pk/products/f1475-206",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
+   "auto": true
+  },
+  {
+   "id": 79084,
+   "t": "Outfitters — Soccer Themed Drawstring Bag (was 1890 → 890)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 890,
+   "was": 1890,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0053-513",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0053-513",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
+   "auto": true
+  },
+  {
+   "id": 60789,
+   "t": "Outfitters — Coco Bliss Body Mist (was 1690 → 790)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 790,
+   "was": 1690,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 53% off (1690 → 790).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0108-224",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0108-224",
    "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
    "auto": true
