@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-17T04:33:23+05:00",
+ "updated": "2026-12-17T08:30:38+05:00",
  "version": 3,
  "deals": [
   {
@@ -477,14 +477,14 @@
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 70%",
+   "t": "Gul Ahmed — Sale up to 50%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 70,
+   "off": 50,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -494,7 +494,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 70% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 50% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -533,14 +533,14 @@
   },
   {
    "id": 50006,
-   "t": "Walkeaze — Sale up to 50%",
+   "t": "Walkeaze — Sale up to 20%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 20,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -550,7 +550,7 @@
    "addr": "Walkeaze outlets across Karachi — nearest branch map/link se",
    "phone": "03313274466",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Walkeaze outlets Karachi mein).",
+   "note": "Up to 20% off — brandtijara ne aaj check kiya (Walkeaze outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Walkeaze+Karachi",
     "cr": "https://www.brandtijara.com/brands/walkeaze"
@@ -589,14 +589,14 @@
   },
   {
    "id": 50008,
-   "t": "Generation — Sale up to 50%",
+   "t": "Generation — Sale up to 60%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 60,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -606,7 +606,7 @@
    "addr": "Generation outlets across Karachi — nearest branch map/link se",
    "phone": "923337488134",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Generation outlets Karachi mein).",
+   "note": "Up to 60% off — brandtijara ne aaj check kiya (Generation outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Generation+Karachi",
     "cr": "https://www.brandtijara.com/brands/generation"
@@ -1760,35 +1760,6 @@
    "auto": true
   },
   {
-   "id": 61686,
-   "t": "Alkaram Studio — HOME | BEDSHEET SET (was 6610 → 1890)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1890,
-   "was": 6610,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 71% off (6610 → 1890).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/printed-cotton-bedsheet-bs-18-t-200-multi",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/printed-cotton-bedsheet-bs-18-t-200-multi",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-ASCS26-005.jpg",
-   "auto": true
-  },
-  {
    "id": 89378,
    "t": "Alkaram Studio — HOME | BEDSHEET SET (was 4470 → 1291)",
    "emoji": "👗",
@@ -1842,6 +1813,35 @@
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
    "source": "https://www.alkaramstudio.com/products/acrylic-shawl-gfsh102-brown",
+   "published": "2026-12-17",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-ASCS26-005.jpg",
+   "auto": true
+  },
+  {
+   "id": 78997,
+   "t": "Alkaram Studio — Acrylic Shawl (was 2890 → 1445)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1445,
+   "was": 2890,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 50% off (2890 → 1445).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/ak-fashion-others-wraps-gfsh100-brown",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/ak-fashion-others-wraps-gfsh100-brown",
    "published": "2026-12-17",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-ASCS26-005.jpg",
    "auto": true
