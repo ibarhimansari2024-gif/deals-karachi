@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-17T21:47:26+05:00",
+ "updated": "2026-12-18T01:51:03+05:00",
  "version": 3,
  "deals": [
   {
@@ -388,7 +388,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-5454_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1184_1_1.webp",
    "auto": true
   },
   {
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4132SU-3PC-489_1_-3PieceLawnSuit-Embroidered_Unstitched_7b5f6d50-2d3e-42c9-8d9c-e53a268235ec.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
    "auto": true
   },
   {
@@ -1064,37 +1064,8 @@
    "auto": true
   },
   {
-   "id": 68805,
-   "t": "Bata — Bata - Women (was 1599 → 799)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 799,
-   "was": 1599,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (1599 → 799).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/671-5454",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/671-5454",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-5454_1_1.webp",
-   "auto": true
-  },
-  {
-   "id": 64880,
-   "t": "Bata — Bata - Women (was 1799 → 899)",
+   "id": 70584,
+   "t": "Bata — Bubble Gummers - Kids (5 Years - 10 Years) (was 1799 → 899)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
@@ -1113,23 +1084,23 @@
    "time": "Online sale — jab tak stock hai",
    "note": "Bata ki official site pe live sale: 50% off (1799 → 899).",
    "links": {
-    "web": "https://www.bata.com.pk/products/561-5514",
+    "web": "https://www.bata.com.pk/products/372-9046",
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
-   "source": "https://www.bata.com.pk/products/561-5514",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-5454_1_1.webp",
+   "source": "https://www.bata.com.pk/products/372-9046",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1184_1_1.webp",
    "auto": true
   },
   {
-   "id": 75518,
-   "t": "Bata — Bata - Men (was 6499 → 3249)",
+   "id": 76732,
+   "t": "Bata — B-first - Kids (5 Years - 10 Years) (was 2599 → 1299)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3249,
-   "was": 6499,
+   "price": 1299,
+   "was": 2599,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1140,14 +1111,43 @@
    "addr": "Bata — official site, delivery across Karachi",
    "phone": "04232761261",
    "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (6499 → 3249).",
+   "note": "Bata ki official site pe live sale: 50% off (2599 → 1299).",
    "links": {
-    "web": "https://www.bata.com.pk/products/851-6570",
+    "web": "https://www.bata.com.pk/products/351-1088",
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
-   "source": "https://www.bata.com.pk/products/851-6570",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-5454_1_1.webp",
+   "source": "https://www.bata.com.pk/products/351-1088",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1184_1_1.webp",
+   "auto": true
+  },
+  {
+   "id": 66697,
+   "t": "Bata — Northstar - Men (was 5499 → 2749)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2749,
+   "was": 5499,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (5499 → 2749).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/851-1182",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/851-1182",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1184_1_1.webp",
    "auto": true
   },
   {
@@ -1175,7 +1175,7 @@
     "gg": "https://www.google.com/maps/search/Hush+Puppies+Karachi"
    },
    "source": "https://www.hushpuppies.com.pk/products/hd-mn-0022-f",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0016/0074/9623/products/IMG_9244.jpg",
    "auto": true
   },
@@ -1204,7 +1204,7 @@
     "gg": "https://www.google.com/maps/search/Hush+Puppies+Karachi"
    },
    "source": "https://www.hushpuppies.com.pk/products/hd-mn-44",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0016/0074/9623/products/IMG_9244.jpg",
    "auto": true
   },
@@ -1233,18 +1233,18 @@
     "gg": "https://www.google.com/maps/search/Hush+Puppies+Karachi"
    },
    "source": "https://www.hushpuppies.com.pk/products/hd-mn-0045",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0016/0074/9623/products/IMG_9244.jpg",
    "auto": true
   },
   {
    "id": 87679,
-   "t": "Servis — Men Casual Shoes (was 5999 → 4499)",
+   "t": "Servis — Men Casual Shoes (was 5999 → 4199)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 4499,
+   "price": 4199,
    "was": 5999,
    "cuisine": "Footwear",
    "cat": "Fashion",
@@ -1256,24 +1256,24 @@
    "addr": "Servis — official site, delivery across Karachi",
    "phone": "03001234567",
    "time": "Online sale — jab tak stock hai",
-   "note": "Servis ki official site pe live sale: 25% off (5999 → 4499).",
+   "note": "Servis ki official site pe live sale: 30% off (5999 → 4199).",
    "links": {
     "web": "https://www.servis.pk/products/m-dc-0200160-d-brown",
     "gg": "https://www.google.com/maps/search/Servis+Karachi"
    },
    "source": "https://www.servis.pk/products/m-dc-0200160-d-brown",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0055/5525/7462/files/M-DC-0200160D.BROWN.jpg",
    "auto": true
   },
   {
    "id": 73211,
-   "t": "Servis — Men Casual Shoes (was 5999 → 4499)",
+   "t": "Servis — Men Casual Shoes (was 5999 → 4199)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 4499,
+   "price": 4199,
    "was": 5999,
    "cuisine": "Footwear",
    "cat": "Fashion",
@@ -1285,24 +1285,24 @@
    "addr": "Servis — official site, delivery across Karachi",
    "phone": "03001234567",
    "time": "Online sale — jab tak stock hai",
-   "note": "Servis ki official site pe live sale: 25% off (5999 → 4499).",
+   "note": "Servis ki official site pe live sale: 30% off (5999 → 4199).",
    "links": {
     "web": "https://www.servis.pk/products/m-dc-0200160-black",
     "gg": "https://www.google.com/maps/search/Servis+Karachi"
    },
    "source": "https://www.servis.pk/products/m-dc-0200160-black",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0055/5525/7462/files/M-DC-0200160D.BROWN.jpg",
    "auto": true
   },
   {
    "id": 62432,
-   "t": "Servis — Men Formal Shoes (was 9999 → 7499)",
+   "t": "Servis — Men Formal Shoes (was 9999 → 6999)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 7499,
+   "price": 6999,
    "was": 9999,
    "cuisine": "Footwear",
    "cat": "Fashion",
@@ -1314,13 +1314,13 @@
    "addr": "Servis — official site, delivery across Karachi",
    "phone": "03001234567",
    "time": "Online sale — jab tak stock hai",
-   "note": "Servis ki official site pe live sale: 25% off (9999 → 7499).",
+   "note": "Servis ki official site pe live sale: 30% off (9999 → 6999).",
    "links": {
     "web": "https://www.servis.pk/products/m-dc-0200152-tan",
     "gg": "https://www.google.com/maps/search/Servis+Karachi"
    },
    "source": "https://www.servis.pk/products/m-dc-0200152-tan",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0055/5525/7462/files/M-DC-0200160D.BROWN.jpg",
    "auto": true
   },
@@ -1349,19 +1349,19 @@
     "gg": "https://www.google.com/maps/search/Borjan+Karachi"
    },
    "source": "https://www.borjan.com.pk/products/bm7518-grey-men-sneakers",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0083/8405/3305/files/CS0B20049.jpg",
    "auto": true
   },
   {
-   "id": 65441,
-   "t": "Limelight — Viscose Pishwas-Embroidered (Pret) (was 5699 → 2799)",
+   "id": 65713,
+   "t": "Limelight — Embroidered Khaddar Cardigan(Pret) (was 7199 → 1999)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2799,
-   "was": 5699,
+   "price": 1999,
+   "was": 7199,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1372,25 +1372,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (5699 → 2799).",
+   "note": "Limelight ki official site pe live sale: 72% off (7199 → 1999).",
    "links": {
-    "web": "https://www.limelight.pk/products/p9704ps-lrg-565",
+    "web": "https://www.limelight.pk/products/p5750jk-sml-brd",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/p9704ps-lrg-565",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4132SU-3PC-489_1_-3PieceLawnSuit-Embroidered_Unstitched_7b5f6d50-2d3e-42c9-8d9c-e53a268235ec.jpg",
+   "source": "https://www.limelight.pk/products/p5750jk-sml-brd",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
    "auto": true
   },
   {
-   "id": 88513,
-   "t": "Limelight — Silk Co ord set (was 4699 → 2299)",
+   "id": 77338,
+   "t": "Limelight — Jacquard Shirt-Embellished (Pret) (was 7499 → 3599)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2299,
-   "was": 4699,
+   "price": 3599,
+   "was": 7499,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1401,25 +1401,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (4699 → 2299).",
+   "note": "Limelight ki official site pe live sale: 52% off (7499 → 3599).",
    "links": {
-    "web": "https://www.limelight.pk/products/a5991st-xsl-034",
+    "web": "https://www.limelight.pk/products/p8786sh-xsl-610",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a5991st-xsl-034",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4132SU-3PC-489_1_-3PieceLawnSuit-Embroidered_Unstitched_7b5f6d50-2d3e-42c9-8d9c-e53a268235ec.jpg",
+   "source": "https://www.limelight.pk/products/p8786sh-xsl-610",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
    "auto": true
   },
   {
-   "id": 61882,
-   "t": "Limelight — Silk Co ord set (was 4899 → 2399)",
+   "id": 68420,
+   "t": "Limelight — Silk Co-ord Set (was 7499 → 3699)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2399,
-   "was": 4899,
+   "price": 3699,
+   "was": 7499,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1430,43 +1430,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (4899 → 2399).",
+   "note": "Limelight ki official site pe live sale: 51% off (7499 → 3699).",
    "links": {
-    "web": "https://www.limelight.pk/products/a5757st-xsl-034",
+    "web": "https://www.limelight.pk/products/a2405st-xsl-034",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a5757st-xsl-034",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4132SU-3PC-489_1_-3PieceLawnSuit-Embroidered_Unstitched_7b5f6d50-2d3e-42c9-8d9c-e53a268235ec.jpg",
-   "auto": true
-  },
-  {
-   "id": 88695,
-   "t": "Outfitters — PACK OF 2-HAIR Clips (was 1390 → 190)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 190,
-   "was": 1390,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 86% off (1390 → 190).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0250-617",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0250-617",
-   "published": "2026-12-17",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
+   "source": "https://www.limelight.pk/products/a2405st-xsl-034",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4685SD-2PC-014-2PieceKhaddarSuit-Printed_Unstitched_1_c8d97660-3bdc-4ff2-b4e1-9bc99591b215.jpg",
    "auto": true
   },
   {
@@ -1494,7 +1465,7 @@
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
    "source": "https://www.outfitters.com.pk/products/f0782-103",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
    "auto": true
   },
@@ -1523,7 +1494,36 @@
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
    "source": "https://www.outfitters.com.pk/products/f0513-217",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
+   "auto": true
+  },
+  {
+   "id": 89940,
+   "t": "Outfitters — Super Cropped T-Shirt (was 1890 → 890)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 890,
+   "was": 1890,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f1475-206",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f1475-206",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1075103901_28.jpg",
    "auto": true
   },
@@ -1552,7 +1552,7 @@
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
    "source": "https://www.gulahmedshop.com/products/yarn-dyed-dupatta-ipd-44608",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/nova-prime-ch-unstitched-fabric-washnwear-dark-grey-fullshot-Top.jpg",
    "auto": true
   },
@@ -1581,7 +1581,7 @@
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
    "source": "https://www.gulahmedshop.com/products/yarn-dyed-dupatta-ipd-44605",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/nova-prime-ch-unstitched-fabric-washnwear-dark-grey-fullshot-Top.jpg",
    "auto": true
   },
@@ -1610,7 +1610,7 @@
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
    "source": "https://www.gulahmedshop.com/products/yarn-dyed-dupatta-ipd-44606",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/nova-prime-ch-unstitched-fabric-washnwear-dark-grey-fullshot-Top.jpg",
    "auto": true
   },
@@ -1639,7 +1639,7 @@
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
    "source": "https://www.diners.com.pk/products/fwsl050-silver",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/US0583-L-Brown-02.webp",
    "auto": true
   },
@@ -1668,7 +1668,7 @@
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
    "source": "https://www.diners.com.pk/products/ladies-formal-sandals-lsd-0006-black",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/US0583-L-Brown-02.webp",
    "auto": true
   },
@@ -1697,7 +1697,7 @@
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
    "source": "https://www.diners.com.pk/products/ladies-formal-sandals-6",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/US0583-L-Brown-02.webp",
    "auto": true
   },
@@ -1726,7 +1726,7 @@
     "gg": "https://www.google.com/maps/search/Edenrobe+Karachi"
    },
    "source": "https://www.edenrobe.com/products/embroidered-twill-shirt-trouser-ewu24v14-30258st",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/0N9A8523_EMTSB6-252.jpg",
    "auto": true
   },
@@ -1755,7 +1755,7 @@
     "gg": "https://www.google.com/maps/search/Edenrobe+Karachi"
    },
    "source": "https://www.edenrobe.com/products/embroidered-twill-shirt-trouser-ewu24v14-30257st",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/0N9A8523_EMTSB6-252.jpg",
    "auto": true
   },
@@ -1784,7 +1784,7 @@
     "gg": "https://www.google.com/maps/search/Edenrobe+Karachi"
    },
    "source": "https://www.edenrobe.com/products/embroidered-lawn-shirt-ewu5v1-31480s",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/0N9A8523_EMTSB6-252.jpg",
    "auto": true
   },
@@ -1813,7 +1813,7 @@
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
    "source": "https://www.alkaramstudio.com/products/printed-cotton-bedsheet-bs-20-t-200-multi",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/R-MT-101_1_bc6f1f17-aea9-42c9-a76b-1fb9f9965903.jpg",
    "auto": true
   },
@@ -1842,7 +1842,7 @@
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
    "source": "https://www.alkaramstudio.com/products/rtw-trouser-r-mt-101-white",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/R-MT-101_1_bc6f1f17-aea9-42c9-a76b-1fb9f9965903.jpg",
    "auto": true
   },
@@ -1871,7 +1871,7 @@
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
    "source": "https://www.alkaramstudio.com/products/rtw-abaya-stole-mde154-2-2p26-pink",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/R-MT-101_1_bc6f1f17-aea9-42c9-a76b-1fb9f9965903.jpg",
    "auto": true
   },
@@ -1900,7 +1900,7 @@
     "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
    },
    "source": "https://www.walkeaze.com/products/98442s-softy",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-heel-75651s-walkeaze-2426317.jpg",
    "auto": true
   },
@@ -1929,7 +1929,7 @@
     "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
    },
    "source": "https://www.walkeaze.com/products/15382b-school-bag",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-heel-75651s-walkeaze-2426317.jpg",
    "auto": true
   },
@@ -1958,7 +1958,7 @@
     "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
    },
    "source": "https://www.walkeaze.com/products/40980s-loaffers",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-heel-75651s-walkeaze-2426317.jpg",
    "auto": true
   },
@@ -1987,7 +1987,7 @@
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
    "source": "https://www.1ststep.pk/products/shoulder-bag-blue-0331837",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_955b3a66-d5c1-4215-baf7-dc4fb34a90f1.webp",
    "auto": true
   },
@@ -2016,7 +2016,7 @@
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
    "source": "https://www.1ststep.pk/products/shoulder-bag-peach-0331837",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_955b3a66-d5c1-4215-baf7-dc4fb34a90f1.webp",
    "auto": true
   },
@@ -2045,7 +2045,7 @@
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
    "source": "https://www.1ststep.pk/products/martin-brown-loafers-0130847",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_955b3a66-d5c1-4215-baf7-dc4fb34a90f1.webp",
    "auto": true
   },
@@ -2074,7 +2074,7 @@
     "gg": "https://www.google.com/maps/search/Khas+Stores+Karachi"
    },
    "source": "https://www.khasstores.com/products/wool-shawl-olive-green",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-stitched-printed-khaddar-suit-rtw-kkh-4401-printed-khas-stores-570409.jpg",
    "auto": true
   },
@@ -2103,7 +2103,7 @@
     "gg": "https://www.google.com/maps/search/Khas+Stores+Karachi"
    },
    "source": "https://www.khasstores.com/products/wool-shawl-dark-grey-1",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-stitched-printed-khaddar-suit-rtw-kkh-4401-printed-khas-stores-570409.jpg",
    "auto": true
   },
@@ -2132,7 +2132,7 @@
     "gg": "https://www.google.com/maps/search/Khas+Stores+Karachi"
    },
    "source": "https://www.khasstores.com/products/wool-shawl-green",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-stitched-printed-khaddar-suit-rtw-kkh-4401-printed-khas-stores-570409.jpg",
    "auto": true
   },
@@ -2161,7 +2161,7 @@
     "gg": "https://www.google.com/maps/search/Engine+Karachi"
    },
    "source": "https://www.engine.com.pk/products/ie6119-owt",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/007_482516fd-47cf-4513-a940-8737632fe35f.jpg",
    "auto": true
   },
@@ -2190,7 +2190,7 @@
     "gg": "https://www.google.com/maps/search/Engine+Karachi"
    },
    "source": "https://www.engine.com.pk/products/ie6124-chr",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/007_482516fd-47cf-4513-a940-8737632fe35f.jpg",
    "auto": true
   },
@@ -2219,7 +2219,7 @@
     "gg": "https://www.google.com/maps/search/Engine+Karachi"
    },
    "source": "https://www.engine.com.pk/products/ir6020-hpk",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/007_482516fd-47cf-4513-a940-8737632fe35f.jpg",
    "auto": true
   },
@@ -2248,7 +2248,7 @@
     "gg": "https://www.google.com/maps/search/Lakhany+Karachi"
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-192",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_4099_f50be44f-387e-4286-858b-c4d777ec4cd0.jpg",
    "auto": true
   },
@@ -2277,7 +2277,7 @@
     "gg": "https://www.google.com/maps/search/Lakhany+Karachi"
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-188",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_4099_f50be44f-387e-4286-858b-c4d777ec4cd0.jpg",
    "auto": true
   },
@@ -2306,7 +2306,7 @@
     "gg": "https://www.google.com/maps/search/Lakhany+Karachi"
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-181",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_4099_f50be44f-387e-4286-858b-c4d777ec4cd0.jpg",
    "auto": true
   },
@@ -2335,7 +2335,7 @@
     "gg": "https://www.google.com/maps/search/Amir+Adnan+Karachi"
    },
    "source": "https://www.amiradnan.com/products/slim-fit-black-emb-shirt-collar-suit",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/SlimFitEmbBandCollarKurtaPajama_1.jpg",
    "auto": true
   },
@@ -2364,7 +2364,7 @@
     "gg": "https://www.google.com/maps/search/Amir+Adnan+Karachi"
    },
    "source": "https://www.amiradnan.com/products/slim-fit-reflecting-pond-emb-band-collar-slightly-defected-kurta-pajama",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/SlimFitEmbBandCollarKurtaPajama_1.jpg",
    "auto": true
   },
@@ -2393,7 +2393,7 @@
     "gg": "https://www.google.com/maps/search/Amir+Adnan+Karachi"
    },
    "source": "https://www.amiradnan.com/products/classic-fit-blue-emb-shirt-collar-slightly-defected-kameez-shalwar",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/SlimFitEmbBandCollarKurtaPajama_1.jpg",
    "auto": true
   },
@@ -2422,7 +2422,7 @@
     "gg": "https://www.google.com/maps/search/Cross+Stitch+Karachi"
    },
    "source": "https://www.crossstitch.pk/products/blanc-bloom",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered-Recovered-Recovered-Recovered_0000_AKS04908.jpg",
    "auto": true
   },
@@ -2451,7 +2451,7 @@
     "gg": "https://www.google.com/maps/search/Cross+Stitch+Karachi"
    },
    "source": "https://www.crossstitch.pk/products/moon-lace",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered-Recovered-Recovered-Recovered_0000_AKS04908.jpg",
    "auto": true
   },
@@ -2480,7 +2480,7 @@
     "gg": "https://www.google.com/maps/search/Insignia+Karachi"
    },
    "source": "https://www.insignia.com.pk/products/formal-pumps-if6058-black",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/0490/2443/4341/files/1_ffbd197f-c042-4cae-b051-b7e5fa218cdc.jpg",
    "auto": true
   }
