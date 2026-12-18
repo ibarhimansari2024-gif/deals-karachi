@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-18T04:58:33+05:00",
+ "updated": "2026-12-18T09:11:18+05:00",
  "version": 3,
  "deals": [
   {
@@ -1354,35 +1354,6 @@
    "auto": true
   },
   {
-   "id": 77338,
-   "t": "Limelight — Jacquard Shirt-Embellished (Pret) (was 7499 → 3599)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 3599,
-   "was": 7499,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 52% off (7499 → 3599).",
-   "links": {
-    "web": "https://www.limelight.pk/products/p8786sh-xsl-610",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/p8786sh-xsl-610",
-   "published": "2026-12-18",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A0392SU-SML-227_5_-3PieceSatinSuit-Embroidered_Pret.jpg",
-   "auto": true
-  },
-  {
    "id": 68420,
    "t": "Limelight — Silk Co-ord Set (was 7499 → 3699)",
    "emoji": "👗",
@@ -1436,6 +1407,35 @@
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
    "source": "https://www.limelight.pk/products/a4041st-xsl-168",
+   "published": "2026-12-18",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A0392SU-SML-227_5_-3PieceSatinSuit-Embroidered_Pret.jpg",
+   "auto": true
+  },
+  {
+   "id": 69936,
+   "t": "Limelight — 3 Piece Satin Suit-Embroidered (Pret) (was 13999 → 6999)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 6999,
+   "was": 13999,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 50% off (13999 → 6999).",
+   "links": {
+    "web": "https://www.limelight.pk/products/a0392su-xsl-227",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/a0392su-xsl-227",
    "published": "2026-12-18",
    "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A0392SU-SML-227_5_-3PieceSatinSuit-Embroidered_Pret.jpg",
    "auto": true
