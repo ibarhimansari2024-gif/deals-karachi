@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-19T01:44:37+05:00",
+ "updated": "2026-12-19T04:56:27+05:00",
  "version": 3,
  "deals": [
   {
@@ -477,14 +477,14 @@
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 70%",
+   "t": "Gul Ahmed — Sale up to 50%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 70,
+   "off": 50,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -494,7 +494,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 70% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 50% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3983ST-SML-582-2PieceYarnDyedSuit-Embroidered_Pret_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1594ST-SML-633-2PieceJacquardSuit-Embroidered_Pret_2.jpg",
    "auto": true
   },
   {
@@ -892,7 +892,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0270605005SUIT_7.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0096622999_thumbnail_copy2.jpg",
    "auto": true
   },
   {
@@ -1437,7 +1437,7 @@
    },
    "source": "https://www.limelight.pk/products/ar50074-xsl-014",
    "published": "2026-12-19",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3983ST-SML-582-2PieceYarnDyedSuit-Embroidered_Pret_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1594ST-SML-633-2PieceJacquardSuit-Embroidered_Pret_2.jpg",
    "auto": true
   },
   {
@@ -1466,7 +1466,7 @@
    },
    "source": "https://www.limelight.pk/products/a5005st-xsl-199",
    "published": "2026-12-19",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3983ST-SML-582-2PieceYarnDyedSuit-Embroidered_Pret_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1594ST-SML-633-2PieceJacquardSuit-Embroidered_Pret_2.jpg",
    "auto": true
   },
   {
@@ -1495,7 +1495,7 @@
    },
    "source": "https://www.limelight.pk/products/u4064su-3pc-227",
    "published": "2026-12-19",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3983ST-SML-582-2PieceYarnDyedSuit-Embroidered_Pret_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A1594ST-SML-633-2PieceJacquardSuit-Embroidered_Pret_2.jpg",
    "auto": true
   },
   {
@@ -1524,7 +1524,36 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0335-112",
    "published": "2026-12-19",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0270605005SUIT_7.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0096622999_thumbnail_copy2.jpg",
+   "auto": true
+  },
+  {
+   "id": 65982,
+   "t": "Outfitters — Pack of 3 Briefs (was 1890 → 890)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 890,
+   "was": 1890,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0096-622",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0096-622",
+   "published": "2026-12-19",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0096622999_thumbnail_copy2.jpg",
    "auto": true
   },
   {
@@ -1553,36 +1582,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f1001-506",
    "published": "2026-12-19",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0270605005SUIT_7.jpg",
-   "auto": true
-  },
-  {
-   "id": 73298,
-   "t": "Outfitters — Chunky Hoop Earrings (was 1890 → 890)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 890,
-   "was": 1890,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0528-217",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0528-217",
-   "published": "2026-12-19",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0270605005SUIT_7.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0096622999_thumbnail_copy2.jpg",
    "auto": true
   },
   {
