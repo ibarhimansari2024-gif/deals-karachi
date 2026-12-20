@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-20T16:15:25+05:00",
+ "updated": "2026-12-20T21:12:17+05:00",
  "version": 3,
  "deals": [
   {
@@ -388,7 +388,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5416SU-3PC-256-3PieceViscoseCottonKhaddarSuit_Unstitched_3_607d9d5d-3188-4b12-a449-a1388758deeb.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4740SU-3PC-597-3PieceKhaddarSuit_Unstitched_3.jpg",
    "auto": true
   },
   {
@@ -892,7 +892,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0513217113_4.jpg",
    "auto": true
   },
   {
@@ -1089,7 +1089,7 @@
    },
    "source": "https://www.bata.com.pk/products/361-6036",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
@@ -1118,18 +1118,18 @@
    },
    "source": "https://www.bata.com.pk/products/851-6092",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
-   "id": 73321,
-   "t": "Bata — Power - Men (was 12999 → 6499)",
+   "id": 67089,
+   "t": "Bata — Mocassino - Men (was 7499 → 3749)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 6499,
-   "was": 12999,
+   "price": 3749,
+   "was": 7499,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1140,14 +1140,14 @@
    "addr": "Bata — official site, delivery across Karachi",
    "phone": "04232761261",
    "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (12999 → 6499).",
+   "note": "Bata ki official site pe live sale: 50% off (7499 → 3749).",
    "links": {
-    "web": "https://www.bata.com.pk/products/828-9187",
+    "web": "https://www.bata.com.pk/products/883-6121",
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
-   "source": "https://www.bata.com.pk/products/828-9187",
+   "source": "https://www.bata.com.pk/products/883-6121",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
@@ -1437,36 +1437,7 @@
    },
    "source": "https://www.limelight.pk/products/a0096ag-sml-419",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50037-MED-565-GripJumpSuit_3.jpg",
-   "auto": true
-  },
-  {
-   "id": 85518,
-   "t": "Limelight — Semi Flower Earings (was 1199 → 360)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 360,
-   "was": 1199,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 70% off (1199 → 360).",
-   "links": {
-    "web": "https://www.limelight.pk/products/i6390er-fre-gdn",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/i6390er-fre-gdn",
-   "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50037-MED-565-GripJumpSuit_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4740SU-3PC-597-3PieceKhaddarSuit_Unstitched_3.jpg",
    "auto": true
   },
   {
@@ -1495,18 +1466,18 @@
    },
    "source": "https://www.limelight.pk/products/p8091tp-crl",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50037-MED-565-GripJumpSuit_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4740SU-3PC-597-3PieceKhaddarSuit_Unstitched_3.jpg",
    "auto": true
   },
   {
-   "id": 79342,
-   "t": "Outfitters — Peter Pan Collar Shirt (was 2890 → 890)",
-   "emoji": "👕",
+   "id": 62375,
+   "t": "Limelight — 2 Piece Raw Silk Suit-Embellished (Pret) (was 8899 → 4399)",
+   "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 890,
-   "was": 2890,
+   "price": 4399,
+   "was": 8899,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1514,17 +1485,17 @@
     "cr"
    ],
    "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 69% off (2890 → 890).",
+   "note": "Limelight ki official site pe live sale: 51% off (8899 → 4399).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0239-403",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+    "web": "https://www.limelight.pk/products/p9626st-xsm-ogn",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0239-403",
+   "source": "https://www.limelight.pk/products/p9626st-xsm-ogn",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4740SU-3PC-597-3PieceKhaddarSuit_Unstitched_3.jpg",
    "auto": true
   },
   {
@@ -1553,12 +1524,41 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0538-108-b",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0513217113_4.jpg",
    "auto": true
   },
   {
-   "id": 65982,
-   "t": "Outfitters — Pack of 3 Briefs (was 1890 → 890)",
+   "id": 63770,
+   "t": "Outfitters — Rope Stud Earrings (was 1290 → 590)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 590,
+   "was": 1290,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 54% off (1290 → 590).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0513-217",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0513-217",
+   "published": "2026-12-20",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0513217113_4.jpg",
+   "auto": true
+  },
+  {
+   "id": 73298,
+   "t": "Outfitters — Chunky Hoop Earrings (was 1890 → 890)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
@@ -1577,12 +1577,12 @@
    "time": "Online sale — jab tak stock hai",
    "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0096-622",
+    "web": "https://www.outfitters.com.pk/products/f0528-217",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0096-622",
+   "source": "https://www.outfitters.com.pk/products/f0528-217",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0513217113_4.jpg",
    "auto": true
   },
   {
