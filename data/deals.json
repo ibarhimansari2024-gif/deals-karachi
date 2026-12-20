@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-20T03:02:04+05:00",
+ "updated": "2026-12-20T05:51:32+05:00",
  "version": 3,
  "deals": [
   {
@@ -477,14 +477,14 @@
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 50%",
+   "t": "Gul Ahmed — Sale up to 70%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 70,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -494,7 +494,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 70% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1635CR-MED-034-FurCardigan_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
    "auto": true
   },
   {
@@ -892,7 +892,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
    "auto": true
   },
   {
@@ -1064,35 +1064,6 @@
    "auto": true
   },
   {
-   "id": 89675,
-   "t": "Bata — Northstar - Women (was 3999 → 1199)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1199,
-   "was": 3999,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 70% off (3999 → 1199).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/551-5653",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/551-5653",
-   "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6182_1_1.webp",
-   "auto": true
-  },
-  {
    "id": 72807,
    "t": "Bata — Bubble Gummers - Kids (5 Years - 10 Years) (was 2799 → 839)",
    "emoji": "👟",
@@ -1146,6 +1117,35 @@
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
    "source": "https://www.bata.com.pk/products/571-8090",
+   "published": "2026-12-20",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6182_1_1.webp",
+   "auto": true
+  },
+  {
+   "id": 68707,
+   "t": "Bata — Bubble Gummers - Boys (5 Years - 10 Years) (was 2799 → 839)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 839,
+   "was": 2799,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 70% off (2799 → 839).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/361-6036",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/361-6036",
    "published": "2026-12-20",
    "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6182_1_1.webp",
    "auto": true
@@ -1437,7 +1437,7 @@
    },
    "source": "https://www.limelight.pk/products/a1718st-xsl-001",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1635CR-MED-034-FurCardigan_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
    "auto": true
   },
   {
@@ -1466,7 +1466,7 @@
    },
    "source": "https://www.limelight.pk/products/a3779st-xsl-143",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1635CR-MED-034-FurCardigan_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
    "auto": true
   },
   {
@@ -1495,7 +1495,7 @@
    },
    "source": "https://www.limelight.pk/products/a1796tp-xsl-199",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1635CR-MED-034-FurCardigan_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
    "auto": true
   },
   {
@@ -1524,7 +1524,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/notch-collar-blazer",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
    "auto": true
   },
   {
@@ -1553,7 +1553,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0239-403",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
    "auto": true
   },
   {
@@ -1582,7 +1582,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0096-622",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0334202909-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
    "auto": true
   },
   {
