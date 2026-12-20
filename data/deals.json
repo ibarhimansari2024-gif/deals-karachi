@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-20T05:51:32+05:00",
+ "updated": "2026-12-20T10:50:05+05:00",
  "version": 3,
  "deals": [
   {
@@ -388,7 +388,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6182_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
    "auto": true
   },
   {
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
    "auto": true
   },
   {
@@ -1089,36 +1089,7 @@
    },
    "source": "https://www.bata.com.pk/products/361-9036",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6182_1_1.webp",
-   "auto": true
-  },
-  {
-   "id": 88816,
-   "t": "Bata — Bata - Women (was 1799 → 539)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 539,
-   "was": 1799,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 70% off (1799 → 539).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/571-8090",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/571-8090",
-   "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6182_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
    "auto": true
   },
   {
@@ -1147,7 +1118,36 @@
    },
    "source": "https://www.bata.com.pk/products/361-6036",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6182_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
+   "auto": true
+  },
+  {
+   "id": 60983,
+   "t": "Bata — Power - Men (was 5499 → 2749)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2749,
+   "was": 5499,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (5499 → 2749).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/851-6092",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/851-6092",
+   "published": "2026-12-20",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
    "auto": true
   },
   {
@@ -1412,35 +1412,6 @@
    "auto": true
   },
   {
-   "id": 68459,
-   "t": "Limelight — Viscose Slub Co-ord Set (was 4499 → 2199)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2199,
-   "was": 4499,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (4499 → 2199).",
-   "links": {
-    "web": "https://www.limelight.pk/products/a1718st-xsl-001",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/a1718st-xsl-001",
-   "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
-   "auto": true
-  },
-  {
    "id": 73835,
    "t": "Limelight — Self Jacquard Co-ord Set- Embroidered (was 5899 → 2899)",
    "emoji": "👗",
@@ -1466,7 +1437,7 @@
    },
    "source": "https://www.limelight.pk/products/a3779st-xsl-143",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
    "auto": true
   },
   {
@@ -1495,18 +1466,18 @@
    },
    "source": "https://www.limelight.pk/products/a1796tp-xsl-199",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS062FL-038-650-Toe-RingSlides.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
    "auto": true
   },
   {
-   "id": 78192,
-   "t": "Outfitters — Notch Collar Blazer (was 14990 → 4490)",
-   "emoji": "👕",
+   "id": 82799,
+   "t": "Limelight — 3 Piece Slub Khaddar Suit (Unstitched) (was 4699 → 2350)",
+   "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 4490,
-   "was": 14990,
+   "price": 2350,
+   "was": 4699,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1514,17 +1485,17 @@
     "cr"
    ],
    "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 70% off (14990 → 4490).",
+   "note": "Limelight ki official site pe live sale: 50% off (4699 → 2350).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/notch-collar-blazer",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+    "web": "https://www.limelight.pk/products/u5071su-3pc-610",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/notch-collar-blazer",
+   "source": "https://www.limelight.pk/products/u5071su-3pc-610",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
    "auto": true
   },
   {
@@ -1581,6 +1552,35 @@
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
    "source": "https://www.outfitters.com.pk/products/f0096-622",
+   "published": "2026-12-20",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
+   "auto": true
+  },
+  {
+   "id": 73298,
+   "t": "Outfitters — Chunky Hoop Earrings (was 1890 → 890)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 890,
+   "was": 1890,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0528-217",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0528-217",
    "published": "2026-12-20",
    "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
    "auto": true
