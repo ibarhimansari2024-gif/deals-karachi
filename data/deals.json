@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-20T10:50:05+05:00",
+ "updated": "2026-12-20T16:15:25+05:00",
  "version": 3,
  "deals": [
   {
@@ -388,7 +388,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
    "auto": true
   },
   {
@@ -584,7 +584,7 @@
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
    },
    "source": "https://www.brandtijara.com/brands/alkaram-studio",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MS-185-26-Purple-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE104-9-2P25_1.jpg",
    "auto": true
   },
   {
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5416SU-3PC-256-3PieceViscoseCottonKhaddarSuit_Unstitched_3_607d9d5d-3188-4b12-a449-a1388758deeb.jpg",
    "auto": true
   },
   {
@@ -892,7 +892,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
    "auto": true
   },
   {
@@ -976,7 +976,7 @@
     "cr": "https://www.brandtijara.com/brands/dhanak"
    },
    "source": "https://www.brandtijara.com/brands/dhanak",
-   "thumb": "https://cdn.shopify.com/s/files/1/0587/3080/7460/files/IMG_8922_412b30b7-5051-4f0a-a390-51918541a6b1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0587/3080/7460/files/IMG_8747.heic",
    "auto": true
   },
   {
@@ -1064,35 +1064,6 @@
    "auto": true
   },
   {
-   "id": 72807,
-   "t": "Bata — Bubble Gummers - Kids (5 Years - 10 Years) (was 2799 → 839)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 839,
-   "was": 2799,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 70% off (2799 → 839).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/361-9036",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/361-9036",
-   "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
-   "auto": true
-  },
-  {
    "id": 68707,
    "t": "Bata — Bubble Gummers - Boys (5 Years - 10 Years) (was 2799 → 839)",
    "emoji": "👟",
@@ -1118,7 +1089,7 @@
    },
    "source": "https://www.bata.com.pk/products/361-6036",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
    "auto": true
   },
   {
@@ -1147,7 +1118,36 @@
    },
    "source": "https://www.bata.com.pk/products/851-6092",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6092_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
+   "auto": true
+  },
+  {
+   "id": 73321,
+   "t": "Bata — Power - Men (was 12999 → 6499)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 6499,
+   "was": 12999,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (12999 → 6499).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/828-9187",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/828-9187",
+   "published": "2026-12-20",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/871-6441-c.jpg",
    "auto": true
   },
   {
@@ -1412,42 +1412,13 @@
    "auto": true
   },
   {
-   "id": 73835,
-   "t": "Limelight — Self Jacquard Co-ord Set- Embroidered (was 5899 → 2899)",
+   "id": 70494,
+   "t": "Limelight — Jacquard Kurti-Embroidered (Pret) (was 3499 → 999)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2899,
-   "was": 5899,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (5899 → 2899).",
-   "links": {
-    "web": "https://www.limelight.pk/products/a3779st-xsl-143",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/a3779st-xsl-143",
-   "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
-   "auto": true
-  },
-  {
-   "id": 71188,
-   "t": "Limelight — Lawn Kurti- Embroidered (Pret) (was 3499 → 1699)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1699,
+   "price": 999,
    "was": 3499,
    "cuisine": "Clothing",
    "cat": "Fashion",
@@ -1459,25 +1430,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (3499 → 1699).",
+   "note": "Limelight ki official site pe live sale: 71% off (3499 → 999).",
    "links": {
-    "web": "https://www.limelight.pk/products/a1796tp-xsl-199",
+    "web": "https://www.limelight.pk/products/a0096ag-sml-419",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a1796tp-xsl-199",
+   "source": "https://www.limelight.pk/products/a0096ag-sml-419",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50037-MED-565-GripJumpSuit_3.jpg",
    "auto": true
   },
   {
-   "id": 82799,
-   "t": "Limelight — 3 Piece Slub Khaddar Suit (Unstitched) (was 4699 → 2350)",
+   "id": 85518,
+   "t": "Limelight — Semi Flower Earings (was 1199 → 360)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2350,
-   "was": 4699,
+   "price": 360,
+   "was": 1199,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1488,14 +1459,43 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (4699 → 2350).",
+   "note": "Limelight ki official site pe live sale: 70% off (1199 → 360).",
    "links": {
-    "web": "https://www.limelight.pk/products/u5071su-3pc-610",
+    "web": "https://www.limelight.pk/products/i6390er-fre-gdn",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/u5071su-3pc-610",
+   "source": "https://www.limelight.pk/products/i6390er-fre-gdn",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5071SU-3PC-610-3PieceSlubKhaddarSuit_Unstitched_1_9339e2f5-4968-411b-ba9f-1e71e1d38edc.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50037-MED-565-GripJumpSuit_3.jpg",
+   "auto": true
+  },
+  {
+   "id": 79623,
+   "t": "Limelight — Lawn Kurti-Embroidered (Pret) (was 2799 → 1008)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1008,
+   "was": 2799,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 64% off (2799 → 1008).",
+   "links": {
+    "web": "https://www.limelight.pk/products/p8091tp-crl",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/p8091tp-crl",
+   "published": "2026-12-20",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/AR50037-MED-565-GripJumpSuit_3.jpg",
    "auto": true
   },
   {
@@ -1524,7 +1524,36 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0239-403",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
+   "auto": true
+  },
+  {
+   "id": 85501,
+   "t": "Outfitters — Pleated Straight Fit Chinos (was 5990 → 2090)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2090,
+   "was": 5990,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 65% off (5990 → 2090).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0538-108-b",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0538-108-b",
+   "published": "2026-12-20",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
    "auto": true
   },
   {
@@ -1553,36 +1582,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0096-622",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
-   "auto": true
-  },
-  {
-   "id": 73298,
-   "t": "Outfitters — Chunky Hoop Earrings (was 1890 → 890)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 890,
-   "was": 1890,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0528-217",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0528-217",
-   "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0307212901_4.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0538108901LOWER_ecfab8e2-6fa9-46d0-8d9d-d34589f2f4e2.jpg",
    "auto": true
   },
   {
@@ -1872,7 +1872,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/printed-bedsheet-bs-15-t-200",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MS-185-26-Purple-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE104-9-2P25_1.jpg",
    "auto": true
   },
   {
@@ -1901,7 +1901,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/printed-cotton-bedsheet-bs-20-t-200-multi",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MS-185-26-Purple-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE104-9-2P25_1.jpg",
    "auto": true
   },
   {
@@ -1930,7 +1930,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/rtw-shirt-trouser-ede104-9-2p25-grey",
    "published": "2026-12-20",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/MS-185-26-Purple-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE104-9-2P25_1.jpg",
    "auto": true
   },
   {
