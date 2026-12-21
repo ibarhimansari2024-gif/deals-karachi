@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-21T04:28:28+05:00",
+ "updated": "2026-12-21T07:29:35+05:00",
  "version": 3,
  "deals": [
   {
@@ -477,14 +477,14 @@
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 70%",
+   "t": "Gul Ahmed — Sale up to 60%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 70,
+   "off": 60,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -494,7 +494,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 70% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 60% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -752,7 +752,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A5252ST-XSL-4892PieceSatinSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC_7335_8b694fd4-93c1-4540-b1cd-fe1adcf38bc5.jpg",
    "auto": true
   },
   {
@@ -1437,7 +1437,7 @@
    },
    "source": "https://www.limelight.pk/products/p9626st-xsm-ogn",
    "published": "2026-12-21",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A5252ST-XSL-4892PieceSatinSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC_7335_8b694fd4-93c1-4540-b1cd-fe1adcf38bc5.jpg",
    "auto": true
   },
   {
@@ -1466,7 +1466,7 @@
    },
    "source": "https://www.limelight.pk/products/p9413ag-sml-227",
    "published": "2026-12-21",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A5252ST-XSL-4892PieceSatinSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC_7335_8b694fd4-93c1-4540-b1cd-fe1adcf38bc5.jpg",
    "auto": true
   },
   {
@@ -1495,7 +1495,7 @@
    },
    "source": "https://www.limelight.pk/products/a1318ps-xsl-143",
    "published": "2026-12-21",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A5252ST-XSL-4892PieceSatinSuit-Embroidered_Pret_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC_7335_8b694fd4-93c1-4540-b1cd-fe1adcf38bc5.jpg",
    "auto": true
   },
   {
