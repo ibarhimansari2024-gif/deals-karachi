@@ -1,368 +1,8 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-22T00:19:31+05:00",
+ "updated": "2026-12-22T06:37:53+05:00",
  "version": 3,
  "deals": [
-  {
-   "id": 138,
-   "t": "MSI Cyborg 15 Gaming Laptop — Core 5 210H, RTX 5060, 144Hz",
-   "emoji": "💻",
-   "area": "Online",
-   "lat": 24.872,
-   "lng": 67.069,
-   "price": 354999,
-   "was": 461500,
-   "cuisine": "Laptop",
-   "cat": "Electronics",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Telemart (Al-Khaleej Tower, Shaheed-e-Millat Rd), Karachi",
-   "phone": "021111662453",
-   "time": "Blessed Friday Sale — live",
-   "note": "MSI Cyborg 15, 16GB DDR5, 512GB NVMe, RTX 5060 8GB, 15.6\" FHD 144Hz. -23% (PTA intl warranty).",
-   "links": {
-    "gg": "https://maps.google.com/?q=Telemart+Al+Khaleej+Tower+Shaheed+Millat+Road+Karachi",
-    "web": "https://www.telex.pk/products/msi-b2rwfkg-295us-cyborg-15-gaming-laptop-intel-core-5-210h-16gb-ddr5-ram-512gb-nvme-ssd-nvidia-geforce-rtx-5060-8gb-15-6-inch-fhd-ips-144hz-display"
-   },
-   "source": "https://www.telex.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0830/0897/9164/files/czone-20261102085900-87161-0-021126085955391.webp?v=1794897224"
-  },
-  {
-   "id": 139,
-   "t": "Apple iPhone 18 Pro 256GB — PTA Approved",
-   "emoji": "📱",
-   "area": "Online",
-   "lat": 24.872,
-   "lng": 67.069,
-   "price": 563999,
-   "was": 800000,
-   "cuisine": "Smartphone",
-   "cat": "Electronics",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Telemart (Al-Khaleej Tower, Shaheed-e-Millat Rd), Karachi",
-   "phone": "021111662453",
-   "time": "Blessed Friday Sale — live",
-   "note": "iPhone 18 Pro 256GB, A20 Pro, 48MP, 6.3\" XDR 120Hz. PTA approved, official warranty, -30%.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Telemart+Al+Khaleej+Tower+Shaheed+Millat+Road+Karachi",
-    "web": "https://www.telex.pk/products/apple-iphone-18-pro-256gb-pta-approved-with-official-warranty"
-   },
-   "source": "https://www.telex.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0830/0897/9164/files/dfsfdfdfadffdaf_4_836a18c7-4d7d-4c63-b362-4fbe320ecaeb.jpg?v=1789065556"
-  },
-  {
-   "id": 140,
-   "t": "Motorola Moto G77 5G — 8GB/256GB (Official Warranty)",
-   "emoji": "📱",
-   "area": "Online",
-   "lat": 24.872,
-   "lng": 67.069,
-   "price": 89149,
-   "was": 114936,
-   "cuisine": "Smartphone",
-   "cat": "Electronics",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Telemart (Al-Khaleej Tower, Shaheed-e-Millat Rd), Karachi",
-   "phone": "021111662453",
-   "time": "Blessed Friday Sale — live",
-   "note": "Moto G77 5G, 6.78\" AMOLED, 108MP, 5200mAh, Android 16. -22% official warranty.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Telemart+Al+Khaleej+Tower+Shaheed+Millat+Road+Karachi",
-    "web": "https://www.telex.pk/products/motorola-moto-g77-5g-dual-sim-with-official-warranty"
-   },
-   "source": "https://www.telex.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0830/0897/9164/files/Untitleddesign-2026-09-16T113447.074.jpg?v=1789540587"
-  },
-  {
-   "id": 141,
-   "t": "Samsung Galaxy A07 — 6.7\" 90Hz, 50MP (Official Warranty)",
-   "emoji": "📱",
-   "area": "Online",
-   "lat": 24.872,
-   "lng": 67.069,
-   "price": 37249,
-   "was": 51811,
-   "cuisine": "Smartphone",
-   "cat": "Electronics",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Telemart (Al-Khaleej Tower, Shaheed-e-Millat Rd), Karachi",
-   "phone": "021111662453",
-   "time": "Blessed Friday Sale — live",
-   "note": "Budget Samsung: Helio G99, 5000mAh, 4/6GB RAM. -28% official warranty.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Telemart+Al+Khaleej+Tower+Shaheed+Millat+Road+Karachi",
-    "web": "https://www.telex.pk/products/samsung-galaxy-a07-dual-sim-with-official-warranty"
-   },
-   "source": "https://www.telex.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0830/0897/9164/files/samsung-galaxy-a07-pakistan-priceoye-capqs-500x500.jpg?v=1781208480"
-  },
-  {
-   "id": 142,
-   "t": "Lenovo LP51 Pro TWS — Wireless Earbuds",
-   "emoji": "🎧",
-   "area": "Online",
-   "lat": 24.872,
-   "lng": 67.069,
-   "price": 1999,
-   "was": 2999,
-   "cuisine": "Audio",
-   "cat": "Electronics",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Telemart (Al-Khaleej Tower, Shaheed-e-Millat Rd), Karachi",
-   "phone": "021111662453",
-   "time": "Blessed Friday Sale — live",
-   "note": "Lenovo branded true-wireless earbuds, touch controls. -33%.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Telemart+Al+Khaleej+Tower+Shaheed+Millat+Road+Karachi",
-    "web": "https://www.telex.pk/products/lenovo-lp51-pro-tws-wireless-earbuds"
-   },
-   "source": "https://www.telex.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0830/0897/9164/files/c9490ee5_5bd6_41cb_b621_2797f2d960f9_oycizx47fm.jpg?v=1785228936"
-  },
-  {
-   "id": 143,
-   "t": "Romoss PB10 — 10000mAh Power Bank",
-   "emoji": "🔋",
-   "area": "Online",
-   "lat": 24.872,
-   "lng": 67.069,
-   "price": 1499,
-   "was": 2249,
-   "cuisine": "Accessories",
-   "cat": "Electronics",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Telemart (Al-Khaleej Tower, Shaheed-e-Millat Rd), Karachi",
-   "phone": "021111662453",
-   "time": "Blessed Friday Sale — live",
-   "note": "Compact fast-charging 10000mAh power bank. -33%.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Telemart+Al+Khaleej+Tower+Shaheed+Millat+Road+Karachi",
-    "web": "https://www.telex.pk/products/romoss-pb10-10000-mah-portable-compact-power-bank"
-   },
-   "source": "https://www.telex.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0830/0897/9164/files/romoss-pb10-10000-mah-portable-compact-power-bank-pakistan-priceoye-s9a4v-500x500.jpg?v=1792151556"
-  },
-  {
-   "id": 144,
-   "t": "Mughal Diamond 5kg — Pure Basmati Rice",
-   "emoji": "🍚",
-   "area": "Karachi",
-   "lat": 24.89,
-   "lng": 67.04,
-   "price": 1815,
-   "was": 0,
-   "cuisine": "Rice",
-   "cat": "Grocery",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Diamond Supermarket, Garden East, Karachi (delivery Rs 149)",
-   "phone": "02132292138",
-   "time": "Delivery 10 AM–9 PM",
-   "note": "Premium pure basmati rice 5kg. Karachi home delivery available.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Diamond+Supermarket+Garden+East+Karachi",
-    "web": "https://www.dsmonline.pk/garden/mughal-diamond-5kg-pure-basmati.html"
-   },
-   "source": "https://www.dsmonline.pk/garden/mughal-diamond-5kg-pure-basmati.html",
-   "published": "2026-11-22",
-   "thumb": "https://www.dsmonline.pk/media/catalog/product/cache/32fec5d88a55b82eadc1a3844cefe179/m/_/m.jpg"
-  },
-  {
-   "id": 145,
-   "t": "Vital Tea Leaf Blend Tea Bags 50s",
-   "emoji": "🍵",
-   "area": "Karachi",
-   "lat": 24.89,
-   "lng": 67.04,
-   "price": 490,
-   "was": 0,
-   "cuisine": "Tea",
-   "cat": "Grocery",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Diamond Supermarket, Garden East, Karachi (delivery Rs 149)",
-   "phone": "02132292138",
-   "time": "Delivery 10 AM–9 PM",
-   "note": "Vital leaf-blend tea bags 50 pack — pantry essential, in stock.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Diamond+Supermarket+Garden+East+Karachi",
-    "web": "https://www.dsmonline.pk/garden/vital-tea-leaf-blend-tea-bags-50s.html"
-   },
-   "source": "https://www.dsmonline.pk/garden/vital-tea-leaf-blend-tea-bags-50s.html",
-   "published": "2026-11-22",
-   "thumb": "https://www.dsmonline.pk/media/catalog/product/cache/32fec5d88a55b82eadc1a3844cefe179/q/w/qw4vawvea.png"
-  },
-  {
-   "id": 146,
-   "t": "Sunlight Detergent 1Kg Green",
-   "emoji": "🧺",
-   "area": "Karachi",
-   "lat": 24.89,
-   "lng": 67.04,
-   "price": 295,
-   "was": 0,
-   "cuisine": "Laundry",
-   "cat": "Grocery",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Diamond Supermarket, Garden East, Karachi (delivery Rs 149)",
-   "phone": "02132292138",
-   "time": "Delivery 10 AM–9 PM",
-   "note": "Everyday laundry detergent 1kg pouch — Karachi home delivery.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Diamond+Supermarket+Garden+East+Karachi",
-    "web": "https://www.dsmonline.pk/garden/sunlight-detergent-1kg-green.html"
-   },
-   "source": "https://www.dsmonline.pk/garden/sunlight-detergent-1kg-green.html",
-   "published": "2026-11-22",
-   "thumb": "https://www.dsmonline.pk/media/catalog/product/cache/32fec5d88a55b82eadc1a3844cefe179/f/7/f7dcf38e-e867-46d1-8c26-1e1d2f5365211.png"
-  },
-  {
-   "id": 147,
-   "t": "Diamond Multi Grain Diet Atta 1kg",
-   "emoji": "🌾",
-   "area": "Karachi",
-   "lat": 24.89,
-   "lng": 67.04,
-   "price": 350,
-   "was": 0,
-   "cuisine": "Flour",
-   "cat": "Grocery",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Diamond Supermarket, Garden East, Karachi (delivery Rs 149)",
-   "phone": "02132292138",
-   "time": "Delivery 10 AM–9 PM",
-   "note": "Multigrain diet flour 1kg — healthy roti option, in stock.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Diamond+Supermarket+Garden+East+Karachi",
-    "web": "https://www.dsmonline.pk/garden/diamond-multi-grain-diet-atta-1kg.html"
-   },
-   "source": "https://www.dsmonline.pk/garden/diamond-multi-grain-diet-atta-1kg.html",
-   "published": "2026-11-22",
-   "thumb": "https://www.dsmonline.pk/media/catalog/product/cache/32fec5d88a55b82eadc1a3844cefe179/d/i/diamond_multi_grain_diet_atta_1kg_multigrain_atta_.png"
-  },
-  {
-   "id": 148,
-   "t": "Olpers Tarrka Asli Desi Ghee 1Kg",
-   "emoji": "🧈",
-   "area": "Karachi",
-   "lat": 24.89,
-   "lng": 67.04,
-   "price": 2975,
-   "was": 0,
-   "cuisine": "Desi Ghee",
-   "cat": "Grocery",
-   "src": [
-    "gg",
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Diamond Supermarket, Garden East, Karachi (delivery Rs 149)",
-   "phone": "02132292138",
-   "time": "Delivery 10 AM–9 PM",
-   "note": "Asli desi ghee 1kg — in stock, Karachi home delivery.",
-   "links": {
-    "gg": "https://maps.google.com/?q=Diamond+Supermarket+Garden+East+Karachi",
-    "web": "https://www.dsmonline.pk/garden/olpers-tarrka-asli-desi-ghee-1kg.html"
-   },
-   "source": "https://www.dsmonline.pk/garden/olpers-tarrka-asli-desi-ghee-1kg.html",
-   "published": "2026-11-22",
-   "thumb": "https://www.dsmonline.pk/media/catalog/product/cache/e626209f6586797a49e0d0a395e17e33/o/l/olpers_tarrka_asli_desi_ghee_1kg.png"
-  },
-  {
-   "id": 149,
-   "t": "Stylo — Peach Fancy Bridal Sandal FN6155",
-   "emoji": "👠",
-   "area": "Online",
-   "lat": 24.875,
-   "lng": 67.035,
-   "price": 1500,
-   "was": 8500,
-   "cuisine": "Footwear",
-   "cat": "Shopping",
-   "src": [
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Stylo online — free delivery above Rs 4000",
-   "phone": "042111178956",
-   "time": "Online sale — COD nationwide",
-   "note": "Fancy bridal sandal, -82%, free delivery Rs 4000+.",
-   "links": {
-    "web": "https://stylo.pk/products/peach-fancy-bridal-sandal-fn6155"
-   },
-   "source": "https://stylo.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/FN615523_1.webp?v=1791528429"
-  },
-  {
-   "id": 150,
-   "t": "Unze — 'MANICA' Stylish Wedge Sandals",
-   "emoji": "👡",
-   "area": "Online",
-   "lat": 24.875,
-   "lng": 67.035,
-   "price": 1699,
-   "was": 19999,
-   "cuisine": "Footwear",
-   "cat": "Shopping",
-   "src": [
-    "web"
-   ],
-   "hrs": 168,
-   "addr": "Unze London online — lifetime refund policy",
-   "phone": "04211118693",
-   "time": "Online sale — COD nationwide",
-   "note": "Winter wedge sandals -92%, lifetime refund, COD.",
-   "links": {
-    "web": "https://unze.com.pk/products/women-manica-stylish-wedge-sandals-1"
-   },
-   "source": "https://unze.com.pk/",
-   "published": "2026-11-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0523/9875/1922/files/L38906.jpg?v=1712082777"
-  },
   {
    "id": 50000,
    "t": "Bata — Sale up to 50%",
@@ -388,7 +28,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/828-9187-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
@@ -500,7 +140,7 @@
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
    },
    "source": "https://www.brandtijara.com/brands/gul-ahmed",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Dupatta-Printed-Lawn-Shirt-Dyed-Trouser-Gulahmed-CLP-62055-Front1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/modelite-rbw-unstitched-fabric-washnwear-blue-fullshot-Top.jpg",
    "auto": true
   },
   {
@@ -556,7 +196,7 @@
     "cr": "https://www.brandtijara.com/brands/walkeaze"
    },
    "source": "https://www.brandtijara.com/brands/walkeaze",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/si1_c7aaa2da-868a-47f7-931e-ac2acc264dbd.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41569s-walkeaze-4130705.jpg",
    "auto": true
   },
   {
@@ -584,7 +224,7 @@
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
    },
    "source": "https://www.brandtijara.com/brands/alkaram-studio",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-S26-496_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EF72-26-Beige-1_af646650-a170-424d-a34e-b491a9fbda24.jpg",
    "auto": true
   },
   {
@@ -673,14 +313,14 @@
   },
   {
    "id": 50011,
-   "t": "Saeed Ghani — Sale up to 27%",
+   "t": "Saeed Ghani — Sale up to 26%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 27,
+   "off": 26,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -690,7 +330,7 @@
    "addr": "Saeed Ghani outlets across Karachi — nearest branch map/link se",
    "phone": "—",
    "time": "Live today",
-   "note": "Up to 27% off — brandtijara ne aaj check kiya (Saeed Ghani outlets Karachi mein).",
+   "note": "Up to 26% off — brandtijara ne aaj check kiya (Saeed Ghani outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Saeed Ghani+Karachi",
     "cr": "https://www.brandtijara.com/brands/saeed-ghani"
@@ -752,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1517CO-FRE-034-Double-BreastedCoat_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3141SU-XSL-0343PieceSilk-Embroidered_Pret_01_1.jpg",
    "auto": true
   },
   {
@@ -813,14 +453,14 @@
   },
   {
    "id": 50016,
-   "t": "Shahzeb Saeed — Sale up to 44%",
+   "t": "Shahzeb Saeed — Sale up to 49%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 44,
+   "off": 49,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -830,7 +470,7 @@
    "addr": "Shahzeb Saeed outlets across Karachi — nearest branch map/link se",
    "phone": "—",
    "time": "Live today",
-   "note": "Up to 44% off — brandtijara ne aaj check kiya (Shahzeb Saeed outlets Karachi mein).",
+   "note": "Up to 49% off — brandtijara ne aaj check kiya (Shahzeb Saeed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Shahzeb Saeed+Karachi",
     "cr": "https://www.brandtijara.com/brands/shahzeb-saeed"
@@ -892,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0568608005_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0108224998_3.jpg",
    "auto": true
   },
   {
@@ -1089,7 +729,7 @@
    },
    "source": "https://www.bata.com.pk/products/528-9857",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/828-9187-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
@@ -1118,7 +758,7 @@
    },
    "source": "https://www.bata.com.pk/products/361-6036",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/828-9187-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
@@ -1147,7 +787,7 @@
    },
    "source": "https://www.bata.com.pk/products/828-9187",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/828-9187-_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/821-4210-_1.jpg",
    "auto": true
   },
   {
@@ -1412,64 +1052,6 @@
    "auto": true
   },
   {
-   "id": 80142,
-   "t": "Limelight — Chiffon Top (was 2899 → 899)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 899,
-   "was": 2899,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 69% off (2899 → 899).",
-   "links": {
-    "web": "https://www.limelight.pk/products/a1518tp-xsl-034",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/a1518tp-xsl-034",
-   "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1517CO-FRE-034-Double-BreastedCoat_1.jpg",
-   "auto": true
-  },
-  {
-   "id": 74008,
-   "t": "Limelight — 2 Piece Grip Suit-Embroidered (Pret) (was 5899 → 2899)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2899,
-   "was": 5899,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (5899 → 2899).",
-   "links": {
-    "web": "https://www.limelight.pk/products/w1822st-xsl-034",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/w1822st-xsl-034",
-   "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1517CO-FRE-034-Double-BreastedCoat_1.jpg",
-   "auto": true
-  },
-  {
    "id": 77849,
    "t": "Limelight — 3 Piece Khaddar Suit (Unstitched) (was 4499 → 2250)",
    "emoji": "👗",
@@ -1495,7 +1077,65 @@
    },
    "source": "https://www.limelight.pk/products/u5411su-3pc-091",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1517CO-FRE-034-Double-BreastedCoat_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3141SU-XSL-0343PieceSilk-Embroidered_Pret_01_1.jpg",
+   "auto": true
+  },
+  {
+   "id": 73282,
+   "t": "Limelight — 3 Piece Slub Khaddar Suit-Printed (Unstitched) (was 4599 → 2300)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2300,
+   "was": 4599,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 50% off (4599 → 2300).",
+   "links": {
+    "web": "https://www.limelight.pk/products/u4593su-3pc-227",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/u4593su-3pc-227",
+   "published": "2026-12-22",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3141SU-XSL-0343PieceSilk-Embroidered_Pret_01_1.jpg",
+   "auto": true
+  },
+  {
+   "id": 70346,
+   "t": "Limelight — 3 Piece Khaddar Suit-Embroidered (Unstitched) (was 6899 → 3450)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 3450,
+   "was": 6899,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 50% off (6899 → 3450).",
+   "links": {
+    "web": "https://www.limelight.pk/products/u4006su-3pc-374",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/u4006su-3pc-374",
+   "published": "2026-12-22",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3141SU-XSL-0343PieceSilk-Embroidered_Pret_01_1.jpg",
    "auto": true
   },
   {
@@ -1524,7 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/slogan-print-sweatshirt",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0568608005_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0108224998_3.jpg",
    "auto": true
   },
   {
@@ -1553,12 +1193,12 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0513-217",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0568608005_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0108224998_3.jpg",
    "auto": true
   },
   {
-   "id": 85218,
-   "t": "Outfitters — Basic Crew-Neck T-Shirt (was 1690 → 790)",
+   "id": 60789,
+   "t": "Outfitters — Coco Bliss Body Mist (was 1690 → 790)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
@@ -1577,12 +1217,12 @@
    "time": "Online sale — jab tak stock hai",
    "note": "Outfitters ki official site pe live sale: 53% off (1690 → 790).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f1001-506",
+    "web": "https://www.outfitters.com.pk/products/f0108-224",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f1001-506",
+   "source": "https://www.outfitters.com.pk/products/f0108-224",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0568608005_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0108224998_3.jpg",
    "auto": true
   },
   {
@@ -1611,7 +1251,7 @@
    },
    "source": "https://www.gulahmedshop.com/products/light-pink-tote-bag-ibs-ttb25-079",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Dupatta-Printed-Lawn-Shirt-Dyed-Trouser-Gulahmed-CLP-62055-Front1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/modelite-rbw-unstitched-fabric-washnwear-blue-fullshot-Top.jpg",
    "auto": true
   },
   {
@@ -1640,7 +1280,7 @@
    },
    "source": "https://www.gulahmedshop.com/products/tan-tote-bag-ibs-ttb25-029",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Dupatta-Printed-Lawn-Shirt-Dyed-Trouser-Gulahmed-CLP-62055-Front1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/modelite-rbw-unstitched-fabric-washnwear-blue-fullshot-Top.jpg",
    "auto": true
   },
   {
@@ -1669,7 +1309,7 @@
    },
    "source": "https://www.gulahmedshop.com/products/yarn-dyed-dupatta-ipd-44608",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Printed-Lawn-Dupatta-Printed-Lawn-Shirt-Dyed-Trouser-Gulahmed-CLP-62055-Front1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/modelite-rbw-unstitched-fabric-washnwear-blue-fullshot-Top.jpg",
    "auto": true
   },
   {
@@ -1847,14 +1487,14 @@
    "auto": true
   },
   {
-   "id": 68889,
-   "t": "Alkaram Studio — HOME | BEDSHEET SET (was 6610 → 3305)",
+   "id": 89982,
+   "t": "Alkaram Studio — UNSTITCHED (was 1190 → 714)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3305,
-   "was": 6610,
+   "price": 714,
+   "was": 1190,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1865,25 +1505,25 @@
    "addr": "Alkaram Studio — official site, delivery across Karachi",
    "phone": "923122552726",
    "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 50% off (6610 → 3305).",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (1190 → 714).",
    "links": {
-    "web": "https://www.alkaramstudio.com/products/printed-bedsheet-bs-15-t-200",
+    "web": "https://www.alkaramstudio.com/products/rts-shirt-slr-83-25-6-mustard",
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
-   "source": "https://www.alkaramstudio.com/products/printed-bedsheet-bs-15-t-200",
+   "source": "https://www.alkaramstudio.com/products/rts-shirt-slr-83-25-6-mustard",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-S26-496_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EF72-26-Beige-1_af646650-a170-424d-a34e-b491a9fbda24.jpg",
    "auto": true
   },
   {
-   "id": 72530,
-   "t": "Alkaram Studio — HOME | BEDSHEET SET (was 6610 → 3305)",
+   "id": 73680,
+   "t": "Alkaram Studio — RTW | ABAYA & STOLE (was 6990 → 4194)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3305,
-   "was": 6610,
+   "price": 4194,
+   "was": 6990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1894,25 +1534,25 @@
    "addr": "Alkaram Studio — official site, delivery across Karachi",
    "phone": "923122552726",
    "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 50% off (6610 → 3305).",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (6990 → 4194).",
    "links": {
-    "web": "https://www.alkaramstudio.com/products/printed-cotton-bedsheet-bs-20-t-200-multi",
+    "web": "https://www.alkaramstudio.com/products/rtw-abaya-stole-mde154-2-2p26-pink",
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
-   "source": "https://www.alkaramstudio.com/products/printed-cotton-bedsheet-bs-20-t-200-multi",
+   "source": "https://www.alkaramstudio.com/products/rtw-abaya-stole-mde154-2-2p26-pink",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-S26-496_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EF72-26-Beige-1_af646650-a170-424d-a34e-b491a9fbda24.jpg",
    "auto": true
   },
   {
-   "id": 76210,
-   "t": "Alkaram Studio — READY TO WEAR (was 4190 → 2514)",
+   "id": 80791,
+   "t": "Alkaram Studio — UNSTITCHED (was 2990 → 1794)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2514,
-   "was": 4190,
+   "price": 1794,
+   "was": 2990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1923,14 +1563,14 @@
    "addr": "Alkaram Studio — official site, delivery across Karachi",
    "phone": "923122552726",
    "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 40% off (4190 → 2514).",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (2990 → 1794).",
    "links": {
-    "web": "https://www.alkaramstudio.com/products/rtw-shirt-gfku7282-pink",
+    "web": "https://www.alkaramstudio.com/products/rts-shirt-dupatta-fw-137-25-1-grey",
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
-   "source": "https://www.alkaramstudio.com/products/rtw-shirt-gfku7282-pink",
+   "source": "https://www.alkaramstudio.com/products/rts-shirt-dupatta-fw-137-25-1-grey",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/AKMUS-S26-496_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EF72-26-Beige-1_af646650-a170-424d-a34e-b491a9fbda24.jpg",
    "auto": true
   },
   {
@@ -1959,7 +1599,7 @@
    },
    "source": "https://www.walkeaze.com/products/98442s-softy",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/si1_c7aaa2da-868a-47f7-931e-ac2acc264dbd.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41569s-walkeaze-4130705.jpg",
    "auto": true
   },
   {
@@ -1988,7 +1628,7 @@
    },
    "source": "https://www.walkeaze.com/products/15382b-school-bag",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/si1_c7aaa2da-868a-47f7-931e-ac2acc264dbd.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41569s-walkeaze-4130705.jpg",
    "auto": true
   },
   {
@@ -2017,7 +1657,7 @@
    },
    "source": "https://www.walkeaze.com/products/40980s-loaffers",
    "published": "2026-12-22",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/si1_c7aaa2da-868a-47f7-931e-ac2acc264dbd.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41569s-walkeaze-4130705.jpg",
    "auto": true
   },
   {
