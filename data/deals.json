@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-23T06:10:33+05:00",
+ "updated": "2026-12-23T12:12:54+05:00",
  "version": 3,
  "deals": [
   {
@@ -28,7 +28,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6584-_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
    "auto": true
   },
   {
@@ -140,7 +140,7 @@
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
    },
    "source": "https://www.brandtijara.com/brands/gul-ahmed",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/toddler_boy_casual_shirt_224-317-015_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/KhaddarEmbroideredCo-OrdSetIPST-88378_Front2.jpg",
    "auto": true
   },
   {
@@ -224,7 +224,7 @@
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
    },
    "source": "https://www.brandtijara.com/brands/alkaram-studio",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE1141-10-2P26_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BDS-199_1_c520524d-c9c7-41e3-b3e6-5da2b8d59f74.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4524SH-SSH-565-KhaddarShirt_Unstitched_2_991270e9-d86b-463e-90b2-1feaf0556650.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC00304.jpg",
    "auto": true
   },
   {
@@ -448,7 +448,7 @@
     "cr": "https://www.brandtijara.com/brands/lakhany"
    },
    "source": "https://www.brandtijara.com/brands/lakhany",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_4099_f50be44f-387e-4286-858b-c4d777ec4cd0.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
    "auto": true
   },
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1781106119_979b1a6e-1314-49ae-b472-637114e2c887.jpg",
    "auto": true
   },
   {
@@ -644,7 +644,7 @@
     "cr": "https://www.brandtijara.com/brands/engine"
    },
    "source": "https://www.brandtijara.com/brands/engine",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/001_41357285-0b42-41c2-940d-008836d352d1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/LD6019-DBU_2.jpg",
    "auto": true
   },
   {
@@ -729,7 +729,36 @@
    },
    "source": "https://www.bata.com.pk/products/361-6036",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6584-_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
+   "auto": true
+  },
+  {
+   "id": 74125,
+   "t": "Bata — Skechers - Men (was 33999 → 16999)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 16999,
+   "was": 33999,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (33999 → 16999).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/848-9607",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/848-9607",
+   "published": "2026-12-23",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
    "auto": true
   },
   {
@@ -758,36 +787,7 @@
    },
    "source": "https://www.bata.com.pk/products/828-9187",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6584-_1.jpg",
-   "auto": true
-  },
-  {
-   "id": 72874,
-   "t": "Bata — Bata - Women (was 1899 → 949)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 949,
-   "was": 1899,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (1899 → 949).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/561-4222",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/561-4222",
-   "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6584-_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
    "auto": true
   },
   {
@@ -1077,18 +1077,18 @@
    },
    "source": "https://www.limelight.pk/products/g0196tp-sml-034",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4524SH-SSH-565-KhaddarShirt_Unstitched_2_991270e9-d86b-463e-90b2-1feaf0556650.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC00304.jpg",
    "auto": true
   },
   {
-   "id": 71089,
-   "t": "Limelight — Silk Shirt-Dyed(Pret) (was 4499 → 1999)",
+   "id": 81369,
+   "t": "Limelight — Dobby Top (was 2399 → 1008)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1999,
-   "was": 4499,
+   "price": 1008,
+   "was": 2399,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1099,25 +1099,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 56% off (4499 → 1999).",
+   "note": "Limelight ki official site pe live sale: 58% off (2399 → 1008).",
    "links": {
-    "web": "https://www.limelight.pk/products/a1145sh-xsl-489",
+    "web": "https://www.limelight.pk/products/g0299tp-med-002",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a1145sh-xsl-489",
+   "source": "https://www.limelight.pk/products/g0299tp-med-002",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4524SH-SSH-565-KhaddarShirt_Unstitched_2_991270e9-d86b-463e-90b2-1feaf0556650.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC00304.jpg",
    "auto": true
   },
   {
-   "id": 89704,
-   "t": "Limelight — Dangle Earrings (was 1099 → 499)",
+   "id": 77845,
+   "t": "Limelight — Silk Co-ord Set (was 5499 → 2699)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 499,
-   "was": 1099,
+   "price": 2699,
+   "was": 5499,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1128,14 +1128,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 55% off (1099 → 499).",
+   "note": "Limelight ki official site pe live sale: 51% off (5499 → 2699).",
    "links": {
-    "web": "https://www.limelight.pk/products/j3514er-fre-svr",
+    "web": "https://www.limelight.pk/products/a4041st-xsl-168",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/j3514er-fre-svr",
+   "source": "https://www.limelight.pk/products/a4041st-xsl-168",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4524SH-SSH-565-KhaddarShirt_Unstitched_2_991270e9-d86b-463e-90b2-1feaf0556650.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC00304.jpg",
    "auto": true
   },
   {
@@ -1164,7 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/raglan-sleeves-sweatshirt",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1781106119_979b1a6e-1314-49ae-b472-637114e2c887.jpg",
    "auto": true
   },
   {
@@ -1193,18 +1193,18 @@
    },
    "source": "https://www.outfitters.com.pk/products/f1725-206",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1781106119_979b1a6e-1314-49ae-b472-637114e2c887.jpg",
    "auto": true
   },
   {
-   "id": 89974,
-   "t": "Outfitters — HELLO BIRDIE (was 2990 → 1490)",
+   "id": 70361,
+   "t": "Outfitters — Ribbed Polo Shirt (was 4490 → 2190)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1490,
-   "was": 2990,
+   "price": 2190,
+   "was": 4490,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1215,25 +1215,25 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 50% off (2990 → 1490).",
+   "note": "Outfitters ki official site pe live sale: 51% off (4490 → 2190).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0025-624",
+    "web": "https://www.outfitters.com.pk/products/f1781-106",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0025-624",
+   "source": "https://www.outfitters.com.pk/products/f1781-106",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1781106119_979b1a6e-1314-49ae-b472-637114e2c887.jpg",
    "auto": true
   },
   {
-   "id": 77909,
-   "t": "Gul Ahmed — Toddler Boy Red And Black Casual Shirt (was 2834 → 851)",
+   "id": 67560,
+   "t": "Gul Ahmed — Relaxed Fit Sweatshirt (was 6990 → 3495)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 851,
-   "was": 2834,
+   "price": 3495,
+   "was": 6990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1244,25 +1244,25 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 70% off (2834 → 851).",
+   "note": "Gul Ahmed ki official site pe live sale: 50% off (6990 → 3495).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/toddler-boy-red-and-black-casual-shirt-224-317-015",
+    "web": "https://www.gulahmedshop.com/products/relaxed-fit-sweatshirt-mn-sws-ws26-015",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/toddler-boy-red-and-black-casual-shirt-224-317-015",
+   "source": "https://www.gulahmedshop.com/products/relaxed-fit-sweatshirt-mn-sws-ws26-015",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/toddler_boy_casual_shirt_224-317-015_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/CottonViscosePrintedCo-OrdSetIPST-88008_Front.jpg",
    "auto": true
   },
   {
-   "id": 87186,
-   "t": "Gul Ahmed — Toddler Boy Dark Blue Jeans (was 2307 → 693)",
+   "id": 85639,
+   "t": "Gul Ahmed — Regular Fit Jackets (was 8990 → 4495)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 693,
-   "was": 2307,
+   "price": 4495,
+   "was": 8990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1273,25 +1273,25 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 70% off (2307 → 693).",
+   "note": "Gul Ahmed ki official site pe live sale: 50% off (8990 → 4495).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/toddler-boy-dark-blue-jeans-231-321-001-a",
+    "web": "https://www.gulahmedshop.com/products/regular-fit-jackets-wm-jkt-ws26-046-b",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/toddler-boy-dark-blue-jeans-231-321-001-a",
+   "source": "https://www.gulahmedshop.com/products/regular-fit-jackets-wm-jkt-ws26-046-b",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/toddler_boy_casual_shirt_224-317-015_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/CottonViscosePrintedCo-OrdSetIPST-88008_Front.jpg",
    "auto": true
   },
   {
-   "id": 66838,
-   "t": "Gul Ahmed — Toddler Boy Black Silver Checkered Casual Shirt (was 2834 → 851)",
+   "id": 84433,
+   "t": "Gul Ahmed — Propoise Fleece Comforter (was 31800 → 16154)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 851,
-   "was": 2834,
+   "price": 16154,
+   "was": 31800,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1302,14 +1302,14 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 70% off (2834 → 851).",
+   "note": "Gul Ahmed ki official site pe live sale: 49% off (31800 → 16154).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/toddler-boy-black-silver-checkered-casual-shirt-224-317-011",
+    "web": "https://www.gulahmedshop.com/products/propoise-fleece-comforter",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/toddler-boy-black-silver-checkered-casual-shirt-224-317-011",
+   "source": "https://www.gulahmedshop.com/products/propoise-fleece-comforter",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/toddler_boy_casual_shirt_224-317-015_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/CottonViscosePrintedCo-OrdSetIPST-88008_Front.jpg",
    "auto": true
   },
   {
@@ -1487,6 +1487,35 @@
    "auto": true
   },
   {
+   "id": 76748,
+   "t": "Alkaram Studio — HOME | BEDSHEET SET (was 4890 → 2445)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2445,
+   "was": 4890,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 50% off (4890 → 2445).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-199-multi",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-199-multi",
+   "published": "2026-12-23",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BDS-199_1_c520524d-c9c7-41e3-b3e6-5da2b8d59f74.jpg",
+   "auto": true
+  },
+  {
    "id": 61766,
    "t": "Alkaram Studio — HOME | BEDSHEET SET (was 4890 → 2445)",
    "emoji": "👗",
@@ -1512,7 +1541,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-066-multi",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE1141-10-2P26_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BDS-199_1_c520524d-c9c7-41e3-b3e6-5da2b8d59f74.jpg",
    "auto": true
   },
   {
@@ -1541,36 +1570,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-181-multi",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE1141-10-2P26_1.jpg",
-   "auto": true
-  },
-  {
-   "id": 62314,
-   "t": "Alkaram Studio — HOME | CUSHION (was 3190 → 1595)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1595,
-   "was": 3190,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 50% off (3190 → 1595).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/woven-cushion-hcc-09-multi",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/woven-cushion-hcc-09-multi",
-   "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EDE1141-10-2P26_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BDS-199_1_c520524d-c9c7-41e3-b3e6-5da2b8d59f74.jpg",
    "auto": true
   },
   {
@@ -1860,7 +1860,7 @@
    },
    "source": "https://www.engine.com.pk/products/lo6004-wht",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/001_41357285-0b42-41c2-940d-008836d352d1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/LD6019-DBU_2.jpg",
    "auto": true
   },
   {
@@ -1889,7 +1889,7 @@
    },
    "source": "https://www.engine.com.pk/products/iu6036-sag",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/001_41357285-0b42-41c2-940d-008836d352d1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/LD6019-DBU_2.jpg",
    "auto": true
   },
   {
@@ -1918,7 +1918,7 @@
    },
    "source": "https://www.engine.com.pk/products/io6022-nvy",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/001_41357285-0b42-41c2-940d-008836d352d1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0553/3774/6621/files/LD6019-DBU_2.jpg",
    "auto": true
   },
   {
@@ -1947,7 +1947,7 @@
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-192",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_4099_f50be44f-387e-4286-858b-c4d777ec4cd0.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
    "auto": true
   },
   {
@@ -1976,18 +1976,18 @@
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-188",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_4099_f50be44f-387e-4286-858b-c4d777ec4cd0.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
    "auto": true
   },
   {
-   "id": 84008,
-   "t": "Lakhany — 01 Piece Ready to wear Shawl (was 1290 → 600)",
+   "id": 65687,
+   "t": "Lakhany — 01 Piece Ready to wear Shawl (was 1890 → 900)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 600,
-   "was": 1290,
+   "price": 900,
+   "was": 1890,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1998,14 +1998,14 @@
    "addr": "Lakhany — official site, delivery across Karachi",
    "phone": "+923185254269",
    "time": "Online sale — jab tak stock hai",
-   "note": "Lakhany ki official site pe live sale: 53% off (1290 → 600).",
+   "note": "Lakhany ki official site pe live sale: 52% off (1890 → 900).",
    "links": {
-    "web": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-181",
+    "web": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-195",
     "gg": "https://www.google.com/maps/search/Lakhany+Karachi"
    },
-   "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-181",
+   "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-195",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_4099_f50be44f-387e-4286-858b-c4d777ec4cd0.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
    "auto": true
   },
   {
