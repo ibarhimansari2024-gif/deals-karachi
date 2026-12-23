@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-23T02:00:08+05:00",
+ "updated": "2026-12-23T06:10:33+05:00",
  "version": 3,
  "deals": [
   {
@@ -117,14 +117,14 @@
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 60%",
+   "t": "Gul Ahmed — Sale up to 50%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 60,
+   "off": 50,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -134,7 +134,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 60% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 50% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -229,14 +229,14 @@
   },
   {
    "id": 50008,
-   "t": "Generation — Sale up to 60%",
+   "t": "Generation — Sale up to 50%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 60,
+   "off": 50,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -246,7 +246,7 @@
    "addr": "Generation outlets across Karachi — nearest branch map/link se",
    "phone": "923337488134",
    "time": "Live today",
-   "note": "Up to 60% off — brandtijara ne aaj check kiya (Generation outlets Karachi mein).",
+   "note": "Up to 50% off — brandtijara ne aaj check kiya (Generation outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Generation+Karachi",
     "cr": "https://www.brandtijara.com/brands/generation"
@@ -509,14 +509,14 @@
   },
   {
    "id": 50018,
-   "t": "Outfitters — Sale up to 53%",
+   "t": "Outfitters — Sale up to 52%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 53,
+   "off": 52,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -526,13 +526,13 @@
    "addr": "Outfitters outlets across Karachi — nearest branch map/link se",
    "phone": "923106070719",
    "time": "Live today",
-   "note": "Up to 53% off — brandtijara ne aaj check kiya (Outfitters outlets Karachi mein).",
+   "note": "Up to 52% off — brandtijara ne aaj check kiya (Outfitters outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi",
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0025624202_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
    "auto": true
   },
   {
@@ -1164,36 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/raglan-sleeves-sweatshirt",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0025624202_2.jpg",
-   "auto": true
-  },
-  {
-   "id": 60789,
-   "t": "Outfitters — Coco Bliss Body Mist (was 1690 → 790)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 790,
-   "was": 1690,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 53% off (1690 → 790).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0108-224",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0108-224",
-   "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0025624202_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
    "auto": true
   },
   {
@@ -1222,7 +1193,36 @@
    },
    "source": "https://www.outfitters.com.pk/products/f1725-206",
    "published": "2026-12-23",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0025624202_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
+   "auto": true
+  },
+  {
+   "id": 89974,
+   "t": "Outfitters — HELLO BIRDIE (was 2990 → 1490)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1490,
+   "was": 2990,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 50% off (2990 → 1490).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0025-624",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0025-624",
+   "published": "2026-12-23",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
    "auto": true
   },
   {
