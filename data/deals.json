@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-24T01:24:59+05:00",
+ "updated": "2026-12-24T05:39:03+05:00",
  "version": 3,
  "deals": [
   {
@@ -196,7 +196,7 @@
     "cr": "https://www.brandtijara.com/brands/walkeaze"
    },
    "source": "https://www.brandtijara.com/brands/walkeaze",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_0d701b97-068e-4025-985e-cde851021a58.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-05682b-walkeaze-2150901.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT27801-FRE-637-MedallionClutch_6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
    "auto": true
   },
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0302408624_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
    "auto": true
   },
   {
@@ -1077,7 +1077,7 @@
    },
    "source": "https://www.limelight.pk/products/p3401tr-slw-bge",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT27801-FRE-637-MedallionClutch_6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
    "auto": true
   },
   {
@@ -1106,18 +1106,18 @@
    },
    "source": "https://www.limelight.pk/products/a2757tp-xsl-299",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT27801-FRE-637-MedallionClutch_6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
    "auto": true
   },
   {
-   "id": 81029,
-   "t": "Limelight — Straight Trouser-Light Beige (was 1390 → 695)",
+   "id": 83330,
+   "t": "Limelight — Satin Suit (was 5999 → 2999)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 695,
-   "was": 1390,
+   "price": 2999,
+   "was": 5999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1128,14 +1128,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (1390 → 695).",
+   "note": "Limelight ki official site pe live sale: 50% off (5999 → 2999).",
    "links": {
-    "web": "https://www.limelight.pk/products/p3133-sln-lbe",
+    "web": "https://www.limelight.pk/products/a1273sk-xsl-001",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/p3133-sln-lbe",
+   "source": "https://www.limelight.pk/products/a1273sk-xsl-001",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT27801-FRE-637-MedallionClutch_6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
    "auto": true
   },
   {
@@ -1164,18 +1164,18 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0302-408",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0302408624_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
    "auto": true
   },
   {
-   "id": 67726,
-   "t": "Outfitters — Basic Ribbed Tank Top (was 1690 → 490)",
+   "id": 80676,
+   "t": "Outfitters — Basic Mock Neck T-Shirt (was 3690 → 1090)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 490,
-   "was": 1690,
+   "price": 1090,
+   "was": 3690,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1186,25 +1186,25 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 71% off (1690 → 490).",
+   "note": "Outfitters ki official site pe live sale: 70% off (3690 → 1090).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f1121-206",
+    "web": "https://www.outfitters.com.pk/products/f1514-106",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f1121-206",
+   "source": "https://www.outfitters.com.pk/products/f1514-106",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0302408624_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
    "auto": true
   },
   {
-   "id": 85218,
-   "t": "Outfitters — Basic Crew-Neck T-Shirt (was 1690 → 490)",
+   "id": 64029,
+   "t": "Outfitters — Striped Graphic T-Shirt (was 2090 → 990)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 490,
-   "was": 1690,
+   "price": 990,
+   "was": 2090,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1215,14 +1215,14 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 71% off (1690 → 490).",
+   "note": "Outfitters ki official site pe live sale: 53% off (2090 → 990).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f1001-506",
+    "web": "https://www.outfitters.com.pk/products/f0897-606",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f1001-506",
+   "source": "https://www.outfitters.com.pk/products/f0897-606",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0302408624_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
    "auto": true
   },
   {
@@ -1599,7 +1599,7 @@
    },
    "source": "https://www.walkeaze.com/products/98442s-softy",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_0d701b97-068e-4025-985e-cde851021a58.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-05682b-walkeaze-2150901.jpg",
    "auto": true
   },
   {
@@ -1628,7 +1628,7 @@
    },
    "source": "https://www.walkeaze.com/products/15382b-school-bag",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_0d701b97-068e-4025-985e-cde851021a58.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-05682b-walkeaze-2150901.jpg",
    "auto": true
   },
   {
@@ -1657,7 +1657,7 @@
    },
    "source": "https://www.walkeaze.com/products/40980s-loaffers",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_0d701b97-068e-4025-985e-cde851021a58.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-05682b-walkeaze-2150901.jpg",
    "auto": true
   },
   {
