@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-24T05:39:03+05:00",
+ "updated": "2026-12-24T11:41:39+05:00",
  "version": 3,
  "deals": [
   {
@@ -28,7 +28,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6088-_1.jpg",
    "auto": true
   },
   {
@@ -56,7 +56,7 @@
     "cr": "https://www.brandtijara.com/brands/diners"
    },
    "source": "https://www.brandtijara.com/brands/diners",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/SIT0003-CAMEL-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
    "auto": true
   },
   {
@@ -140,7 +140,7 @@
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
    },
    "source": "https://www.brandtijara.com/brands/gul-ahmed",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Aw26-BB-004-_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Poem_5.jpg",
    "auto": true
   },
   {
@@ -168,7 +168,7 @@
     "cr": "https://www.brandtijara.com/brands/1st-step"
    },
    "source": "https://www.brandtijara.com/brands/1st-step",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_c1042e51-0528-4a61-ae45-70b8598501b3.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/CasualShoesKhaki0160697.webp",
    "auto": true
   },
   {
@@ -224,7 +224,7 @@
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
    },
    "source": "https://www.brandtijara.com/brands/alkaram-studio",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BD338-2P26-Beige-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SL-36-Peach-1.jpg",
    "auto": true
   },
   {
@@ -364,7 +364,7 @@
     "cr": "https://www.brandtijara.com/brands/cross-stitch"
    },
    "source": "https://www.brandtijara.com/brands/cross-stitch",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered_0002_Untitled-1_0010_SparklingWhiteCross-StitchSandals_8fe85880-17bf-43a5-8d33-240eb1a4ca86.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0001_Untitled-1_0010_SparklingWhiteCross-StitchSandals_f7930b20-f344-40f2-814c-7b375d5ba33d.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2302ST-SML-168-PolyViscoseCo-ordSet_3.jpg",
    "auto": true
   },
   {
@@ -672,7 +672,7 @@
     "cr": "https://www.brandtijara.com/brands/khas-stores"
    },
    "source": "https://www.brandtijara.com/brands/khas-stores",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-embroidered-khaddar-suit-kkhe-4447-embroidered-khas-stores-851944.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-printed-lawn-suit-kla-4115-printed-khas-stores-237803.webp",
    "auto": true
   },
   {
@@ -704,6 +704,35 @@
    "auto": true
   },
   {
+   "id": 63048,
+   "t": "Bata — Bubble Gummers - Girls (5 Years - 10 Years) (was 2299 → 689)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 689,
+   "was": 2299,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 70% off (2299 → 689).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/351-6513",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/351-6513",
+   "published": "2026-12-24",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6088-_1.jpg",
+   "auto": true
+  },
+  {
    "id": 68707,
    "t": "Bata — Bubble Gummers - Boys (5 Years - 10 Years) (was 2799 → 839)",
    "emoji": "👟",
@@ -729,18 +758,18 @@
    },
    "source": "https://www.bata.com.pk/products/361-6036",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6088-_1.jpg",
    "auto": true
   },
   {
-   "id": 74125,
-   "t": "Bata — Skechers - Men (was 33999 → 16999)",
+   "id": 82666,
+   "t": "Bata — B-first - Kids (5 Years - 10 Years) (was 2599 → 1299)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 16999,
-   "was": 33999,
+   "price": 1299,
+   "was": 2599,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -751,43 +780,14 @@
    "addr": "Bata — official site, delivery across Karachi",
    "phone": "04232761261",
    "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (33999 → 16999).",
+   "note": "Bata ki official site pe live sale: 50% off (2599 → 1299).",
    "links": {
-    "web": "https://www.bata.com.pk/products/848-9607",
+    "web": "https://www.bata.com.pk/products/351-6088",
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
-   "source": "https://www.bata.com.pk/products/848-9607",
+   "source": "https://www.bata.com.pk/products/351-6088",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
-   "auto": true
-  },
-  {
-   "id": 73321,
-   "t": "Bata — Power - Men (was 12999 → 6499)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 6499,
-   "was": 12999,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (12999 → 6499).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/828-9187",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/828-9187",
-   "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/848-9607-_2.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6088-_1.jpg",
    "auto": true
   },
   {
@@ -1052,14 +1052,14 @@
    "auto": true
   },
   {
-   "id": 62177,
-   "t": "Limelight — Dyed Silk Trousers(Pret) (was 1499 → 450)",
+   "id": 71883,
+   "t": "Limelight — Knitted Co-ord Set (was 11999 → 6000)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 450,
-   "was": 1499,
+   "price": 6000,
+   "was": 11999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1070,25 +1070,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 70% off (1499 → 450).",
+   "note": "Limelight ki official site pe live sale: 50% off (11999 → 6000).",
    "links": {
-    "web": "https://www.limelight.pk/products/p3401tr-slw-bge",
+    "web": "https://www.limelight.pk/products/i9856st-fre-227",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/p3401tr-slw-bge",
+   "source": "https://www.limelight.pk/products/i9856st-fre-227",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2302ST-SML-168-PolyViscoseCo-ordSet_3.jpg",
    "auto": true
   },
   {
-   "id": 88047,
-   "t": "Limelight — Lawn Kurti-Dyed (Pret) (was 3299 → 999)",
+   "id": 65033,
+   "t": "Limelight — 3 Piece Zari Karandi Suit- Embroidered (Unstitched) (was 11999 → 6000)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 999,
-   "was": 3299,
+   "price": 6000,
+   "was": 11999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1099,25 +1099,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 70% off (3299 → 999).",
+   "note": "Limelight ki official site pe live sale: 50% off (11999 → 6000).",
    "links": {
-    "web": "https://www.limelight.pk/products/a2757tp-xsl-299",
+    "web": "https://www.limelight.pk/products/u3965su-3pc-489",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a2757tp-xsl-299",
+   "source": "https://www.limelight.pk/products/u3965su-3pc-489",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2302ST-SML-168-PolyViscoseCo-ordSet_3.jpg",
    "auto": true
   },
   {
-   "id": 83330,
-   "t": "Limelight — Satin Suit (was 5999 → 2999)",
+   "id": 69649,
+   "t": "Limelight — 3 Piece Slub Khaddar Suit- Embroidered (Pret) (was 10990 → 5495)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2999,
-   "was": 5999,
+   "price": 5495,
+   "was": 10990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1128,14 +1128,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (5999 → 2999).",
+   "note": "Limelight ki official site pe live sale: 50% off (10990 → 5495).",
    "links": {
-    "web": "https://www.limelight.pk/products/a1273sk-xsl-001",
+    "web": "https://www.limelight.pk/products/a6659su-xsl-489",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a1273sk-xsl-001",
+   "source": "https://www.limelight.pk/products/a6659su-xsl-489",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A12373SK-MED-001_4_-SatinSuit.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2302ST-SML-168-PolyViscoseCo-ordSet_3.jpg",
    "auto": true
   },
   {
@@ -1197,14 +1197,14 @@
    "auto": true
   },
   {
-   "id": 64029,
-   "t": "Outfitters — Striped Graphic T-Shirt (was 2090 → 990)",
+   "id": 89886,
+   "t": "Outfitters — Jardin Vert (was 1690 → 790)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 990,
-   "was": 2090,
+   "price": 790,
+   "was": 1690,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1215,43 +1215,14 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 53% off (2090 → 990).",
+   "note": "Outfitters ki official site pe live sale: 53% off (1690 → 790).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0897-606",
+    "web": "https://www.outfitters.com.pk/products/f0098-224",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0897-606",
+   "source": "https://www.outfitters.com.pk/products/f0098-224",
    "published": "2026-12-24",
    "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0343202801._242dffab-d659-421e-b06d-ecdd2fdbb653.jpg",
-   "auto": true
-  },
-  {
-   "id": 63191,
-   "t": "Gul Ahmed — Golden Clutch (was 4290 → 1287)",
-   "emoji": "🧵",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1287,
-   "was": 4290,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Gul Ahmed — official site, delivery across Karachi",
-   "phone": "923212444091",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 70% off (4290 → 1287).",
-   "links": {
-    "web": "https://www.gulahmedshop.com/products/golden-clutch-iwb-clt24-002",
-    "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
-   },
-   "source": "https://www.gulahmedshop.com/products/golden-clutch-iwb-clt24-002",
-   "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Aw26-BB-004-_1.jpg",
    "auto": true
   },
   {
@@ -1280,18 +1251,18 @@
    },
    "source": "https://www.gulahmedshop.com/products/light-pink-tote-bag-ibs-ttb25-079",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Aw26-BB-004-_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Poem_5.jpg",
    "auto": true
   },
   {
-   "id": 84712,
-   "t": "Gul Ahmed — Black Shoulder Bag (was 5990 → 2396)",
+   "id": 67933,
+   "t": "Gul Ahmed — SS26-003 Bed Sheet Set (was 4300 → 1999)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2396,
-   "was": 5990,
+   "price": 1999,
+   "was": 4300,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1302,25 +1273,54 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 60% off (5990 → 2396).",
+   "note": "Gul Ahmed ki official site pe live sale: 54% off (4300 → 1999).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/black-shoulder-bag-ibs-shb25-017",
+    "web": "https://www.gulahmedshop.com/products/ss26-003-bed-sheet-set",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/black-shoulder-bag-ibs-shb25-017",
+   "source": "https://www.gulahmedshop.com/products/ss26-003-bed-sheet-set",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Aw26-BB-004-_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Poem_5.jpg",
    "auto": true
   },
   {
-   "id": 81712,
-   "t": "Diners — Green Cap For Men (was 1840 → 790)",
+   "id": 78815,
+   "t": "Gul Ahmed — AW25-010 Bed Sheet Set (was 4150 → 1999)",
+   "emoji": "🧵",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1999,
+   "was": 4150,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Gul Ahmed — official site, delivery across Karachi",
+   "phone": "923212444091",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Gul Ahmed ki official site pe live sale: 52% off (4150 → 1999).",
+   "links": {
+    "web": "https://www.gulahmedshop.com/products/aw25-010-bed-sheet-set",
+    "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
+   },
+   "source": "https://www.gulahmedshop.com/products/aw25-010-bed-sheet-set",
+   "published": "2026-12-24",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/Poem_5.jpg",
+   "auto": true
+  },
+  {
+   "id": 66362,
+   "t": "Diners — Camel Straight-Fit Stretch Corduroy Trousers (was 6890 → 5168)",
    "emoji": "👔",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 790,
-   "was": 1840,
+   "price": 5168,
+   "was": 6890,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1331,25 +1331,25 @@
    "addr": "Diners — official site, delivery across Karachi",
    "phone": "03311346377",
    "time": "Online sale — jab tak stock hai",
-   "note": "Diners ki official site pe live sale: 57% off (1840 → 790).",
+   "note": "Diners ki official site pe live sale: 25% off (6890 → 5168).",
    "links": {
-    "web": "https://www.diners.com.pk/products/eca018-green",
+    "web": "https://www.diners.com.pk/products/sit-0003-camel",
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
-   "source": "https://www.diners.com.pk/products/eca018-green",
+   "source": "https://www.diners.com.pk/products/sit-0003-camel",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/SIT0003-CAMEL-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
    "auto": true
   },
   {
-   "id": 66085,
-   "t": "Diners — Grey Cap For Men (was 1740 → 790)",
+   "id": 64811,
+   "t": "Diners — Navy Shearling Collar Bomber Jacket (was 12990 → 9743)",
    "emoji": "👔",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 790,
-   "was": 1740,
+   "price": 9743,
+   "was": 12990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1360,25 +1360,25 @@
    "addr": "Diners — official site, delivery across Karachi",
    "phone": "03311346377",
    "time": "Online sale — jab tak stock hai",
-   "note": "Diners ki official site pe live sale: 55% off (1740 → 790).",
+   "note": "Diners ki official site pe live sale: 25% off (12990 → 9743).",
    "links": {
-    "web": "https://www.diners.com.pk/products/eca015-grey",
+    "web": "https://www.diners.com.pk/products/oa1712-navy",
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
-   "source": "https://www.diners.com.pk/products/eca015-grey",
+   "source": "https://www.diners.com.pk/products/oa1712-navy",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/SIT0003-CAMEL-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
    "auto": true
   },
   {
-   "id": 72377,
-   "t": "Diners — Navy Blue Cap For Men (was 1740 → 790)",
+   "id": 86823,
+   "t": "Diners — Light Brown Shearling Collar Bomber Jacket (was 12990 → 9743)",
    "emoji": "👔",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 790,
-   "was": 1740,
+   "price": 9743,
+   "was": 12990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1389,14 +1389,14 @@
    "addr": "Diners — official site, delivery across Karachi",
    "phone": "03311346377",
    "time": "Online sale — jab tak stock hai",
-   "note": "Diners ki official site pe live sale: 55% off (1740 → 790).",
+   "note": "Diners ki official site pe live sale: 25% off (12990 → 9743).",
    "links": {
-    "web": "https://www.diners.com.pk/products/eca014-n-blue",
+    "web": "https://www.diners.com.pk/products/oa1712-l-brown",
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
-   "source": "https://www.diners.com.pk/products/eca014-n-blue",
+   "source": "https://www.diners.com.pk/products/oa1712-l-brown",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/SIT0003-CAMEL-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
    "auto": true
   },
   {
@@ -1512,7 +1512,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/embroidered-cushion-cover-hcc-20-multi",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BD338-2P26-Beige-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SL-36-Peach-1.jpg",
    "auto": true
   },
   {
@@ -1541,7 +1541,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-199-multi",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BD338-2P26-Beige-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SL-36-Peach-1.jpg",
    "auto": true
   },
   {
@@ -1570,7 +1570,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/poly-cotton-bedsheet-bds-066-multi",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/BD338-2P26-Beige-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SL-36-Peach-1.jpg",
    "auto": true
   },
   {
@@ -1686,7 +1686,7 @@
    },
    "source": "https://www.1ststep.pk/products/casual-shoulder-bag-beige-0331878",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_c1042e51-0528-4a61-ae45-70b8598501b3.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/CasualShoesKhaki0160697.webp",
    "auto": true
   },
   {
@@ -1715,7 +1715,7 @@
    },
    "source": "https://www.1ststep.pk/products/casual-shoulder-bag-mustard-0331878",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_c1042e51-0528-4a61-ae45-70b8598501b3.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/CasualShoesKhaki0160697.webp",
    "auto": true
   },
   {
@@ -1744,7 +1744,7 @@
    },
    "source": "https://www.1ststep.pk/products/casual-shoulder-bag-pink-0331878",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_c1042e51-0528-4a61-ae45-70b8598501b3.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/CasualShoesKhaki0160697.webp",
    "auto": true
   },
   {
@@ -1773,7 +1773,36 @@
    },
    "source": "https://www.khasstores.com/products/3pc-embroidered-lawn-suit-kse-4018",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-embroidered-khaddar-suit-kkhe-4447-embroidered-khas-stores-851944.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-printed-lawn-suit-kla-4115-printed-khas-stores-237803.webp",
+   "auto": true
+  },
+  {
+   "id": 72923,
+   "t": "Khas Stores — 3PC Printed Lawn Suit | KLA-4115 (was 4699 → 3289)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 3289,
+   "was": 4699,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Khas Stores — official site, delivery across Karachi",
+   "phone": "923228660104",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Khas Stores ki official site pe live sale: 30% off (4699 → 3289).",
+   "links": {
+    "web": "https://www.khasstores.com/products/3pc-printed-lawn-suit-kla-4115",
+    "gg": "https://www.google.com/maps/search/Khas+Stores+Karachi"
+   },
+   "source": "https://www.khasstores.com/products/3pc-printed-lawn-suit-kla-4115",
+   "published": "2026-12-24",
+   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-printed-lawn-suit-kla-4115-printed-khas-stores-237803.webp",
    "auto": true
   },
   {
@@ -1802,36 +1831,7 @@
    },
    "source": "https://www.khasstores.com/products/wool-shawl-olive-green",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-embroidered-khaddar-suit-kkhe-4447-embroidered-khas-stores-851944.jpg",
-   "auto": true
-  },
-  {
-   "id": 81931,
-   "t": "Khas Stores — Wool Shawl-Dark Grey (was 2799 → 1959)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1959,
-   "was": 2799,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Khas Stores — official site, delivery across Karachi",
-   "phone": "923228660104",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Khas Stores ki official site pe live sale: 30% off (2799 → 1959).",
-   "links": {
-    "web": "https://www.khasstores.com/products/wool-shawl-dark-grey-1",
-    "gg": "https://www.google.com/maps/search/Khas+Stores+Karachi"
-   },
-   "source": "https://www.khasstores.com/products/wool-shawl-dark-grey-1",
-   "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-embroidered-khaddar-suit-kkhe-4447-embroidered-khas-stores-851944.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/1136/8498/files/3pc-printed-lawn-suit-kla-4115-printed-khas-stores-237803.webp",
    "auto": true
   },
   {
@@ -2121,7 +2121,7 @@
    },
    "source": "https://www.crossstitch.pk/products/angel-wing-dupatta",
    "published": "2026-12-24",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1-Recovered_0002_Untitled-1_0010_SparklingWhiteCross-StitchSandals_8fe85880-17bf-43a5-8d33-240eb1a4ca86.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0001_Untitled-1_0010_SparklingWhiteCross-StitchSandals_f7930b20-f344-40f2-814c-7b375d5ba33d.jpg",
    "auto": true
   },
   {
