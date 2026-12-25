@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-26T00:10:39+05:00",
+ "updated": "2026-12-26T04:26:16+05:00",
  "version": 3,
  "deals": [
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0102601531_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0514217999_2.jpg",
    "auto": true
   },
   {
@@ -1164,18 +1164,18 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0583-109",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0102601531_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0514217999_2.jpg",
    "auto": true
   },
   {
-   "id": 78192,
-   "t": "Outfitters — Notch Collar Blazer (was 14990 → 4490)",
+   "id": 61664,
+   "t": "Outfitters — Pack of 6 Rings (was 1890 → 890)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 4490,
-   "was": 14990,
+   "price": 890,
+   "was": 1890,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1186,14 +1186,14 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 70% off (14990 → 4490).",
+   "note": "Outfitters ki official site pe live sale: 53% off (1890 → 890).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/notch-collar-blazer",
+    "web": "https://www.outfitters.com.pk/products/f0514-217",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/notch-collar-blazer",
+   "source": "https://www.outfitters.com.pk/products/f0514-217",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0102601531_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0514217999_2.jpg",
    "auto": true
   },
   {
@@ -1222,7 +1222,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f1064-506",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0102601531_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0514217999_2.jpg",
    "auto": true
   },
   {
