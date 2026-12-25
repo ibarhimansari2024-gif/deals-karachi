@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-25T10:51:55+05:00",
+ "updated": "2026-12-25T17:55:42+05:00",
  "version": 3,
  "deals": [
   {
@@ -140,7 +140,7 @@
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
    },
    "source": "https://www.brandtijara.com/brands/gul-ahmed",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/492692-black-minibag-front-ideas.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
    "auto": true
   },
   {
@@ -168,7 +168,7 @@
     "cr": "https://www.brandtijara.com/brands/1st-step"
    },
    "source": "https://www.brandtijara.com/brands/1st-step",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_7a0df8e4-3cba-4b71-b0b1-901537285c1f.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_82f53052-c0c1-4c05-89d4-63c09c3a73b9.webp",
    "auto": true
   },
   {
@@ -224,7 +224,7 @@
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
    },
    "source": "https://www.brandtijara.com/brands/alkaram-studio",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EC554-3P26B-Brown-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SS-60-25-3-Red-1_961ca3b3-f076-41ae-9c4e-1555bff9bebe.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF5644_9f2e5eec-cfc3-4cdc-ba13-3582c6dc100c.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4709SD-2PC-582-2PieceSlubKhaddarSuit_Unstitched_4_fecf90dd-5b4d-4300-83f6-eac0c19ae23f.jpg",
    "auto": true
   },
   {
@@ -448,7 +448,7 @@
     "cr": "https://www.brandtijara.com/brands/lakhany"
    },
    "source": "https://www.brandtijara.com/brands/lakhany",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_85222_dd16157f-acf5-4e96-8385-b6cf900f86cc.jpg",
    "auto": true
   },
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0098224998_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0470201619_3.jpg",
    "auto": true
   },
   {
@@ -1052,13 +1052,71 @@
    "auto": true
   },
   {
-   "id": 69238,
-   "t": "Limelight — Lawn Frock- Paste Print (Pret) (was 4699 → 2299)",
+   "id": 88477,
+   "t": "Limelight — Reversible Fur Jacket (was 12990 → 6495)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2299,
+   "price": 6495,
+   "was": 12990,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 50% off (12990 → 6495).",
+   "links": {
+    "web": "https://www.limelight.pk/products/r1714jk-sml-034",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/r1714jk-sml-034",
+   "published": "2026-12-25",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4709SD-2PC-582-2PieceSlubKhaddarSuit_Unstitched_4_fecf90dd-5b4d-4300-83f6-eac0c19ae23f.jpg",
+   "auto": true
+  },
+  {
+   "id": 61837,
+   "t": "Limelight — Organza Shirt- Embroidered (Pret) (was 8490 → 4245)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 4245,
+   "was": 8490,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 50% off (8490 → 4245).",
+   "links": {
+    "web": "https://www.limelight.pk/products/co00044-xsl-283",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/co00044-xsl-283",
+   "published": "2026-12-25",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4709SD-2PC-582-2PieceSlubKhaddarSuit_Unstitched_4_fecf90dd-5b4d-4300-83f6-eac0c19ae23f.jpg",
+   "auto": true
+  },
+  {
+   "id": 89015,
+   "t": "Limelight — 3 Piece Khaddar Suit (Unstitched) (was 4699 → 2350)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2350,
    "was": 4699,
    "cuisine": "Clothing",
    "cat": "Fashion",
@@ -1070,101 +1128,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (4699 → 2299).",
+   "note": "Limelight ki official site pe live sale: 50% off (4699 → 2350).",
    "links": {
-    "web": "https://www.limelight.pk/products/p9413ag-sml-227",
+    "web": "https://www.limelight.pk/products/u4922su-3pc-227",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/p9413ag-sml-227",
+   "source": "https://www.limelight.pk/products/u4922su-3pc-227",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF5644_9f2e5eec-cfc3-4cdc-ba13-3582c6dc100c.jpg",
-   "auto": true
-  },
-  {
-   "id": 89890,
-   "t": "Limelight — Satchel Handbag (was 5499 → 2699)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2699,
-   "was": 5499,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (5499 → 2699).",
-   "links": {
-    "web": "https://www.limelight.pk/products/i9786sb-fre-637",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/i9786sb-fre-637",
-   "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF5644_9f2e5eec-cfc3-4cdc-ba13-3582c6dc100c.jpg",
-   "auto": true
-  },
-  {
-   "id": 62667,
-   "t": "Limelight — Velour Top (was 2899 → 1450)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1450,
-   "was": 2899,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (2899 → 1450).",
-   "links": {
-    "web": "https://www.limelight.pk/products/w1805tp-xsl-034",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/w1805tp-xsl-034",
-   "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF5644_9f2e5eec-cfc3-4cdc-ba13-3582c6dc100c.jpg",
-   "auto": true
-  },
-  {
-   "id": 69570,
-   "t": "Outfitters — Checkered Shirt (was 2490 → 690)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 690,
-   "was": 2490,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 72% off (2490 → 690).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0405-303",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0405-303",
-   "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0098224998_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4709SD-2PC-582-2PieceSlubKhaddarSuit_Unstitched_4_fecf90dd-5b4d-4300-83f6-eac0c19ae23f.jpg",
    "auto": true
   },
   {
@@ -1193,18 +1164,18 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0356-208",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0098224998_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0470201619_3.jpg",
    "auto": true
   },
   {
-   "id": 73213,
-   "t": "Outfitters — Carrot Fit Jeans (was 5490 → 1590)",
+   "id": 78192,
+   "t": "Outfitters — Notch Collar Blazer (was 14990 → 4490)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1590,
-   "was": 5490,
+   "price": 4490,
+   "was": 14990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1215,14 +1186,72 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 71% off (5490 → 1590).",
+   "note": "Outfitters ki official site pe live sale: 70% off (14990 → 4490).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0583-109",
+    "web": "https://www.outfitters.com.pk/products/notch-collar-blazer",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0583-109",
+   "source": "https://www.outfitters.com.pk/products/notch-collar-blazer",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0098224998_2_copy.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0470201619_3.jpg",
+   "auto": true
+  },
+  {
+   "id": 75380,
+   "t": "Outfitters — Multi-Piece Mesh Sneakers (was 12990 → 3890)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 3890,
+   "was": 12990,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 70% off (12990 → 3890).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0335-112",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0335-112",
+   "published": "2026-12-25",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0470201619_3.jpg",
+   "auto": true
+  },
+  {
+   "id": 63191,
+   "t": "Gul Ahmed — Golden Clutch (was 4290 → 1287)",
+   "emoji": "🧵",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1287,
+   "was": 4290,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Gul Ahmed — official site, delivery across Karachi",
+   "phone": "923212444091",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Gul Ahmed ki official site pe live sale: 70% off (4290 → 1287).",
+   "links": {
+    "web": "https://www.gulahmedshop.com/products/golden-clutch-iwb-clt24-002",
+    "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
+   },
+   "source": "https://www.gulahmedshop.com/products/golden-clutch-iwb-clt24-002",
+   "published": "2026-12-25",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
    "auto": true
   },
   {
@@ -1251,12 +1280,12 @@
    },
    "source": "https://www.gulahmedshop.com/products/light-pink-tote-bag-ibs-ttb25-079",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/492692-black-minibag-front-ideas.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
    "auto": true
   },
   {
-   "id": 66300,
-   "t": "Gul Ahmed — Beige Tote Bag (was 6690 → 2676)",
+   "id": 66044,
+   "t": "Gul Ahmed — Tan Tote Bag (was 6690 → 2676)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
@@ -1275,41 +1304,12 @@
    "time": "Online sale — jab tak stock hai",
    "note": "Gul Ahmed ki official site pe live sale: 60% off (6690 → 2676).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/beige-tote-bag-ibs-ttb25-033",
+    "web": "https://www.gulahmedshop.com/products/tan-tote-bag-ibs-ttb25-029",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/beige-tote-bag-ibs-ttb25-033",
+   "source": "https://www.gulahmedshop.com/products/tan-tote-bag-ibs-ttb25-029",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/492692-black-minibag-front-ideas.jpg",
-   "auto": true
-  },
-  {
-   "id": 84712,
-   "t": "Gul Ahmed — Black Shoulder Bag (was 5990 → 2396)",
-   "emoji": "🧵",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2396,
-   "was": 5990,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Gul Ahmed — official site, delivery across Karachi",
-   "phone": "923212444091",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 60% off (5990 → 2396).",
-   "links": {
-    "web": "https://www.gulahmedshop.com/products/black-shoulder-bag-ibs-shb25-017",
-    "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
-   },
-   "source": "https://www.gulahmedshop.com/products/black-shoulder-bag-ibs-shb25-017",
-   "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/492692-black-minibag-front-ideas.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
    "auto": true
   },
   {
@@ -1512,7 +1512,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/embroidered-cushion-cover-hcc-20-multi",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EC554-3P26B-Brown-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SS-60-25-3-Red-1_961ca3b3-f076-41ae-9c4e-1555bff9bebe.jpg",
    "auto": true
   },
   {
@@ -1541,7 +1541,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/woven-cushion-hcc-09-multi",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EC554-3P26B-Brown-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SS-60-25-3-Red-1_961ca3b3-f076-41ae-9c4e-1555bff9bebe.jpg",
    "auto": true
   },
   {
@@ -1570,7 +1570,7 @@
    },
    "source": "https://www.alkaramstudio.com/products/woven-cushion-hcc-01-24",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/EC554-3P26B-Brown-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SS-60-25-3-Red-1_961ca3b3-f076-41ae-9c4e-1555bff9bebe.jpg",
    "auto": true
   },
   {
@@ -1661,14 +1661,14 @@
    "auto": true
   },
   {
-   "id": 61273,
-   "t": "1st Step — Casual Shoulder Bag Beige 0331878 (was 7000 → 3500)",
+   "id": 87024,
+   "t": "1st Step — Casual Shoes Khaki 0160807 (was 9900 → 6930)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3500,
-   "was": 7000,
+   "price": 6930,
+   "was": 9900,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1679,25 +1679,25 @@
    "addr": "1st Step — official site, delivery across Karachi",
    "phone": "03111178101",
    "time": "Online sale — jab tak stock hai",
-   "note": "1st Step ki official site pe live sale: 50% off (7000 → 3500).",
+   "note": "1st Step ki official site pe live sale: 30% off (9900 → 6930).",
    "links": {
-    "web": "https://www.1ststep.pk/products/casual-shoulder-bag-beige-0331878",
+    "web": "https://www.1ststep.pk/products/casual-shoes-khaki-0160807",
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
-   "source": "https://www.1ststep.pk/products/casual-shoulder-bag-beige-0331878",
+   "source": "https://www.1ststep.pk/products/casual-shoes-khaki-0160807",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_7a0df8e4-3cba-4b71-b0b1-901537285c1f.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_82f53052-c0c1-4c05-89d4-63c09c3a73b9.webp",
    "auto": true
   },
   {
-   "id": 81104,
-   "t": "1st Step — Casual Shoulder Bag Mustard 0331878 (was 7000 → 3500)",
+   "id": 72712,
+   "t": "1st Step — Casual Shoes Gray 0160807 (was 9900 → 6930)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3500,
-   "was": 7000,
+   "price": 6930,
+   "was": 9900,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1708,25 +1708,25 @@
    "addr": "1st Step — official site, delivery across Karachi",
    "phone": "03111178101",
    "time": "Online sale — jab tak stock hai",
-   "note": "1st Step ki official site pe live sale: 50% off (7000 → 3500).",
+   "note": "1st Step ki official site pe live sale: 30% off (9900 → 6930).",
    "links": {
-    "web": "https://www.1ststep.pk/products/casual-shoulder-bag-mustard-0331878",
+    "web": "https://www.1ststep.pk/products/casual-shoes-gray-0160807",
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
-   "source": "https://www.1ststep.pk/products/casual-shoulder-bag-mustard-0331878",
+   "source": "https://www.1ststep.pk/products/casual-shoes-gray-0160807",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_7a0df8e4-3cba-4b71-b0b1-901537285c1f.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_82f53052-c0c1-4c05-89d4-63c09c3a73b9.webp",
    "auto": true
   },
   {
-   "id": 63878,
-   "t": "1st Step — Casual Shoulder Bag Pink 0331878 (was 7000 → 3500)",
+   "id": 82336,
+   "t": "1st Step — Casual Shoes Brown 0160807 (was 9900 → 6930)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3500,
-   "was": 7000,
+   "price": 6930,
+   "was": 9900,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1737,14 +1737,14 @@
    "addr": "1st Step — official site, delivery across Karachi",
    "phone": "03111178101",
    "time": "Online sale — jab tak stock hai",
-   "note": "1st Step ki official site pe live sale: 50% off (7000 → 3500).",
+   "note": "1st Step ki official site pe live sale: 30% off (9900 → 6930).",
    "links": {
-    "web": "https://www.1ststep.pk/products/casual-shoulder-bag-pink-0331878",
+    "web": "https://www.1ststep.pk/products/casual-shoes-brown-0160807",
     "gg": "https://www.google.com/maps/search/1st+Step+Karachi"
    },
-   "source": "https://www.1ststep.pk/products/casual-shoulder-bag-pink-0331878",
+   "source": "https://www.1ststep.pk/products/casual-shoes-brown-0160807",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_7a0df8e4-3cba-4b71-b0b1-901537285c1f.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_82f53052-c0c1-4c05-89d4-63c09c3a73b9.webp",
    "auto": true
   },
   {
@@ -1947,7 +1947,7 @@
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-192",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_85222_dd16157f-acf5-4e96-8385-b6cf900f86cc.jpg",
    "auto": true
   },
   {
@@ -1976,7 +1976,7 @@
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-188",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_85222_dd16157f-acf5-4e96-8385-b6cf900f86cc.jpg",
    "auto": true
   },
   {
@@ -2005,7 +2005,7 @@
    },
    "source": "https://www.lakhanyonline.com/products/01-piece-ready-to-wear-shawl-195",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/Teak_dc569fa2-cbe4-426c-a633-894538ad3c44.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0300/8059/8075/files/IMG_85222_dd16157f-acf5-4e96-8385-b6cf900f86cc.jpg",
    "auto": true
   },
   {
