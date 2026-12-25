@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-25T01:08:26+05:00",
+ "updated": "2026-12-25T05:08:45+05:00",
  "version": 3,
  "deals": [
   {
@@ -196,7 +196,7 @@
     "cr": "https://www.brandtijara.com/brands/walkeaze"
    },
    "source": "https://www.brandtijara.com/brands/walkeaze",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/g1_af31d275-ac3f-4098-ab9d-ad46fc46f5c5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF0513_e95214db-1149-435a-ab46-0d6d0f16a1e6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4799SU-3PC-489-3PieceLawnSuit_Unstitched_4.jpg",
    "auto": true
   },
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0652608420_1_copy_a9dbee27-35ff-4fe2-9026-7684c219661a.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
    "auto": true
   },
   {
@@ -1077,7 +1077,7 @@
    },
    "source": "https://www.limelight.pk/products/p9413ag-sml-227",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF0513_e95214db-1149-435a-ab46-0d6d0f16a1e6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4799SU-3PC-489-3PieceLawnSuit_Unstitched_4.jpg",
    "auto": true
   },
   {
@@ -1106,7 +1106,7 @@
    },
    "source": "https://www.limelight.pk/products/i9786sb-fre-637",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF0513_e95214db-1149-435a-ab46-0d6d0f16a1e6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4799SU-3PC-489-3PieceLawnSuit_Unstitched_4.jpg",
    "auto": true
   },
   {
@@ -1135,7 +1135,7 @@
    },
    "source": "https://www.limelight.pk/products/w1805tp-xsl-034",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSCF0513_e95214db-1149-435a-ab46-0d6d0f16a1e6.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4799SU-3PC-489-3PieceLawnSuit_Unstitched_4.jpg",
    "auto": true
   },
   {
@@ -1164,36 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0405-303",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0652608420_1_copy_a9dbee27-35ff-4fe2-9026-7684c219661a.jpg",
-   "auto": true
-  },
-  {
-   "id": 70531,
-   "t": "Outfitters — Tapered High-Waist Jeans (was 5490 → 1590)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1590,
-   "was": 5490,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 71% off (5490 → 1590).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0531-209",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0531-209",
-   "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0652608420_1_copy_a9dbee27-35ff-4fe2-9026-7684c219661a.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
    "auto": true
   },
   {
@@ -1222,7 +1193,36 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0356-208",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0652608420_1_copy_a9dbee27-35ff-4fe2-9026-7684c219661a.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
+   "auto": true
+  },
+  {
+   "id": 73213,
+   "t": "Outfitters — Carrot Fit Jeans (was 5490 → 1590)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1590,
+   "was": 5490,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 71% off (5490 → 1590).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0583-109",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0583-109",
+   "published": "2026-12-25",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
    "auto": true
   },
   {
@@ -1599,7 +1599,7 @@
    },
    "source": "https://www.walkeaze.com/products/98442s-softy",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/g1_af31d275-ac3f-4098-ab9d-ad46fc46f5c5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
    "auto": true
   },
   {
@@ -1628,7 +1628,7 @@
    },
    "source": "https://www.walkeaze.com/products/15382b-school-bag",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/g1_af31d275-ac3f-4098-ab9d-ad46fc46f5c5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
    "auto": true
   },
   {
@@ -1657,7 +1657,7 @@
    },
    "source": "https://www.walkeaze.com/products/40980s-loaffers",
    "published": "2026-12-25",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/g1_af31d275-ac3f-4098-ab9d-ad46fc46f5c5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
    "auto": true
   },
   {
