@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-26T08:14:42+05:00",
+ "updated": "2026-12-26T15:09:40+05:00",
  "version": 3,
  "deals": [
   {
@@ -56,7 +56,7 @@
     "cr": "https://www.brandtijara.com/brands/diners"
    },
    "source": "https://www.brandtijara.com/brands/diners",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/DA1312-L-GREY-01.webp",
    "auto": true
   },
   {
@@ -112,7 +112,7 @@
     "cr": "https://www.brandtijara.com/brands/edenrobe"
    },
    "source": "https://www.brandtijara.com/brands/edenrobe",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A1747_38444_13.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/86465_1.webp",
    "auto": true
   },
   {
@@ -140,7 +140,7 @@
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
    },
    "source": "https://www.brandtijara.com/brands/gul-ahmed",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/avalon-co-unstitched-fabric-washnwear-brown-fullshot-front_0d0494ce-9882-49c5-a03d-1aae0d54d9eb.jpg",
    "auto": true
   },
   {
@@ -196,7 +196,7 @@
     "cr": "https://www.brandtijara.com/brands/walkeaze"
    },
    "source": "https://www.brandtijara.com/brands/walkeaze",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
    "auto": true
   },
   {
@@ -364,7 +364,7 @@
     "cr": "https://www.brandtijara.com/brands/cross-stitch"
    },
    "source": "https://www.brandtijara.com/brands/cross-stitch",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0001_Untitled-1_0010_SparklingWhiteCross-StitchSandals_f7930b20-f344-40f2-814c-7b375d5ba33d.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0005_AIZ07723_1.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT06201-FRE-168-EnvelopeClutch_3.jpg",
    "auto": true
   },
   {
@@ -762,14 +762,14 @@
    "auto": true
   },
   {
-   "id": 74125,
-   "t": "Bata — Skechers - Men (was 33999 → 16999)",
+   "id": 72874,
+   "t": "Bata — Bata - Women (was 1899 → 949)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 16999,
-   "was": 33999,
+   "price": 949,
+   "was": 1899,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -780,12 +780,12 @@
    "addr": "Bata — official site, delivery across Karachi",
    "phone": "04232761261",
    "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (33999 → 16999).",
+   "note": "Bata ki official site pe live sale: 50% off (1899 → 949).",
    "links": {
-    "web": "https://www.bata.com.pk/products/848-9607",
+    "web": "https://www.bata.com.pk/products/561-4222",
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
-   "source": "https://www.bata.com.pk/products/848-9607",
+   "source": "https://www.bata.com.pk/products/561-4222",
    "published": "2026-12-26",
    "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-6088-_1.jpg",
    "auto": true
@@ -1052,14 +1052,14 @@
    "auto": true
   },
   {
-   "id": 89890,
-   "t": "Limelight — Satchel Handbag (was 5499 → 2699)",
+   "id": 73692,
+   "t": "Limelight — Net Kurti-Embroidered (Pret) (was 3899 → 1199)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2699,
-   "was": 5499,
+   "price": 1199,
+   "was": 3899,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1070,25 +1070,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (5499 → 2699).",
+   "note": "Limelight ki official site pe live sale: 69% off (3899 → 1199).",
    "links": {
-    "web": "https://www.limelight.pk/products/i9786sb-fre-637",
+    "web": "https://www.limelight.pk/products/a0347tp-xsl-489",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/i9786sb-fre-637",
+   "source": "https://www.limelight.pk/products/a0347tp-xsl-489",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT06201-FRE-168-EnvelopeClutch_3.jpg",
    "auto": true
   },
   {
-   "id": 75060,
-   "t": "Limelight — 3 Piece Khaddar Suit- Embroidered (Unstitched) (was 7990 → 3995)",
+   "id": 71775,
+   "t": "Limelight — Stone Co-ord Set (was 3999 → 1599)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3995,
-   "was": 7990,
+   "price": 1599,
+   "was": 3999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1099,25 +1099,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (7990 → 3995).",
+   "note": "Limelight ki official site pe live sale: 60% off (3999 → 1599).",
    "links": {
-    "web": "https://www.limelight.pk/products/u5338su-3pc-143",
+    "web": "https://www.limelight.pk/products/a0561st-xsl-034",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/u5338su-3pc-143",
+   "source": "https://www.limelight.pk/products/a0561st-xsl-034",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT06201-FRE-168-EnvelopeClutch_3.jpg",
    "auto": true
   },
   {
-   "id": 88477,
-   "t": "Limelight — Reversible Fur Jacket (was 12990 → 6495)",
+   "id": 77299,
+   "t": "Limelight — Wash & Wear Suit (was 5899 → 2899)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 6495,
-   "was": 12990,
+   "price": 2899,
+   "was": 5899,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1128,14 +1128,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (12990 → 6495).",
+   "note": "Limelight ki official site pe live sale: 51% off (5899 → 2899).",
    "links": {
-    "web": "https://www.limelight.pk/products/r1714jk-sml-034",
+    "web": "https://www.limelight.pk/products/a1285sk-xsl-001",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/r1714jk-sml-034",
+   "source": "https://www.limelight.pk/products/a1285sk-xsl-001",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LT06201-FRE-168-EnvelopeClutch_3.jpg",
    "auto": true
   },
   {
@@ -1226,14 +1226,14 @@
    "auto": true
   },
   {
-   "id": 66503,
-   "t": "Gul Ahmed — Light Pink Tote Bag (was 5990 → 2396)",
+   "id": 68938,
+   "t": "Gul Ahmed — Women Blended Top (was 1990 → 690)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2396,
-   "was": 5990,
+   "price": 690,
+   "was": 1990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1244,25 +1244,25 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 60% off (5990 → 2396).",
+   "note": "Gul Ahmed ki official site pe live sale: 65% off (1990 → 690).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/light-pink-tote-bag-ibs-ttb25-079",
+    "web": "https://www.gulahmedshop.com/products/women-blended-top-wm-ktp-ws24-024",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/light-pink-tote-bag-ibs-ttb25-079",
+   "source": "https://www.gulahmedshop.com/products/women-blended-top-wm-ktp-ws24-024",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/avalon-co-unstitched-fabric-washnwear-brown-fullshot-front_0d0494ce-9882-49c5-a03d-1aae0d54d9eb.jpg",
    "auto": true
   },
   {
-   "id": 66044,
-   "t": "Gul Ahmed — Tan Tote Bag (was 6690 → 2676)",
+   "id": 89448,
+   "t": "Gul Ahmed — Grey Black Textured Tee (was 3466 → 1387)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2676,
-   "was": 6690,
+   "price": 1387,
+   "was": 3466,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1273,25 +1273,25 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 60% off (6690 → 2676).",
+   "note": "Gul Ahmed ki official site pe live sale: 60% off (3466 → 1387).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/tan-tote-bag-ibs-ttb25-029",
+    "web": "https://www.gulahmedshop.com/products/grey-black-textured-tee-aw-ts23-015",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/tan-tote-bag-ibs-ttb25-029",
+   "source": "https://www.gulahmedshop.com/products/grey-black-textured-tee-aw-ts23-015",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/avalon-co-unstitched-fabric-washnwear-brown-fullshot-front_0d0494ce-9882-49c5-a03d-1aae0d54d9eb.jpg",
    "auto": true
   },
   {
-   "id": 74551,
-   "t": "Gul Ahmed — Women Blended Jackets (was 9490 → 3796)",
+   "id": 79915,
+   "t": "Gul Ahmed — Printed Bed Sheet Set (was 4500 → 1999)",
    "emoji": "🧵",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3796,
-   "was": 9490,
+   "price": 1999,
+   "was": 4500,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1302,25 +1302,25 @@
    "addr": "Gul Ahmed — official site, delivery across Karachi",
    "phone": "923212444091",
    "time": "Online sale — jab tak stock hai",
-   "note": "Gul Ahmed ki official site pe live sale: 60% off (9490 → 3796).",
+   "note": "Gul Ahmed ki official site pe live sale: 56% off (4500 → 1999).",
    "links": {
-    "web": "https://www.gulahmedshop.com/products/women-blended-jackets-wm-jkt-ws24-173",
+    "web": "https://www.gulahmedshop.com/products/aw26-008-bed-sheet-set",
     "gg": "https://www.google.com/maps/search/Gul+Ahmed+Karachi"
    },
-   "source": "https://www.gulahmedshop.com/products/women-blended-jackets-wm-jkt-ws24-173",
+   "source": "https://www.gulahmedshop.com/products/aw26-008-bed-sheet-set",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/DeepGrayDoublePlyFleeceThrow_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0706/3253/8159/files/avalon-co-unstitched-fabric-washnwear-brown-fullshot-front_0d0494ce-9882-49c5-a03d-1aae0d54d9eb.jpg",
    "auto": true
   },
   {
-   "id": 66362,
-   "t": "Diners — Camel Straight-Fit Stretch Corduroy Trousers (was 6890 → 5168)",
+   "id": 76322,
+   "t": "Diners — Formal 2PC Light Grey Suit (was 34990 → 26243)",
    "emoji": "👔",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 5168,
-   "was": 6890,
+   "price": 26243,
+   "was": 34990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1331,25 +1331,25 @@
    "addr": "Diners — official site, delivery across Karachi",
    "phone": "03311346377",
    "time": "Online sale — jab tak stock hai",
-   "note": "Diners ki official site pe live sale: 25% off (6890 → 5168).",
+   "note": "Diners ki official site pe live sale: 25% off (34990 → 26243).",
    "links": {
-    "web": "https://www.diners.com.pk/products/sit-0003-camel",
+    "web": "https://www.diners.com.pk/products/da1312-l-grey",
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
-   "source": "https://www.diners.com.pk/products/sit-0003-camel",
+   "source": "https://www.diners.com.pk/products/da1312-l-grey",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/DA1312-L-GREY-01.webp",
    "auto": true
   },
   {
-   "id": 64811,
-   "t": "Diners — Navy Shearling Collar Bomber Jacket (was 12990 → 9743)",
+   "id": 82873,
+   "t": "Diners — Formal 2PC Grey Suit (was 34990 → 26243)",
    "emoji": "👔",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 9743,
-   "was": 12990,
+   "price": 26243,
+   "was": 34990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1360,25 +1360,25 @@
    "addr": "Diners — official site, delivery across Karachi",
    "phone": "03311346377",
    "time": "Online sale — jab tak stock hai",
-   "note": "Diners ki official site pe live sale: 25% off (12990 → 9743).",
+   "note": "Diners ki official site pe live sale: 25% off (34990 → 26243).",
    "links": {
-    "web": "https://www.diners.com.pk/products/oa1712-navy",
+    "web": "https://www.diners.com.pk/products/da1312-grey",
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
-   "source": "https://www.diners.com.pk/products/oa1712-navy",
+   "source": "https://www.diners.com.pk/products/da1312-grey",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/DA1312-L-GREY-01.webp",
    "auto": true
   },
   {
-   "id": 86823,
-   "t": "Diners — Light Brown Shearling Collar Bomber Jacket (was 12990 → 9743)",
+   "id": 86958,
+   "t": "Diners — Formal 2PC Dark Grey Suit (was 34990 → 26243)",
    "emoji": "👔",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 9743,
-   "was": 12990,
+   "price": 26243,
+   "was": 34990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1389,14 +1389,14 @@
    "addr": "Diners — official site, delivery across Karachi",
    "phone": "03311346377",
    "time": "Online sale — jab tak stock hai",
-   "note": "Diners ki official site pe live sale: 25% off (12990 → 9743).",
+   "note": "Diners ki official site pe live sale: 25% off (34990 → 26243).",
    "links": {
-    "web": "https://www.diners.com.pk/products/oa1712-l-brown",
+    "web": "https://www.diners.com.pk/products/da1312-d-grey",
     "gg": "https://www.google.com/maps/search/Diners+Karachi"
    },
-   "source": "https://www.diners.com.pk/products/oa1712-l-brown",
+   "source": "https://www.diners.com.pk/products/da1312-d-grey",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/WU32492-PEACH-01.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/DA1312-L-GREY-01.webp",
    "auto": true
   },
   {
@@ -1425,7 +1425,7 @@
    },
    "source": "https://www.edenrobe.com/products/embroidered-twill-shirt-trouser-ewu24v14-30258st",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A1747_38444_13.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/86465_1.webp",
    "auto": true
   },
   {
@@ -1454,7 +1454,7 @@
    },
    "source": "https://www.edenrobe.com/products/embroidered-zari-lawn-shirt-trouser-ewu6v23-33401st",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A1747_38444_13.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/86465_1.webp",
    "auto": true
   },
   {
@@ -1483,7 +1483,7 @@
    },
    "source": "https://www.edenrobe.com/products/embroidered-jacquard-shirt-trouser-ewu5v3-31850st",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/007A1747_38444_13.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/86465_1.webp",
    "auto": true
   },
   {
@@ -1574,14 +1574,14 @@
    "auto": true
   },
   {
-   "id": 78429,
-   "t": "Walkeaze — Signature Casual Softy - 98442S (was 9750 → 4875)",
+   "id": 87588,
+   "t": "Walkeaze — Women Party Bag - 05651B (was 4500 → 2250)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 4875,
-   "was": 9750,
+   "price": 2250,
+   "was": 4500,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1592,25 +1592,25 @@
    "addr": "Walkeaze — official site, delivery across Karachi",
    "phone": "03313274466",
    "time": "Online sale — jab tak stock hai",
-   "note": "Walkeaze ki official site pe live sale: 50% off (9750 → 4875).",
+   "note": "Walkeaze ki official site pe live sale: 50% off (4500 → 2250).",
    "links": {
-    "web": "https://www.walkeaze.com/products/98442s-softy",
+    "web": "https://www.walkeaze.com/products/05651b-party-purse",
     "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
    },
-   "source": "https://www.walkeaze.com/products/98442s-softy",
+   "source": "https://www.walkeaze.com/products/05651b-party-purse",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
    "auto": true
   },
   {
-   "id": 80499,
-   "t": "Walkeaze — Kids Hello Kitty School Bag - 15382B (was 3950 → 1975)",
+   "id": 68545,
+   "t": "Walkeaze — Women Formal Loafer - 40985S (was 6900 → 3450)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1975,
-   "was": 3950,
+   "price": 3450,
+   "was": 6900,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1621,25 +1621,25 @@
    "addr": "Walkeaze — official site, delivery across Karachi",
    "phone": "03313274466",
    "time": "Online sale — jab tak stock hai",
-   "note": "Walkeaze ki official site pe live sale: 50% off (3950 → 1975).",
+   "note": "Walkeaze ki official site pe live sale: 50% off (6900 → 3450).",
    "links": {
-    "web": "https://www.walkeaze.com/products/15382b-school-bag",
+    "web": "https://www.walkeaze.com/products/40985s-loaffers",
     "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
    },
-   "source": "https://www.walkeaze.com/products/15382b-school-bag",
+   "source": "https://www.walkeaze.com/products/40985s-loaffers",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
    "auto": true
   },
   {
-   "id": 66364,
-   "t": "Walkeaze — Women Formal Loafer - 40980S (was 4750 → 2375)",
+   "id": 76121,
+   "t": "Walkeaze — Girls Casual Softy - 000011kS (was 4100 → 2050)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2375,
-   "was": 4750,
+   "price": 2050,
+   "was": 4100,
    "cuisine": "Footwear",
    "cat": "Fashion",
    "src": [
@@ -1650,14 +1650,14 @@
    "addr": "Walkeaze — official site, delivery across Karachi",
    "phone": "03313274466",
    "time": "Online sale — jab tak stock hai",
-   "note": "Walkeaze ki official site pe live sale: 50% off (4750 → 2375).",
+   "note": "Walkeaze ki official site pe live sale: 50% off (4100 → 2050).",
    "links": {
-    "web": "https://www.walkeaze.com/products/40980s-loaffers",
+    "web": "https://www.walkeaze.com/products/000011ks-softys",
     "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
    },
-   "source": "https://www.walkeaze.com/products/40980s-loaffers",
+   "source": "https://www.walkeaze.com/products/000011ks-softys",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-block-heel-63259s-walkeaze-5493629.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
    "auto": true
   },
   {
@@ -2121,7 +2121,7 @@
    },
    "source": "https://www.crossstitch.pk/products/angel-wing-dupatta",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0001_Untitled-1_0010_SparklingWhiteCross-StitchSandals_f7930b20-f344-40f2-814c-7b375d5ba33d.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0005_AIZ07723_1.jpg",
    "auto": true
   },
   {
