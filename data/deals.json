@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-27T01:12:36+05:00",
+ "updated": "2026-12-27T04:43:05+05:00",
  "version": 3,
  "deals": [
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0778208901_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
    "auto": true
   },
   {
@@ -1164,7 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0356-208",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0778208901_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
    "auto": true
   },
   {
@@ -1193,7 +1193,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0426-503",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0778208901_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
    "auto": true
   },
   {
@@ -1222,7 +1222,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0583-109",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0778208901_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
    "auto": true
   },
   {
@@ -1516,35 +1516,6 @@
    "auto": true
   },
   {
-   "id": 67309,
-   "t": "Alkaram Studio — UNSTITCHED (was 1110 → 666)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 666,
-   "was": 1110,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 40% off (1110 → 666).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/1-pc-printed-silver-lawn-shirt-slr-21-24-4-yellow",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/1-pc-printed-silver-lawn-shirt-slr-21-24-4-yellow",
-   "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SLR-31-24-6-Magenta-1.jpg",
-   "auto": true
-  },
-  {
    "id": 63817,
    "t": "Alkaram Studio — UNSTITCHED (was 2590 → 1554)",
    "emoji": "👗",
@@ -1569,6 +1540,35 @@
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
    "source": "https://www.alkaramstudio.com/products/2-pc-printed-cambric-shirt-with-cambric-trouser-slr-30-24-6-orange",
+   "published": "2026-12-27",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SLR-31-24-6-Magenta-1.jpg",
+   "auto": true
+  },
+  {
+   "id": 81805,
+   "t": "Alkaram Studio — UNSTITCHED (was 1290 → 774)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 774,
+   "was": 1290,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (1290 → 774).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-21-24-6-beige",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-21-24-6-beige",
    "published": "2026-12-27",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SLR-31-24-6-Magenta-1.jpg",
    "auto": true
