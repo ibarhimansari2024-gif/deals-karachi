@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-26T04:26:16+05:00",
+ "updated": "2026-12-26T08:14:42+05:00",
  "version": 3,
  "deals": [
   {
@@ -313,14 +313,14 @@
   },
   {
    "id": 50011,
-   "t": "Saeed Ghani — Sale up to 26%",
+   "t": "Saeed Ghani — Sale up to 25%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 26,
+   "off": 25,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -330,7 +330,7 @@
    "addr": "Saeed Ghani outlets across Karachi — nearest branch map/link se",
    "phone": "—",
    "time": "Live today",
-   "note": "Up to 26% off — brandtijara ne aaj check kiya (Saeed Ghani outlets Karachi mein).",
+   "note": "Up to 25% off — brandtijara ne aaj check kiya (Saeed Ghani outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Saeed Ghani+Karachi",
     "cr": "https://www.brandtijara.com/brands/saeed-ghani"
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1714JK-MED-034-ReversibleFurJacket_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
    "auto": true
   },
   {
@@ -1077,7 +1077,36 @@
    },
    "source": "https://www.limelight.pk/products/i9786sb-fre-637",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1714JK-MED-034-ReversibleFurJacket_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
+   "auto": true
+  },
+  {
+   "id": 75060,
+   "t": "Limelight — 3 Piece Khaddar Suit- Embroidered (Unstitched) (was 7990 → 3995)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 3995,
+   "was": 7990,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Limelight — official site, delivery across Karachi",
+   "phone": "021-111-300-800",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Limelight ki official site pe live sale: 50% off (7990 → 3995).",
+   "links": {
+    "web": "https://www.limelight.pk/products/u5338su-3pc-143",
+    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
+   },
+   "source": "https://www.limelight.pk/products/u5338su-3pc-143",
+   "published": "2026-12-26",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
    "auto": true
   },
   {
@@ -1106,36 +1135,7 @@
    },
    "source": "https://www.limelight.pk/products/r1714jk-sml-034",
    "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1714JK-MED-034-ReversibleFurJacket_1.jpg",
-   "auto": true
-  },
-  {
-   "id": 61837,
-   "t": "Limelight — Organza Shirt- Embroidered (Pret) (was 8490 → 4245)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 4245,
-   "was": 8490,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Limelight — official site, delivery across Karachi",
-   "phone": "021-111-300-800",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (8490 → 4245).",
-   "links": {
-    "web": "https://www.limelight.pk/products/co00044-xsl-283",
-    "gg": "https://www.google.com/maps/search/Limelight+Karachi"
-   },
-   "source": "https://www.limelight.pk/products/co00044-xsl-283",
-   "published": "2026-12-26",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1714JK-MED-034-ReversibleFurJacket_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5338SU-3PC-143-3PieceKhaddarSuit-Embroidered_Unstitched_3.jpg",
    "auto": true
   },
   {
