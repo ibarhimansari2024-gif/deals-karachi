@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-27T07:54:45+05:00",
+ "updated": "2026-12-27T14:44:13+05:00",
  "version": 3,
  "deals": [
   {
@@ -224,7 +224,7 @@
     "cr": "https://www.brandtijara.com/brands/alkaram-studio"
    },
    "source": "https://www.brandtijara.com/brands/alkaram-studio",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SLR-31-24-6-Magenta-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/A132380826_1_978cd7dc-f63b-4a6b-8004-6e97686f11c9.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/I9900CP-FRE-633-EmbellishedFurCape_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
    "auto": true
   },
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
    "auto": true
   },
   {
@@ -1052,14 +1052,14 @@
    "auto": true
   },
   {
-   "id": 87909,
-   "t": "Limelight — Self Jacquard Co-ord set (was 5499 → 2699)",
+   "id": 89173,
+   "t": "Limelight — Geometric Sunglasses (was 1699 → 510)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2699,
-   "was": 5499,
+   "price": 510,
+   "was": 1699,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1070,25 +1070,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (5499 → 2699).",
+   "note": "Limelight ki official site pe live sale: 70% off (1699 → 510).",
    "links": {
-    "web": "https://www.limelight.pk/products/a3986st-xsl-049",
+    "web": "https://www.limelight.pk/products/i6419sg-fre-brn",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a3986st-xsl-049",
+   "source": "https://www.limelight.pk/products/i6419sg-fre-brn",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/I9900CP-FRE-633-EmbellishedFurCape_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
    "auto": true
   },
   {
-   "id": 77845,
-   "t": "Limelight — Silk Co-ord Set (was 5499 → 2699)",
+   "id": 79000,
+   "t": "Limelight — Curved Earrings (was 1299 → 399)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2699,
-   "was": 5499,
+   "price": 399,
+   "was": 1299,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1099,25 +1099,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 51% off (5499 → 2699).",
+   "note": "Limelight ki official site pe live sale: 69% off (1299 → 399).",
    "links": {
-    "web": "https://www.limelight.pk/products/a4041st-xsl-168",
+    "web": "https://www.limelight.pk/products/j3457er-fre-wht",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/a4041st-xsl-168",
+   "source": "https://www.limelight.pk/products/j3457er-fre-wht",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/I9900CP-FRE-633-EmbellishedFurCape_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
    "auto": true
   },
   {
-   "id": 65923,
-   "t": "Limelight — Embellished Fur Cape (was 6999 → 3500)",
+   "id": 89704,
+   "t": "Limelight — Dangle Earrings (was 1099 → 499)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 3500,
-   "was": 6999,
+   "price": 499,
+   "was": 1099,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1128,14 +1128,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (6999 → 3500).",
+   "note": "Limelight ki official site pe live sale: 55% off (1099 → 499).",
    "links": {
-    "web": "https://www.limelight.pk/products/i9900cp-fre-034",
+    "web": "https://www.limelight.pk/products/j3514er-fre-svr",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/i9900cp-fre-034",
+   "source": "https://www.limelight.pk/products/j3514er-fre-svr",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/I9900CP-FRE-633-EmbellishedFurCape_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
    "auto": true
   },
   {
@@ -1164,7 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0356-208",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
    "auto": true
   },
   {
@@ -1193,7 +1193,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0426-503",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
    "auto": true
   },
   {
@@ -1222,7 +1222,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0583-109",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0851109002_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
    "auto": true
   },
   {
@@ -1487,64 +1487,6 @@
    "auto": true
   },
   {
-   "id": 89500,
-   "t": "Alkaram Studio — UNSTITCHED (was 2590 → 1554)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1554,
-   "was": 2590,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 40% off (2590 → 1554).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/2-pc-printed-cambric-shirt-with-cambric-trouser-slr-31-24-6-magenta",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/2-pc-printed-cambric-shirt-with-cambric-trouser-slr-31-24-6-magenta",
-   "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SLR-31-24-6-Magenta-1.jpg",
-   "auto": true
-  },
-  {
-   "id": 63817,
-   "t": "Alkaram Studio — UNSTITCHED (was 2590 → 1554)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1554,
-   "was": 2590,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 40% off (2590 → 1554).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/2-pc-printed-cambric-shirt-with-cambric-trouser-slr-30-24-6-orange",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/2-pc-printed-cambric-shirt-with-cambric-trouser-slr-30-24-6-orange",
-   "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SLR-31-24-6-Magenta-1.jpg",
-   "auto": true
-  },
-  {
    "id": 81805,
    "t": "Alkaram Studio — UNSTITCHED (was 1290 → 774)",
    "emoji": "👗",
@@ -1570,7 +1512,65 @@
    },
    "source": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-21-24-6-beige",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/SLR-31-24-6-Magenta-1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/A132380826_1_978cd7dc-f63b-4a6b-8004-6e97686f11c9.jpg",
+   "auto": true
+  },
+  {
+   "id": 74422,
+   "t": "Alkaram Studio — UNSTITCHED (was 1290 → 774)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 774,
+   "was": 1290,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (1290 → 774).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-10-24-6-violet",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-10-24-6-violet",
+   "published": "2026-12-27",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/A132380826_1_978cd7dc-f63b-4a6b-8004-6e97686f11c9.jpg",
+   "auto": true
+  },
+  {
+   "id": 76388,
+   "t": "Alkaram Studio — UNSTITCHED (was 1290 → 774)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 774,
+   "was": 1290,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 40% off (1290 → 774).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-4-24-6-off-white",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-4-24-6-off-white",
+   "published": "2026-12-27",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/A132380826_1_978cd7dc-f63b-4a6b-8004-6e97686f11c9.jpg",
    "auto": true
   },
   {
