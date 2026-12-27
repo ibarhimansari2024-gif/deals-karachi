@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-27T14:44:13+05:00",
+ "updated": "2026-12-27T21:40:38+05:00",
  "version": 3,
  "deals": [
   {
@@ -196,7 +196,7 @@
     "cr": "https://www.brandtijara.com/brands/walkeaze"
    },
    "source": "https://www.brandtijara.com/brands/walkeaze",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/arc-northern-light-for-unisex-50-ml-walkeaze-4992197.jpg",
    "auto": true
   },
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4558SD-2PC-565-2PieceKhaddarSuit-Printed_Unstitched_2.jpg",
    "auto": true
   },
   {
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0693208005LOWER.jpg",
    "auto": true
   },
   {
@@ -733,35 +733,6 @@
    "auto": true
   },
   {
-   "id": 72874,
-   "t": "Bata — Bata - Women (was 1899 → 949)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 949,
-   "was": 1899,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 50% off (1899 → 949).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/561-4222",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/561-4222",
-   "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/990-0003_98b3382c-2a21-4549-8ee7-06fd6102fe4f.jpg",
-   "auto": true
-  },
-  {
    "id": 68805,
    "t": "Bata — Bata - Women (was 1599 → 799)",
    "emoji": "👟",
@@ -786,6 +757,35 @@
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
    "source": "https://www.bata.com.pk/products/671-5454",
+   "published": "2026-12-27",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/990-0003_98b3382c-2a21-4549-8ee7-06fd6102fe4f.jpg",
+   "auto": true
+  },
+  {
+   "id": 67352,
+   "t": "Bata — Northstar - Women (was 4999 → 2499)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2499,
+   "was": 4999,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 50% off (4999 → 2499).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/551-1135",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/551-1135",
    "published": "2026-12-27",
    "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/990-0003_98b3382c-2a21-4549-8ee7-06fd6102fe4f.jpg",
    "auto": true
@@ -1077,7 +1077,7 @@
    },
    "source": "https://www.limelight.pk/products/i6419sg-fre-brn",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4558SD-2PC-565-2PieceKhaddarSuit-Printed_Unstitched_2.jpg",
    "auto": true
   },
   {
@@ -1106,7 +1106,7 @@
    },
    "source": "https://www.limelight.pk/products/j3457er-fre-wht",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4558SD-2PC-565-2PieceKhaddarSuit-Printed_Unstitched_2.jpg",
    "auto": true
   },
   {
@@ -1135,7 +1135,36 @@
    },
    "source": "https://www.limelight.pk/products/j3514er-fre-svr",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3280SH-XSL-227-SlubKhaddarShirt_Pret_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4558SD-2PC-565-2PieceKhaddarSuit-Printed_Unstitched_2.jpg",
+   "auto": true
+  },
+  {
+   "id": 65580,
+   "t": "Outfitters — Basic Denim Shorts (was 4490 → 1290)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1290,
+   "was": 4490,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 71% off (4490 → 1290).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f0114-110",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f0114-110",
+   "published": "2026-12-27",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0693208005LOWER.jpg",
    "auto": true
   },
   {
@@ -1164,7 +1193,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0356-208",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0693208005LOWER.jpg",
    "auto": true
   },
   {
@@ -1193,36 +1222,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0426-503",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
-   "auto": true
-  },
-  {
-   "id": 73213,
-   "t": "Outfitters — Carrot Fit Jeans (was 5490 → 1590)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1590,
-   "was": 5490,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 71% off (5490 → 1590).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0583-109",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0583-109",
-   "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0122118801_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0693208005LOWER.jpg",
    "auto": true
   },
   {
@@ -1487,6 +1487,35 @@
    "auto": true
   },
   {
+   "id": 62841,
+   "t": "Alkaram Studio — HOME  | COMFORTER (was 6790 → 3395)",
+   "emoji": "👗",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 3395,
+   "was": 6790,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Alkaram Studio — official site, delivery across Karachi",
+   "phone": "923122552726",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Alkaram Studio ki official site pe live sale: 50% off (6790 → 3395).",
+   "links": {
+    "web": "https://www.alkaramstudio.com/products/home-comforter-hcft-015-multi",
+    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
+   },
+   "source": "https://www.alkaramstudio.com/products/home-comforter-hcft-015-multi",
+   "published": "2026-12-27",
+   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/A132380826_1_978cd7dc-f63b-4a6b-8004-6e97686f11c9.jpg",
+   "auto": true
+  },
+  {
    "id": 81805,
    "t": "Alkaram Studio — UNSTITCHED (was 1290 → 774)",
    "emoji": "👗",
@@ -1511,35 +1540,6 @@
     "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
    },
    "source": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-21-24-6-beige",
-   "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/A132380826_1_978cd7dc-f63b-4a6b-8004-6e97686f11c9.jpg",
-   "auto": true
-  },
-  {
-   "id": 74422,
-   "t": "Alkaram Studio — UNSTITCHED (was 1290 → 774)",
-   "emoji": "👗",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 774,
-   "was": 1290,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Alkaram Studio — official site, delivery across Karachi",
-   "phone": "923122552726",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Alkaram Studio ki official site pe live sale: 40% off (1290 → 774).",
-   "links": {
-    "web": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-10-24-6-violet",
-    "gg": "https://www.google.com/maps/search/Alkaram+Studio+Karachi"
-   },
-   "source": "https://www.alkaramstudio.com/products/1-pc-printed-cambric-shirt-slr-10-24-6-violet",
    "published": "2026-12-27",
    "thumb": "https://cdn.shopify.com/s/files/1/0623/6481/1444/files/A132380826_1_978cd7dc-f63b-4a6b-8004-6e97686f11c9.jpg",
    "auto": true
@@ -1574,6 +1574,35 @@
    "auto": true
   },
   {
+   "id": 64935,
+   "t": "Walkeaze — ARC Northern Light For Unisex - 50 ml (was 3650 → 1825)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 1825,
+   "was": 3650,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Walkeaze — official site, delivery across Karachi",
+   "phone": "03313274466",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Walkeaze ki official site pe live sale: 50% off (3650 → 1825).",
+   "links": {
+    "web": "https://www.walkeaze.com/products/000061f-unisex-perfume",
+    "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
+   },
+   "source": "https://www.walkeaze.com/products/000061f-unisex-perfume",
+   "published": "2026-12-27",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/arc-northern-light-for-unisex-50-ml-walkeaze-4992197.jpg",
+   "auto": true
+  },
+  {
    "id": 87588,
    "t": "Walkeaze — Women Party Bag - 05651B (was 4500 → 2250)",
    "emoji": "👟",
@@ -1599,7 +1628,7 @@
    },
    "source": "https://www.walkeaze.com/products/05651b-party-purse",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/arc-northern-light-for-unisex-50-ml-walkeaze-4992197.jpg",
    "auto": true
   },
   {
@@ -1628,36 +1657,7 @@
    },
    "source": "https://www.walkeaze.com/products/40985s-loaffers",
    "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
-   "auto": true
-  },
-  {
-   "id": 76121,
-   "t": "Walkeaze — Girls Casual Softy - 000011kS (was 4100 → 2050)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 2050,
-   "was": 4100,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Walkeaze — official site, delivery across Karachi",
-   "phone": "03313274466",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Walkeaze ki official site pe live sale: 50% off (4100 → 2050).",
-   "links": {
-    "web": "https://www.walkeaze.com/products/000011ks-softys",
-    "gg": "https://www.google.com/maps/search/Walkeaze+Karachi"
-   },
-   "source": "https://www.walkeaze.com/products/000011ks-softys",
-   "published": "2026-12-27",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-party-bag-05651b-walkeaze-6116459.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/arc-northern-light-for-unisex-50-ml-walkeaze-4992197.jpg",
    "auto": true
   },
   {
