@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-28T02:01:11+05:00",
+ "updated": "2026-12-28T05:51:41+05:00",
  "version": 3,
  "deals": [
   {
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC03717_d0bc8131-1746-46e3-a161-a3901c379c8a.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3242ST-XSL-329-SilkCoordset_1_1.jpg",
    "auto": true
   },
   {
@@ -532,19 +532,19 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1496206906.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0594208909LOWER.jpg",
    "auto": true
   },
   {
    "id": 50019,
-   "t": "Servis — Sale up to 30%",
+   "t": "Servis — Sale up to 25%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 30,
+   "off": 25,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -554,7 +554,7 @@
    "addr": "Servis outlets across Karachi — nearest branch map/link se",
    "phone": "03001234567",
    "time": "Live today",
-   "note": "Up to 30% off — brandtijara ne aaj check kiya (Servis outlets Karachi mein).",
+   "note": "Up to 25% off — brandtijara ne aaj check kiya (Servis outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Servis+Karachi",
     "cr": "https://www.brandtijara.com/brands/servis"
@@ -1077,7 +1077,7 @@
    },
    "source": "https://www.limelight.pk/products/i6419sg-fre-brn",
    "published": "2026-12-28",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC03717_d0bc8131-1746-46e3-a161-a3901c379c8a.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3242ST-XSL-329-SilkCoordset_1_1.jpg",
    "auto": true
   },
   {
@@ -1106,7 +1106,7 @@
    },
    "source": "https://www.limelight.pk/products/j3457er-fre-wht",
    "published": "2026-12-28",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC03717_d0bc8131-1746-46e3-a161-a3901c379c8a.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3242ST-XSL-329-SilkCoordset_1_1.jpg",
    "auto": true
   },
   {
@@ -1135,7 +1135,7 @@
    },
    "source": "https://www.limelight.pk/products/j3514er-fre-svr",
    "published": "2026-12-28",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/DSC03717_d0bc8131-1746-46e3-a161-a3901c379c8a.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/A3242ST-XSL-329-SilkCoordset_1_1.jpg",
    "auto": true
   },
   {
@@ -1164,7 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0356-208",
    "published": "2026-12-28",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1496206906.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0594208909LOWER.jpg",
    "auto": true
   },
   {
@@ -1193,18 +1193,18 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0426-503",
    "published": "2026-12-28",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1496206906.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0594208909LOWER.jpg",
    "auto": true
   },
   {
-   "id": 73213,
-   "t": "Outfitters — Carrot Fit Jeans (was 5490 → 1590)",
+   "id": 83676,
+   "t": "Outfitters — Cropped Graphic T-Shirt (was 2090 → 990)",
    "emoji": "👕",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1590,
-   "was": 5490,
+   "price": 990,
+   "was": 2090,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1215,14 +1215,14 @@
    "addr": "Outfitters — official site, delivery across Karachi",
    "phone": "923106070719",
    "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 71% off (5490 → 1590).",
+   "note": "Outfitters ki official site pe live sale: 53% off (2090 → 990).",
    "links": {
-    "web": "https://www.outfitters.com.pk/products/f0583-109",
+    "web": "https://www.outfitters.com.pk/products/f0938-606",
     "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
    },
-   "source": "https://www.outfitters.com.pk/products/f0583-109",
+   "source": "https://www.outfitters.com.pk/products/f0938-606",
    "published": "2026-12-28",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F1496206906.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0594208909LOWER.jpg",
    "auto": true
   },
   {
