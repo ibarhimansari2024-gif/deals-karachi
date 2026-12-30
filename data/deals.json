@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-30T03:34:34+05:00",
+ "updated": "2026-12-30T07:59:06+05:00",
  "version": 3,
  "deals": [
   {
@@ -117,14 +117,14 @@
   },
   {
    "id": 50004,
-   "t": "Gul Ahmed — Sale up to 50%",
+   "t": "Gul Ahmed — Sale up to 54%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 54,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -134,7 +134,7 @@
    "addr": "Gul Ahmed outlets across Karachi — nearest branch map/link se",
    "phone": "923212444091",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
+   "note": "Up to 54% off — brandtijara ne aaj check kiya (Gul Ahmed outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Gul Ahmed+Karachi",
     "cr": "https://www.brandtijara.com/brands/gul-ahmed"
@@ -196,7 +196,7 @@
     "cr": "https://www.brandtijara.com/brands/walkeaze"
    },
    "source": "https://www.brandtijara.com/brands/walkeaze",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_669f5e90-12d0-4951-8591-75e90fcd74c1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-15653b-walkeaze-5897757.jpg",
    "auto": true
   },
   {
@@ -425,14 +425,14 @@
   },
   {
    "id": 50015,
-   "t": "Lakhany — Sale up to 51%",
+   "t": "Lakhany — Sale up to 50%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 51,
+   "off": 50,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -442,7 +442,7 @@
    "addr": "Lakhany outlets across Karachi — nearest branch map/link se",
    "phone": "+923185254269",
    "time": "Live today",
-   "note": "Up to 51% off — brandtijara ne aaj check kiya (Lakhany outlets Karachi mein).",
+   "note": "Up to 50% off — brandtijara ne aaj check kiya (Lakhany outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Lakhany+Karachi",
     "cr": "https://www.brandtijara.com/brands/lakhany"
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0372507703_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0423112801_5.jpg",
    "auto": true
   },
   {
@@ -1164,7 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0383-303",
    "published": "2026-12-30",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0372507703_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0423112801_5.jpg",
    "auto": true
   },
   {
@@ -1193,7 +1193,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0591-108",
    "published": "2026-12-30",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0372507703_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0423112801_5.jpg",
    "auto": true
   },
   {
@@ -1222,7 +1222,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0921-103",
    "published": "2026-12-30",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0372507703_2.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0423112801_5.jpg",
    "auto": true
   },
   {
@@ -1570,7 +1570,7 @@
    },
    "source": "https://www.walkeaze.com/products/000061f-unisex-perfume",
    "published": "2026-12-30",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_669f5e90-12d0-4951-8591-75e90fcd74c1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-15653b-walkeaze-5897757.jpg",
    "auto": true
   },
   {
@@ -1599,7 +1599,7 @@
    },
    "source": "https://www.walkeaze.com/products/05651b-party-purse",
    "published": "2026-12-30",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_669f5e90-12d0-4951-8591-75e90fcd74c1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-15653b-walkeaze-5897757.jpg",
    "auto": true
   },
   {
@@ -1628,7 +1628,7 @@
    },
    "source": "https://www.walkeaze.com/products/40985s-loaffers",
    "published": "2026-12-30",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/be1_669f5e90-12d0-4951-8591-75e90fcd74c1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-hand-bag-15653b-walkeaze-5897757.jpg",
    "auto": true
   },
   {
