@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2026-12-31T04:11:14+05:00",
+ "updated": "2026-12-31T08:42:24+05:00",
  "version": 3,
  "deals": [
   {
@@ -392,19 +392,19 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS063FL-038-001-MoonbeamSlides.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4771SH-SSH-091-SlubKhaddarPasteShirt_Unstitched_1.jpg",
    "auto": true
   },
   {
    "id": 50014,
-   "t": "Insignia — Sale up to 50%",
+   "t": "Insignia — Sale up to 70%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 70,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -414,7 +414,7 @@
    "addr": "Insignia outlets across Karachi — nearest branch map/link se",
    "phone": "923337488134",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Insignia outlets Karachi mein).",
+   "note": "Up to 70% off — brandtijara ne aaj check kiya (Insignia outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Insignia+Karachi",
     "cr": "https://www.brandtijara.com/brands/insignia"
@@ -532,7 +532,7 @@
     "cr": "https://www.brandtijara.com/brands/outfitters"
    },
    "source": "https://www.brandtijara.com/brands/outfitters",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F2306106002.jpg",
    "auto": true
   },
   {
@@ -762,8 +762,8 @@
    "auto": true
   },
   {
-   "id": 68707,
-   "t": "Bata — Bubble Gummers - Boys (5 Years - 10 Years) (was 2799 → 839)",
+   "id": 83447,
+   "t": "Bata — Bata - Women (was 2799 → 839)",
    "emoji": "👟",
    "area": "Karachi (online)",
    "lat": 24.8607,
@@ -782,10 +782,10 @@
    "time": "Online sale — jab tak stock hai",
    "note": "Bata ki official site pe live sale: 70% off (2799 → 839).",
    "links": {
-    "web": "https://www.bata.com.pk/products/361-6036",
+    "web": "https://www.bata.com.pk/products/561-5233",
     "gg": "https://www.google.com/maps/search/Bata+Karachi"
    },
-   "source": "https://www.bata.com.pk/products/361-6036",
+   "source": "https://www.bata.com.pk/products/561-5233",
    "published": "2026-12-31",
    "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1454_1_1.webp",
    "auto": true
@@ -1052,14 +1052,14 @@
    "auto": true
   },
   {
-   "id": 66087,
-   "t": "Limelight — Moonbeam Slides (was 2999 → 1500)",
+   "id": 80817,
+   "t": "Limelight — Slub Khaddar Paste Shirt (Unstitched) (was 1999 → 999)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 1500,
-   "was": 2999,
+   "price": 999,
+   "was": 1999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1070,25 +1070,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (2999 → 1500).",
+   "note": "Limelight ki official site pe live sale: 50% off (1999 → 999).",
    "links": {
-    "web": "https://www.limelight.pk/products/ls063fl-036-001",
+    "web": "https://www.limelight.pk/products/u4771sh-ssh-091",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/ls063fl-036-001",
+   "source": "https://www.limelight.pk/products/u4771sh-ssh-091",
    "published": "2026-12-31",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS063FL-038-001-MoonbeamSlides.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4771SH-SSH-091-SlubKhaddarPasteShirt_Unstitched_1.jpg",
    "auto": true
   },
   {
-   "id": 76838,
-   "t": "Limelight — Slingback Sandals (was 3999 → 2000)",
+   "id": 64464,
+   "t": "Limelight — Khaddar Paste Shirt (Unstitched) (was 1999 → 999)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2000,
-   "was": 3999,
+   "price": 999,
+   "was": 1999,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1099,25 +1099,25 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (3999 → 2000).",
+   "note": "Limelight ki official site pe live sale: 50% off (1999 → 999).",
    "links": {
-    "web": "https://www.limelight.pk/products/r1995sd-036-034",
+    "web": "https://www.limelight.pk/products/u5452sh-ssh-565",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/r1995sd-036-034",
+   "source": "https://www.limelight.pk/products/u5452sh-ssh-565",
    "published": "2026-12-31",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS063FL-038-001-MoonbeamSlides.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4771SH-SSH-091-SlubKhaddarPasteShirt_Unstitched_1.jpg",
    "auto": true
   },
   {
-   "id": 85190,
-   "t": "Limelight — Textured Heels (was 4899 → 2450)",
+   "id": 74897,
+   "t": "Limelight — 3 Piece Khaddar Suit- Embroidered (Unstitched) (was 8990 → 4495)",
    "emoji": "👗",
    "area": "Karachi (online)",
    "lat": 24.8607,
    "lng": 67.0011,
-   "price": 2450,
-   "was": 4899,
+   "price": 4495,
+   "was": 8990,
    "cuisine": "Clothing",
    "cat": "Fashion",
    "src": [
@@ -1128,43 +1128,14 @@
    "addr": "Limelight — official site, delivery across Karachi",
    "phone": "021-111-300-800",
    "time": "Online sale — jab tak stock hai",
-   "note": "Limelight ki official site pe live sale: 50% off (4899 → 2450).",
+   "note": "Limelight ki official site pe live sale: 50% off (8990 → 4495).",
    "links": {
-    "web": "https://www.limelight.pk/products/r1081hl-036-014",
+    "web": "https://www.limelight.pk/products/u5337su-3pc-091",
     "gg": "https://www.google.com/maps/search/Limelight+Karachi"
    },
-   "source": "https://www.limelight.pk/products/r1081hl-036-014",
+   "source": "https://www.limelight.pk/products/u5337su-3pc-091",
    "published": "2026-12-31",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/LS063FL-038-001-MoonbeamSlides.jpg",
-   "auto": true
-  },
-  {
-   "id": 79550,
-   "t": "Outfitters — Pleated Chino Trousers (was 5990 → 1790)",
-   "emoji": "👕",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1790,
-   "was": 5990,
-   "cuisine": "Clothing",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Outfitters — official site, delivery across Karachi",
-   "phone": "923106070719",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Outfitters ki official site pe live sale: 70% off (5990 → 1790).",
-   "links": {
-    "web": "https://www.outfitters.com.pk/products/f0591-108",
-    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
-   },
-   "source": "https://www.outfitters.com.pk/products/f0591-108",
-   "published": "2026-12-31",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4771SH-SSH-091-SlubKhaddarPasteShirt_Unstitched_1.jpg",
    "auto": true
   },
   {
@@ -1193,7 +1164,7 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0713-203",
    "published": "2026-12-31",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F2306106002.jpg",
    "auto": true
   },
   {
@@ -1222,7 +1193,36 @@
    },
    "source": "https://www.outfitters.com.pk/products/f0776-306",
    "published": "2026-12-31",
-   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0388112120_5.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F2306106002.jpg",
+   "auto": true
+  },
+  {
+   "id": 85264,
+   "t": "Outfitters — Graphic T-Shirt (was 2290 → 990)",
+   "emoji": "👕",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 990,
+   "was": 2290,
+   "cuisine": "Clothing",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Outfitters — official site, delivery across Karachi",
+   "phone": "923106070719",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Outfitters ki official site pe live sale: 57% off (2290 → 990).",
+   "links": {
+    "web": "https://www.outfitters.com.pk/products/f1302-506",
+    "gg": "https://www.google.com/maps/search/Outfitters+Karachi"
+   },
+   "source": "https://www.outfitters.com.pk/products/f1302-506",
+   "published": "2026-12-31",
+   "thumb": "https://cdn.shopify.com/s/files/1/2290/7887/files/F2306106002.jpg",
    "auto": true
   },
   {
