@@ -1,6 +1,6 @@
 {
  "app": "Karachi Pulse",
- "updated": "2027-01-02T02:51:53+05:00",
+ "updated": "2027-01-02T07:22:47+05:00",
  "version": 3,
  "deals": [
   {
@@ -28,7 +28,7 @@
     "cr": "https://www.brandtijara.com/brands/bata"
    },
    "source": "https://www.brandtijara.com/brands/bata",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1179_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5303-_1.jpg",
    "auto": true
   },
   {
@@ -196,7 +196,7 @@
     "cr": "https://www.brandtijara.com/brands/walkeaze"
    },
    "source": "https://www.brandtijara.com/brands/walkeaze",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/p1_a5741ef6-160f-4e5e-8481-5aa50a8bd307.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41470s-walkeaze-9671635.jpg",
    "auto": true
   },
   {
@@ -229,14 +229,14 @@
   },
   {
    "id": 50008,
-   "t": "Generation — Sale up to 50%",
+   "t": "Generation — Sale up to 60%",
    "emoji": "👗",
    "area": "Karachi",
    "lat": 24.875,
    "lng": 67.035,
    "price": 0,
    "was": 0,
-   "off": 50,
+   "off": 60,
    "cuisine": "Fashion",
    "cat": "Fashion",
    "src": [
@@ -246,7 +246,7 @@
    "addr": "Generation outlets across Karachi — nearest branch map/link se",
    "phone": "923337488134",
    "time": "Live today",
-   "note": "Up to 50% off — brandtijara ne aaj check kiya (Generation outlets Karachi mein).",
+   "note": "Up to 60% off — brandtijara ne aaj check kiya (Generation outlets Karachi mein).",
    "links": {
     "gg": "https://www.google.com/maps/search/Generation+Karachi",
     "cr": "https://www.brandtijara.com/brands/generation"
@@ -392,7 +392,7 @@
     "cr": "https://www.brandtijara.com/brands/limelight"
    },
    "source": "https://www.brandtijara.com/brands/limelight",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2236ST-MED-227-VelourCo-ordSet-Embellished_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2664TP-SML-014-JerseyTop_3.jpg",
    "auto": true
   },
   {
@@ -704,35 +704,6 @@
    "auto": true
   },
   {
-   "id": 81546,
-   "t": "Bata — Northstar - Men (was 4499 → 1350)",
-   "emoji": "👟",
-   "area": "Karachi (online)",
-   "lat": 24.8607,
-   "lng": 67.0011,
-   "price": 1350,
-   "was": 4499,
-   "cuisine": "Footwear",
-   "cat": "Fashion",
-   "src": [
-    "gg",
-    "cr"
-   ],
-   "hrs": 168,
-   "addr": "Bata — official site, delivery across Karachi",
-   "phone": "04232761261",
-   "time": "Online sale — jab tak stock hai",
-   "note": "Bata ki official site pe live sale: 70% off (4499 → 1350).",
-   "links": {
-    "web": "https://www.bata.com.pk/products/851-1179",
-    "gg": "https://www.google.com/maps/search/Bata+Karachi"
-   },
-   "source": "https://www.bata.com.pk/products/851-1179",
-   "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1179_1_1.webp",
-   "auto": true
-  },
-  {
    "id": 64538,
    "t": "Bata — Bata - Women (was 2299 → 690)",
    "emoji": "👟",
@@ -758,7 +729,7 @@
    },
    "source": "https://www.bata.com.pk/products/551-5303",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1179_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5303-_1.jpg",
    "auto": true
   },
   {
@@ -787,7 +758,36 @@
    },
    "source": "https://www.bata.com.pk/products/871-4818",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-1179_1_1.webp",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5303-_1.jpg",
+   "auto": true
+  },
+  {
+   "id": 79840,
+   "t": "Bata — Power - Men (was 6999 → 2100)",
+   "emoji": "👟",
+   "area": "Karachi (online)",
+   "lat": 24.8607,
+   "lng": 67.0011,
+   "price": 2100,
+   "was": 6999,
+   "cuisine": "Footwear",
+   "cat": "Fashion",
+   "src": [
+    "gg",
+    "cr"
+   ],
+   "hrs": 168,
+   "addr": "Bata — official site, delivery across Karachi",
+   "phone": "04232761261",
+   "time": "Online sale — jab tak stock hai",
+   "note": "Bata ki official site pe live sale: 70% off (6999 → 2100).",
+   "links": {
+    "web": "https://www.bata.com.pk/products/828-9857",
+    "gg": "https://www.google.com/maps/search/Bata+Karachi"
+   },
+   "source": "https://www.bata.com.pk/products/828-9857",
+   "published": "2027-01-02",
+   "thumb": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-5303-_1.jpg",
    "auto": true
   },
   {
@@ -1077,7 +1077,7 @@
    },
    "source": "https://www.limelight.pk/products/a1285sk-xsl-001",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2236ST-MED-227-VelourCo-ordSet-Embellished_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2664TP-SML-014-JerseyTop_3.jpg",
    "auto": true
   },
   {
@@ -1106,7 +1106,7 @@
    },
    "source": "https://www.limelight.pk/products/a1286sk-xsl-001",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2236ST-MED-227-VelourCo-ordSet-Embellished_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2664TP-SML-014-JerseyTop_3.jpg",
    "auto": true
   },
   {
@@ -1135,7 +1135,7 @@
    },
    "source": "https://www.limelight.pk/products/p8356su-sll-grn",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2236ST-MED-227-VelourCo-ordSet-Embellished_1.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/2635/3244/files/W2664TP-SML-014-JerseyTop_3.jpg",
    "auto": true
   },
   {
@@ -1657,7 +1657,7 @@
    },
    "source": "https://www.walkeaze.com/products/005131j-bracelet-jewelry",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/p1_a5741ef6-160f-4e5e-8481-5aa50a8bd307.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41470s-walkeaze-9671635.jpg",
    "auto": true
   },
   {
@@ -1686,7 +1686,7 @@
    },
    "source": "https://www.walkeaze.com/products/005130j-bracelet-jewelry",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/p1_a5741ef6-160f-4e5e-8481-5aa50a8bd307.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41470s-walkeaze-9671635.jpg",
    "auto": true
   },
   {
@@ -1715,7 +1715,7 @@
    },
    "source": "https://www.walkeaze.com/products/005129j-bracelet-jewelry",
    "published": "2027-01-02",
-   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/p1_a5741ef6-160f-4e5e-8481-5aa50a8bd307.jpg",
+   "thumb": "https://cdn.shopify.com/s/files/1/0502/1748/4438/files/women-formal-slippers-41470s-walkeaze-9671635.jpg",
    "auto": true
   },
   {
